@@ -1,4 +1,5 @@
 <h1>Наливные полимерные полы Ижевск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Ижевск.</p>
 
 <h2 class="h14p">ООО «ТэоХим Удмуртия»</h2>
@@ -7,7 +8,7 @@
 <tbody>
 <!--tr><td class="tdpred"><span>Руководитель</span>:</td><td>Семенова Ирина Александровна</td></tr>
 <tr><td><span>Телефон:</span></td><td><div><a href="tel:+79128559982">+7 (912) 855-99-82</a></div><div><a href="tel:+79199168600">+7 (919) 916-86-00</a></div></td></tr-->
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79935343775">+7 (993) 534-37-75</a></div><div>менеджер Ольга</div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+79935343775">+7 993 534-37-75</a><?php f_print_wa('79935343775', 1, 1) ?></div><div>менеджер Ольга</div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-izhevsk.ru/" target="_blank">Полимерные наливные полы Ижевск</a></td></tr>
 </tbody>

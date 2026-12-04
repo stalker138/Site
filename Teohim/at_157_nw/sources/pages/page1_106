@@ -3,6 +3,7 @@
 {*text0_111*}
 .h13 { clear:both; float:left; text-align:left; min-width:420px; } .dmtrl { float:right; margin-top:0px; width:340px; }
 .ptmp { float:right; margin:0 370px 0 0; font-weight:bold; font-size:11px; } .ptmp2 { margin:-37px 0 0 10px; font-size:11px; line-height:12px; }
+.tmtr td:hover { color:#f00000; background:#eeeeee; font-weight:bold; } .tmtr td:hover a { font-weight:normal; }
 @media screen and (max-width:999px) { .h13 { min-width:100px; } .dmtrl { float:left; clear:both; margin-top:0px; } .ptmp { margin:0; } .ptmp2 { margin:3px 0 0 0; } }
 {*tpl6*}{*tpl7*}{*tpl8*}{*tpl9*}
 <?php /* Включение произвольных JS-скриптов (блоки от text0_201 до text0_299) */ ?>
@@ -12,4 +13,7 @@
 {*tpl16*}
 {*block1_106*}
 {*tpl17*}
-{*tpl18*}{*tpl19*}{*tpl20*}</body></html>{*tpl21*}
+{*tpl18*}{*tpl19*}{*tpl20*}
+<script>{*text0_61*}
+/*$.ready(f_mtrls_set);*/</script>
+</body></html>{*tpl21*}

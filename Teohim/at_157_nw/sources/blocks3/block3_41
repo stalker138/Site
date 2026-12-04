@@ -1,14 +1,15 @@
 <h1>Наливные полимерные полы Грозный</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Грозный, Чеченская Республика.</p>
 <h2 class="h14p">ООО «Берс»</h2>
 
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Директор</span>:</td><td>Берсиров Руслан Давидович</td></tr>
-<tr><td><span>Телефон/WhapsApp:</span></td><td><div><a href="tel:+79280818869">+7 (928) 081-88-69</a></div></td></tr>
+<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79280818869">+7 928 081-88-69</a></div></td></tr>
 <tr><td><span>Заместитель директора</span>:</td><td>Берсирова Виктория Борисовна</td></tr>
-<tr><td><span>Телефон/WhapsApp Business:</span></td><td><div><a href="tel:+79094909666">+7 (909) 4-909-666</a></div></td></tr>
-<tr><td><span>Телефон/Факс:</span></td><td><div><a href="tel:88662740002">8 (8662) 74 000 2</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+79094909666">+7 909 4-909-666</a><?php f_print_wa('79094909666', 1, 1) ?></div></td></tr>
+<tr><td><span>Телефон/Факс:</span></td><td><div><a href="tel:+78662740002">+7 8662 74 000 2</a></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-grozny.ru" target="_blank">Полимерные наливные полы Грозный</a></td></tr>
 <tr><td><span>Instagram</span>:</td><td><span><a href="https://instagram.com/ooo_bers" target="_blank">ooo_bers</a></span></td></tr>

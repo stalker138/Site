@@ -1,4 +1,5 @@
 <h1>Наливные полимерные полы Казахстан</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Республика Казахстан и Средняя Азия.</p>
 <h2 class="h14p">ТОО «Тэохим Казахстан»<br>Центральный офис по Казахстану и Средней Азии.</h2>
 <table class="tbl2">
@@ -8,7 +9,7 @@
 <tr><td></td><td><span>г.Алматы</span>, ул.Ауэзова, 1Б.</td></tr>
 <tr><td></td><td><div><span>г.Актобе</span>, проспект Санкибай батыра 14«В», офис 316.</div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div><div><span id="dpIDmail2"></span></div></td></tr>
-<tr><td><span>Единый номер по Казахстану</span>:</td><td><div><a href="tel:+77015443539">+7 701 544 35 39</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Единый номер по Казахстану</span>:</td><td style="padding:0"><div><a href="tel:+77015443539">+7 701 544-35-39</a><?php f_print_wa('77015443539', 1) ?></div></td></tr>
 <tr><td><span>Сайт</span>:</td><td id="dpIDsite"><a href="https://www.bettech.kz/" target="_blank">Полимерные наливные полы Казахстан</a></td></tr>
 </tbody>
 </table>

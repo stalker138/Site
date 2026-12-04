@@ -3,30 +3,22 @@
 <p class="fs13"><strong>Наливные полимерные полы</strong> <span>Элакор</span> - производство и поставка материалов, выполнение работ. <span style="white-space:nowrap">Опыт {*text5_6*}.</span><br>
 Полы Элакор выполнены на площадях <span style="white-space:nowrap">свыше {*text5_5*} м².</span> <!--noindex--><l0 id="210" class="fwb c0">Более 100 представительств «ТэоХим»</l0> в России и СНГ.<!--/noindex--></p>
 {*text5_7*}
-<h2>Материалы для Полимерных наливных полов</h2>
+<h2 class="h2_orange">Материалы для Полимерных наливных полов</h2>
 <div class="px5"></div>
 <div class="divPriceD">
 <p class="fleft fwb c2 fs14">Полиуретановые</p>
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th; for ($i=30; $i<=36; $i++) { print fmtr1($seq_mtr[$i]); }
-print fmtr1(29);
+print $th7.fmtr7(26).fmtr7(35).fmtr7(27).fmtr7(32).fmtr7(28).fmtr7(30).fmtr7(31).fmtr7(29);
 ?></tbody></table>
-<!--<table class="tmtr"><tbody>
-<?php print $th.fmtr3(27,'Наливной полиуретановый пол').fmtr3(26).fmtr3(28).fmtr3(30).fmtr3(32).fmtr3(29,'Антистатический наливной полиуретановый пол '); ?>
-</tbody></table>-->
 <div class="px5"></div>
 <p class="fleft fwb c2 fs14">Эпоксидные</p>
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th; for ($i=62; $i<=67; $i++) { print fmtr1($seq_mtr[$i]); }
-print fmtr1(65);
+print $th7.fmtr7(58).fmtr7(57).fmtr7(70).fmtr7(60).fmtr7(61).fmtr7(62).fmtr7(63).fmtr7(65);
 ?></tbody></table>
-<!--<table class="tmtr"><tbody>
-<?php print $th.fmtr3(57,'Наливной эпоксидный пол').fmtr3(60).fmtr3(61).fmtr3(63,'Прозрачный пол','(для 3D полов)').fmtr3(65,'Антистатический наливной эпоксидный пол'); ?>
-</tbody></table>-->
 <div class="px5"></div>
 <p><l1 id="69" class="fwb c2 fs14">Полиуретан цементные наливные полы</l1></p>
 <div class="px5"></div>
@@ -36,29 +28,22 @@ print fmtr1(65);
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr"><tbody><?php
-print $thp; for ($i=30; $i<=35; $i++) { print fmtr4($seq_mtr[$i]); }
-print fmtr4(29);
+print $thp8.fmtr8(26).fmtr8(35).fmtr8(27).fmtr8(32).fmtr8(28).fmtr8(30).fmtr8(31).fmtr8(29);
 ?></tbody></table>
 <div class="px5"></div>
 <p class="fleft fwb c2 fs14">Эпоксидные</p>
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr"><tbody><?php
-print $thp; for ($i=60; $i<=64; $i++) { print fmtr4($seq_mtr[$i]); }
-print fmtr4(65);
+print $thp8.fmtr8(58).fmtr8(57).fmtr8(70).fmtr8(60).fmtr8(61).fmtr8(62).fmtr8(63).fmtr8(65);
 ?></tbody></table>
 <div class="px5"></div>
 <p><l1 id="69" class="fwb c2 fs14">Полиуретан цементные наливные полы</l1></p>
 <div class="px5"></div>
 </div>
 
-<h2>Варианты Полимерных наливных покрытий</h2>
-<div class="px5"></div>
-
-<p>Для Вашего удобства информация разделена на:</p>
-<p class="mt0 fs11 lh15"><span>«Наименование»</span> - описание, область применения, особенности покрытия.<br>
-<span>«ЦЕНА - расчет»</span> - расчет количества и стоимости всех материалов (основных и дополнительных), стоимости работ.<br>
-<span>«Технология»</span> - подробная инструкция нанесения покрытия.</p>
+<h2 class="h2_orange">Варианты Полимерных наливных покрытий</h2>
+<div class="px15"></div>
 
 <?php
 print $tblt1;
@@ -78,7 +63,7 @@ print $tblt2;
 Основаниями для покрытия могут служить: бетон, металл, дерево и другие строительные материалы.</p>
 <p class="mt5">Мы предлагаем материалы и инструкции для самостоятельного нанесения или устройство «под ключ».</p>
 
-<h2>Схема нанесения полимерного наливного пола</h2>
+<h2 class="h2_orange">Схема нанесения полимерного наливного пола</h2>
 <div class="px5"></div>
 <div class="tar fs13 c2" style="padding:120px 0 0 0; height:120px; background:url('/img/obrazec_nalivnogo_pola.png') 0 0 no-repeat; background-size:contain;">
 1. Бетонное основание<br>
@@ -106,7 +91,7 @@ print $tblt2;
 <p>Иногда используют название «<l1 id="52" class="fwb">заливные полы</l1>», но это вопросы терминологии, или даже многообразия русского языка. От того как называть такие покрытия - наливные или заливные полы, а технологию «методом налива» или «методом залива» - суть не меняется.</p>
 <div class="px5"></div>
 
-<h2>Типы полимеров и виды наливных полов</h2>
+<h2 class="h2_orange">Типы полимеров и виды наливных полов</h2>
 <div class="px5"></div>
 <p><strong>Наливной полимерный пол</strong> по типу полимера разделяется на следующие виды: полиуретановые, эпоксидные, эпоксидно-уретановые, метилметакрилатные, акриловые и т.д. Наибольшее распространение по совокупности эксплуатационных и технологических свойств получили полиуретановые и эпоксидные пол.</p>
 <div class="px5"></div>
@@ -162,7 +147,7 @@ print $tblt2;
 <l1 id="15" class="fright fwb">ОТЗЫВЫ</l1>
 
 <div class="px10"></div>
-<div id="dateDoc">09сен23</div><div class="px0"></div>
+<div id="dateDoc">10авг24</div><div class="px0"></div>
 
 <div class="pb_hidden">
   <img src="/img/57_jepoksidnye_nalivnye_poly_v_klube.jpg" title="" alt="" />

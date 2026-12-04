@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Герметик-2К - <strong>полиуретановый герметик цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[37][0] ?></span> Герметик-2К - <strong>полиуретановый герметик цена</strong></p>
 <?php print fmtr2(37); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(37,'<?php print str_replace('%','',$mtr[37][1]); ?>')">Купить полиуретановый герметик</div>

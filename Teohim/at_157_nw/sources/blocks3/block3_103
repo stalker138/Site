@@ -1,11 +1,13 @@
 <h1>Наливные полимерные полы Самара</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Самара, Самарская область.</p>
 <h2 class="h14p">ООО «ТэоХим Строй»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Кривов Дмитрий Александрович</td></tr>
-<tr><td><span>Телефоны</span>:</td><td><a href="tel:+78462217747">8 (846) 221-77-47</a></td></tr>
-<tr><td><span>Мобильный</span>:</td><td><a href="tel:+79033012747">+7 (903) 301-27-47</a></td></tr>
+<tr><td><span>Телефоны</span>:</td><td><div itemprop="telephone"><a href="tel:+78462217747">+7 846 221-77-47</a></div></td></tr>
+<tr><td><span>Мобильный</span>:</td><td><div itemprop="telephone"><a href="tel:+79033012747">+7 903 301-27-47</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>WhatsApp/Telegram</span>:</td><td style="padding:0"><div itemprop="telephone"><a href="https://api.whatsapp.com/send?phone=79278933688">+7 927 893-36-88</a><?php f_print_wa('79278933688', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт</span>:</td><td id="dpIDsite"><a href="http://teohim-volga.ru/" target="_blank">Наливные полимерные полы Самара</a></td></tr>
 </tbody>

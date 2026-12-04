@@ -29,6 +29,9 @@
 .d18text { float:left; text-align:left; } .d18dtext { clear:both; font-size:11px; font-weight:normal; }
 .d18ic { float:right; padding:3px 0 0 0; width:234px; } .d18i { float:left; width:118px; } .d18c { float:right; width:112px; }
 
+.pls01 { padding:5px 10px; font-weight:bold; font-size:14px; text-decoration:none; border:solid 1px #f00000; border-radius:5px; background:#f0f0f0; box-shadow:4px 4px 7px 0 #999999;} 
+.pls01:hover { border:solid 1px #004F92; background:#e0e0e0; }
+
 @media screen and (max-width:999px) { .blk_cover_item_b { min-height:200px; } }
 @media screen and (max-width:700px) { .d18text { float:none; } .d18ic { float:left; clear:both; margin:0 auto; padding:3px 0 5px 0; } .tmtr td a { text-decoration:underline; } }
 @media screen and (max-width:630px) { .temp1,.temp2 { clear:both; float:left; } }

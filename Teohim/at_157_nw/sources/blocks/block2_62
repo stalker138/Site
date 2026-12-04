@@ -3,9 +3,15 @@
 
 <div class="dmtrl">
 <p class="mt0 fwb">Антистатический полиуретановый наливной пол цена</p>
+<p><span class="fwn"><?php print $mtr[29][0] ?></span> Модификация: <span>АСТ-7</span></p>
 <?php print fmtr2(29); ?>
 <div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(29,'<?php print str_replace('%','',$mtr[29][1]); ?>')">Купить полиуретановый<br>антистатический наливной пол</div>
+<div id="idsal" style="float:none" onclick="f_b(29,'<?php print str_replace('%','',($mtr[29][1].'</span><br>Модификация: <span>АСТ-7')); ?>')">Купить полиуретановый<br>антистатический наливной пол АСТ-7</div>
+<div class="px10"></div>
+<p><span class="fwn"><?php print $mtr[56][0] ?></span> Модификация: <span>АСТ-6</span></p>
+<?php print fmtr2(56); ?>
+<div class="px5"></div>
+<div id="idsal" style="float:none" onclick="f_b(56,'<?php print str_replace('%','',($mtr[56][1].'</span><br>Модификация: <span>АСТ-6')); ?>')">Купить полиуретановый<br>антистатический наливной пол АСТ-6</div>
 <div class="px5"></div>
 {*text4_2*}
 {*text4_4*}
@@ -185,7 +191,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">20сен23</div>
+<div id="dateDoc">23ноя24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/antistaticheskij-nalivnoj-pol-pu.jpg" alt="">

@@ -1329,9 +1329,9 @@
 *end*221
 
 *number*222
-*options*		0000000000
+*options*		1000000000
 *file*			block0_222
-*name*			empty222
+*name*			ЗАКАЗ МАТЕРИАЛОВ + ТАРА
 *end*222
 
 *number*223

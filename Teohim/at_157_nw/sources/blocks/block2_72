@@ -12,7 +12,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
- <p class="mt0 fwb">Полиуретановый наливной пол Безрастворный - цена.</p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[32][0] ?></span> Полиуретановый наливной пол Безрастворный - цена.</p>
  <?php print fmtr2(32); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(32,'<?php print str_replace('%','',$mtr[32][1]); ?>')">Купить Полиуретановый наливной пол<br>Безрастворный</div>

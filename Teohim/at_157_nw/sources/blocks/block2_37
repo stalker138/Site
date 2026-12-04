@@ -2,7 +2,7 @@
 <div class="px15"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ <strong>Грунт «Люкс» – двухкомпонентный грунт - цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[131][0] ?></span> Элакор-ПУ <strong>Грунт «Люкс» – двухкомпонентный грунт - цена</strong></p>
 <?php print fmtr2(131); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(131,'<?php print str_replace('%','',$mtr[131][1]); ?>')">Купить двухкомпонентный грунт «Люкс»</div>

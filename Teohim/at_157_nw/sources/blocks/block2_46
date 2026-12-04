@@ -8,7 +8,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">УФ стойкая светостойкая краска Матовая - цена.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[137][0] ?></span> УФ стойкая светостойкая краска Матовая - цена.</p>
 <?php print fmtr2(137); ?>
 <div class="px7"></div>
 <div id="idsal" style="float:none" onclick="f_b(137,'<?php print str_replace('%','',$mtr[137][1]); ?>')">Купить Матовую светостойкую краску (эмаль)</div>
@@ -187,6 +187,10 @@
  <td>не более 1 час</td>
  <td>ГОСТ 19007</td>
  </tr>
+ <tr>
+ <td class="tdl">Форсированная сушка</td>
+ <td colspan="2">Допускается. Температура не более +80°С.<br>Время высыхания до степени 3 при +80°С – не более 10мин.</td>
+ </tr>
 </tbody>
 </table>
 
@@ -287,7 +291,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">22май24</div>
+<div id="dateDoc">01ноя24</div>
 
 <div class="pb_hidden">
 </div>

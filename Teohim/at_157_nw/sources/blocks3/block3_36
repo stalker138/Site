@@ -1,10 +1,11 @@
 <h1>Наливные полимерные полы Вологда</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Вологда, Вологодская область.</p>
 <h2 class="h14p">ООО «Полимербетон»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td><span>Руководитель:</span></td><td>Золотов Евгений Валентинович</td></tr>
-<tr><td class="tdpred"><span>Телефоны:</span></td><td><div><a href="tel:+79115010473">+7 (911) 501-04-73</a></div><div><a href="tel:+79210501331">+7 (921) 050-13-31</a></div></td></tr>
+<tr><td class="tdpred" style="padding:3px 0"><span>Телефоны:</span></td><td style="padding:0"><div><a href="tel:+79210501331">+7 921 050-13-31</a></div><div><a href="tel:+79115010473">+7 911 501-04-73</a><?php f_print_wa('79115010473', 1, 1) ?></div></td></tr>
 <tr><td><span>Адрес:</span></td><td>160002, г.Вологда, ул.Гагарина, д.27, пом.7</td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-vologda.ru/" target="_blank">Полимерные наливные полы Вологда</a></td></tr>

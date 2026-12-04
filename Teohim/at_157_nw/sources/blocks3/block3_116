@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Тверь</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Тверь, Тверская область.</p>
 
 <h2 class="h14p">ООО «ТэоХим Тверь»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель:</span></td><td>Канунов Игорь Викторович</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79057466352">+7 (905) 746-63-52</a></div><div><a href="tel:+79263617772">+7 (926) 361-77-72</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+79263617772">+7 926 361-77-72</a></div><div><a href="tel:+79057466352">+7 905 746-63-52</a><?php f_print_wa('79057466352', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-tver.ru/" target="_blank">Полимерные наливные полы Тверь</a></td></tr>
 </tbody>

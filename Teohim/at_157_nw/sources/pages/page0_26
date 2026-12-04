@@ -51,7 +51,7 @@ print $opt;
   </select>
 </td>
 </tr>
-<?php } if ($np && $snt && !$sp) {  // есть напонитель, нет поверности ?>
+<?php } if ($np && $snt && !$sp) {  // есть напонитель, нет поверхности ?>
 <tr>
 <td class="tdleft">Толщина Наливного пола, мм.</td>
 <td id="i_sen_td" class="pad0">
@@ -61,6 +61,22 @@ for ($t=0, $opt=''; $t<count($snt); $t++) {
     $opt .= '<option value="'.$t.'"';
     if (!$t) $opt .= ' selected';
     $opt .= '>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'.$snt[$t].'</option>';
+}
+print $opt;
+?>
+</select>
+</td>
+</tr>
+<?php } if ($fs && $snt && !$sp && !$np && $pb_page==2239) {  // есть основной слой ?>
+<tr>
+<td class="tdleft">Толщина ПЦ пола, мм.</td>
+<td id="i_sen_td" class="pad0">
+<select id="i_np" class="i_t" onchange="f_i_t('i_np'); $.id('id_sub').focus();">
+<?php
+for ($t=0, $opt=''; $t<count($snt); $t++) {
+    $opt .= '<option value="'.$t.'"';
+    if (!$t) $opt .= ' selected';
+    $opt .= '>&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;'.$snt[$t].'</option>';
 }
 print $opt;
 ?>
@@ -124,6 +140,8 @@ print $o.'65">&nbsp;Антистатический пол (без лент)'.$n;
 print $o.'89">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Покрытие химстойкое'.$n;
 print $o.'93">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Покрытие безыскровое'.$n;
 print $o.'95">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Покрытие антистатическое'.$n;
+print $o.'97">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Покрытие полиуретан-цементное Гладкое'.$n;
+print $o.'98">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Покрытие полиуретан-цементное Фактурное'.$n;
 ?>
 </select>
 </div>

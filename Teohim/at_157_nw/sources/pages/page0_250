@@ -10,11 +10,11 @@
 .tsrt { margin:0; width:auto; border:solid 1px #808080; } .tsrt th { padding:3px 5px; height:20px; border:solid 1px #808080; background:#eeeeee; } .tsrt td { height:30px; border:solid 1px #c8c8c8; border-collapse:separate; }
 .tsrt .tal { padding:0 0 0 5px; text-align:left; }
 .tsrt .td1 { font-weight:bold; } .tsrt .td4 { padding-left:20px; text-align:left; }
-.tsrt .td2, .tsrt .td22, .td7035 { cursor:pointer; background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAIAAAC0tAIdAAAAB3RJTUUH4wkWDRgjDMLTxgAAAhFJREFUeJxVkr1r6mAUxl/fJDqUdPFjchYEu2gRHPQ/cClSROnglkEEKYKTQovi6OToJgi6uNnBwWIpOAixIPgBOgiVaCSoSEzy5tzhvbfXPtMznfP8znksAID+abVajcfj0+lkt9v9fr/T6US/hQ3DQAh9fX0lk8l2u+10Ou/u7jiOq1argiDs93uE0P+JpmmKohiNRkVRhN/qdDqxWExRFEKIaZoAgM7ncyKRmE6nAKBp2na7LZVKuq6rqgoArVYrn88DgGEYAIALhcL9/b3H4yGEcByHMV6v1yzL2mw20zRjsdh2u12v1wzDAACu1+uRSMQ0TUVRZFne7XaEEGoOhwMA+Hy+0WhEM7OKovA8jzGu1WqSJKmqOhwOX15eCCF+vz+VSvE8fzwe/1K63e6Pjw9CCCXb7/fZbJZ6SlapVLrdLo2Oc7nc29sbxvhyuVBQGoAQQo87m80CgQBCCGOMM5nM9/d3r9ejWFarNRQK0VUcx5XLZZfL5XA4NE2zWCxI1/XNZvPw8NBut6+PTQipVCpPT0+CIHx+fgKArusWwzAYhlEU5fX19Xw+e73em5sbWZYXi8Xt7a2qqul0ulgsPj8/B4NB9EMDAMvlstPpNBqNbrcrSRIA9Pv9eDw+n88fHx8HgwH6waffuhblHgwG8Xh8MpkIgmD5aQwhhGGY68ZpmoYxZln2/f292WyGw+E/u4qiMqJ5G4sAAAAASUVORK5CYII=') no-repeat right bottom; }
-.td7035 { display:block; float:left; margin:5px 0 0 10px; width:90px; height:30px; background-color:#CBD0CC; border:solid 1px #CBD0CC; } .d7035m { display:none; float:none; margin:1px 0; }
+.tsrt .td2, .tsrt .td22, .td7035, .td7040 { cursor:pointer; background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAIAAAC0tAIdAAAAB3RJTUUH4wkWDRgjDMLTxgAAAhFJREFUeJxVkr1r6mAUxl/fJDqUdPFjchYEu2gRHPQ/cClSROnglkEEKYKTQovi6OToJgi6uNnBwWIpOAixIPgBOgiVaCSoSEzy5tzhvbfXPtMznfP8znksAID+abVajcfj0+lkt9v9fr/T6US/hQ3DQAh9fX0lk8l2u+10Ou/u7jiOq1argiDs93uE0P+JpmmKohiNRkVRhN/qdDqxWExRFEKIaZoAgM7ncyKRmE6nAKBp2na7LZVKuq6rqgoArVYrn88DgGEYAIALhcL9/b3H4yGEcByHMV6v1yzL2mw20zRjsdh2u12v1wzDAACu1+uRSMQ0TUVRZFne7XaEEGoOhwMA+Hy+0WhEM7OKovA8jzGu1WqSJKmqOhwOX15eCCF+vz+VSvE8fzwe/1K63e6Pjw9CCCXb7/fZbJZ6SlapVLrdLo2Oc7nc29sbxvhyuVBQGoAQQo87m80CgQBCCGOMM5nM9/d3r9ejWFarNRQK0VUcx5XLZZfL5XA4NE2zWCxI1/XNZvPw8NBut6+PTQipVCpPT0+CIHx+fgKArusWwzAYhlEU5fX19Xw+e73em5sbWZYXi8Xt7a2qqul0ulgsPj8/B4NB9EMDAMvlstPpNBqNbrcrSRIA9Pv9eDw+n88fHx8HgwH6waffuhblHgwG8Xh8MpkIgmD5aQwhhGGY68ZpmoYxZln2/f292WyGw+E/u4qiMqJ5G4sAAAAASUVORK5CYII=') no-repeat right bottom; }
+.td7035,.td7040 { display:block; float:left; margin:5px 0 0 10px; width:90px; height:30px; background-color:#CBD0CC; border:solid 1px #CBD0CC; }
+.td7040 { background-color:#9DA3A6; border:solid 1px #9DA3A6; }
 .divt1,.divt2,.divt3 { float:left; margin:0 30px 0 0;} .divt3 { margin:0; }
 @media screen and (max-width:999px) { .divt2 {  } .cl_oc_all { margin:0; } }
-@media screen and (max-width:610px) { .d7035d { display:none; } .d7035m { display:block; } }
 
 {*tpl6*}{*tpl7*}{*tpl8*}{*tpl9*}
 <?php /* Включение произвольных JS-скриптов (блоки от text0_201 до text0_299) */ ?>
@@ -29,12 +29,16 @@
   for (i=0; i<a.length; i+=1) $.EH.add(a[i],'click',function(e){
     f_message('<span>'+$.qS('span',this).innerHTML+'</span> &nbsp; &nbsp; (&lt;Esc&gt; - закрыть окно)','<div style="position:absolute; top:0; right:0; bottom:0; left:0; background:'+$.qS('div',this).style.background+'"></div>',700,500);
   }); }
-  a=$.qSA('.td2,.td22,.td7035'); if(!a)return;
+  a=$.qSA('.td2,.td22,.td7035,.td7040'); if(!a)return;
   for (i=0; i<a.length; i+=1) $.EH.add(a[i],'click',function(e){
     if (this.className.indexOf('td7035')!=-1) {
       f_message('<span>RAL 7035 Базовый цвет</span> &nbsp; &nbsp; (&lt;Esc&gt; - закрыть окно)','<div style="position:absolute; top:0; right:0; bottom:0; left:0; background:#CBD0CC"></div>',700,500);
     } else {
+     if (this.className.indexOf('td7040')!=-1) {
+      f_message('<span>RAL td7040 Базовый цвет</span> &nbsp; &nbsp; (&lt;Esc&gt; - закрыть окно)','<div style="position:absolute; top:0; right:0; bottom:0; left:0; background:#9DA3A6"></div>',700,500);
+     } else {
       f_message('<span>'+(this.className=='td22'?'':'RAL ')+$.qS('.td1',this.parentNode).innerHTML+'</span> &nbsp; &nbsp; (&lt;Esc&gt; - закрыть окно)','<div style="position:absolute; top:0; right:0; bottom:0; left:0; background:'+this.style.backgroundColor+'"></div>',700,500);
+     }
     }
   });
 });

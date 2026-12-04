@@ -13,7 +13,7 @@
 <div class="px10b"></div><div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Тиксотропная светостойкая эмаль - цена.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[166][0] ?></span> Тиксотропная светостойкая эмаль - цена.</p>
 <?php print fmtr2(166); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(166,'<?php print str_replace('%','',$mtr[166][1]); ?>')">Купить Тиксотропная светостойкая эмаль</div>

@@ -7,7 +7,7 @@
 <div class="px5"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb"><strong>Элакор-ПУ Эмаль Фактурная полиуретановая цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[18][0] ?></span> <strong>Элакор-ПУ Эмаль Фактурная полиуретановая цена</strong></p>
 <?php print fmtr2(18); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(18,'<?php print str_replace('%','',$mtr[18][1]); ?>')">Купить Фактурную краску</div>

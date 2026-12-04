@@ -5,7 +5,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb"><strong>Однокомпонентный Полуматовый лак ЦЕНА</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[95][0] ?></span> <strong>Однокомпонентный Полуматовый лак ЦЕНА</strong></p>
 <?php print fmtr2(95); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(95,'<?php print 'Лак Полуматовый (однокомпонентный)'; ?>')">Купить Полуматовый лак однокомпонентный</div>

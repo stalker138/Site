@@ -73,10 +73,10 @@
 *end*7
 
 *number*8
-*options*		0000000000
+*options*		1000000000
 *file*			page0_8
-*name*			empty8
-*link*			empty
+*name*			Форма обратной связи 8
+*link*			/auto/cb8.php
 *title*			empty
 *keyw*			empty
 *desc*			empty
@@ -2077,7 +2077,7 @@
 *file*			page0_208
 *name*			Мягкие носилки бескаркасные
 *link*			/price/myagkie-nosilki/
-*title*			Мягкие носилки бескаркасные - Цена от 1400р – Купить носилки тактические медицинские, эвакуационные носилки-волокуши.
+*title*			Мягкие носилки бескаркасные - Цена от 1200р – Купить носилки тактические медицинские, эвакуационные носилки-волокуши.
 *keyw*			мягкие носилки бескаркасные, тактические носилки медицинские, эвакуационные носилки волокуши
 *desc*			Эвакуационные бескаркасные носилки – цена Производителя – купить мягкие носилки волокуши тактические.
 *end*208
@@ -2213,20 +2213,20 @@
 *end*221
 
 *number*222
-*options*		0000000000
+*options*		1100000000
 *file*			page0_222
-*name*			empty222
-*link*			empty
-*title*			empty
-*keyw*			empty
-*desc*			empty
+*name*			ЗАКАЗ МАТЕРИАЛОВ + ТАРА
+*link*			/ordert/
+*title*			Заказать материалы Элакор.
+*keyw*			заказать материалы элакор.
+*desc*			Заказать материалы Элакор.
 *end*222
 
 *number*223
 *options*		1100000000
 *file*			page0_223
-*name*			НОВАЯ Landing
-*link*			/elakorpol/
+*name*			НОВАЯ Landing (/elakorpol/)
+*link*			empty
 *title*			Полимерные Наливные Полы в Москве по ценам Производителя
 *keyw*			empty
 *desc*			empty
@@ -2235,8 +2235,8 @@
 *number*224
 *options*		1100000000
 *file*			page0_224
-*name*			Материалы - ЦЕНЫ (новый прайс)
-*link*			/price-list/
+*name*			Материалы - ЦЕНЫ (/price-list/)
+*link*			empty
 *title*			Элакор ЦЕНА. Купить Элакор от ПРОИЗВОДИТЕЛЯ. Прайс материалов Элакор - цены, описания.
 *keyw*			empty
 *desc*			empty
@@ -2245,8 +2245,8 @@
 *number*225
 *options*		1100000000
 *file*			page0_225
-*name*			НОВАЯ Landing2
-*link*			/elakorpol2/
+*name*			НОВАЯ Landing2 (/elakorpol2/)
+*link*			empty
 *title*			empty
 *keyw*			empty
 *desc*			empty

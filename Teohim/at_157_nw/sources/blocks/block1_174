@@ -2,7 +2,6 @@
 <div class="px5"></div>
 <!--noindex--><div class="fright ml20">
 <div class="px7"></div>
-<!--<a class="pdf1" href="/instructions/ochistka-betona-240521.pdf" title="Химическая очистка бетона инструкция" target="_blank" rel="nofollow">Инструкция</a>-->
 <?php print ftech3(101); ?>
 </div><!--/noindex-->
 <p class="fwb fs13 tal">Химическая очистка бетона, бетонных полов, конструкций (изделий) на основе портландцементов.</p>

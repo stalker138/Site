@@ -13,7 +13,6 @@
 <div class="px0"></div>
 
 <p class="fleft p1 mt5 fwb fs13 bg3 b1 br5" style="padding:5px 10px;box-shadow:4px 4px 7px 0 #999999;"><a href="https://yandex.ru/maps/-/CGwEIA06" target="_blank" class="a1 fwb fs14 ti">Как добраться</a></p>
-<!--<p><span>ГЕО ссылка проезда: <a href="https://yandex.ru/maps/-/CGslYW9I">https://yandex.ru/maps/-/CGslYW9I</a></span></p>-->
 <div class="px10"></div>
 
 <?php $amap21=array(0, "55.713132", "38.464934", "Склад №1 ООО «ТэоХим»<br>Московская область, гор. округ Электросталь, пос. Новые дома (территория «Спецстроя России»)", 15); ?>

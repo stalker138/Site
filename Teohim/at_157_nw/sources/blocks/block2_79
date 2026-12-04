@@ -5,7 +5,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-МБ4 <strong>Гидрофобизатор цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[235][0] ?></span> Элакор-МБ4 <strong>Гидрофобизатор цена</strong></p>
 <?php print fmtr2(235,'Цена Гидрофобизатора руб/кг. С учетом НДС и тары.'); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(235,'<?php print str_replace('%','',$mtr[235][1]); ?>')">Купить гидрофобизатор</div>

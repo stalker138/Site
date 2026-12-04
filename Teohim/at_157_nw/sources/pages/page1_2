@@ -47,4 +47,8 @@
 {*tpl16*}
 {*block1_2*}
 {*tpl17*}
-{*tpl18*}{*tpl19*}{*tpl20*}</body></html>{*tpl21*}
+{*tpl18*}{*tpl19*}{*tpl20*}
+<script>
+{*text0_61*}
+</script>
+</body></html>{*tpl21*}

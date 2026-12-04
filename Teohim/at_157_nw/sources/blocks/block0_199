@@ -30,11 +30,6 @@
 <div class="px0"></div>
 <p>--- Используется на 109 страницах</p>
 <div class="pxmb"></div>
-<p class="fwb cf00">Макрос 4</p>
-{*text5_4*}
-<div class="px0"></div>
-<p>--- Используется на 200 страницах (все материалы + другие)</p>
-<div class="pxmb"></div>
 <p class="fwb cf00">Макрос 5</p>
 {*text5_5*}
 <div class="px0"></div>
@@ -64,15 +59,28 @@
 <l4 id="695">Полы для паркинга</l4><br>
 <l0 id="223">Landing</l0></p>
 <div class="pxmb"></div>
-<p class="fwb cf00">Макрос 7</p>
+<p class="fwb cf00">Макрос 4 <span class="fwn c0">noindex</span></p>
+{*text5_4*}
+<div class="px0"></div>
+<p>--- Используется на 200 страницах (все материалы + другие)</p>
+<div class="pxmb"></div>
+<p class="fwb cf00">Макрос 7 <span class="fwn c0">noindex</span></p>
 {*text5_7*}
 <div class="px10"></div>
 <p><l1 id="21">Промышленные полы Элакор</l1><br>
 <l1 id="2">Полимерные наливные полы</l1><br>
-<l1 id="3">Полимерные полы</l1><br>
 <l1 id="5">Антистатические полы</l1><br>
 <l2 id="61">Полиуретановые наливные полы</l2><br>
 <l2 id="63">Эпоксидные наливные полы</l2></p>
+<div class="pxmb"></div>
+<p class="fwb cf00">Макрос 10 <span class="fwn c0">noindex</span></p>
+{*text5_10*}
+<div class="px0"></div>
+<div class="pxmb"></div>
+<p class="fwb cf00">Макрос 12 <span class="fwn c0">noindex</span></p>
+{*text5_12*}
+<div class="px10"></div>
+<p><l1 id="3">Полимерные полы</l1></p>
 <div class="pxmb"></div>
 <p class="fwb cf00">Макрос 8</p>
 {*text5_8*}

@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Курск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Курске, Курская область.</p>
 
 <h2 class="h14p">ООО «ОПТИМААГРОСТРОЙ»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель:</span></td><td>Непряхин Василий</td></tr>
-<tr><td><span>Сотовый:</span></td><td><div><a href="tel:89107324495">8-910-732-44-95</a></div><div><a href="tel:89601101017">8-960-110-10-17</a></div><div><a href="tel:+79102453094">8-910-245-30-94</a></div></td></tr>
+<tr><td style="padding:3px 0;"><span>Сотовый</span>:</td><td style="padding:0"><div><a href="tel:+79601101017">+7 960 110-10-17</a></div><div><a href="tel:+79102453094">+7 910 245-30-94</a></div><div><a href="tel:+79107324495">+7 910 732-44-95</a><?php f_print_wa('79107324495', 1, 1) ?></div></td></tr>
 
 <!--tr><td class="tdpred"><span>Контактное лицо:</span></td><td>Непряхина Илона</td></tr>
 <tr><td><span>Телефон:</span>:</td><td><div><a href="tel:89009290139">8-900-929-01-39</a></div></td></tr>

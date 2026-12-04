@@ -13,7 +13,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0"><span>Эластобетон-А2 концентрат</span> - химическая добавка для бетона цена.</p>
+<p class="mt0"><span class="fwn"><?php print $mtr[241][0] ?></span> <span>Эластобетон-А2 концентрат</span> - химическая добавка для бетона цена.</p>
 <?php print fmtr2(241); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(241,'<?php print str_replace('%','',$mtr[241][1]); ?>')">Купить химическую добавку Эластобетон-А2</div>
@@ -26,7 +26,7 @@
 <div class="dfas">
 <table class="tfas" style="padding:3px 5px"><tbody>
 <tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>П/п канистры:<br>5кг, 10кг, 30кг.
+<tr><td><div class="px5"></div>П/п канистры:<br>10кг, 30кг.
 <div class="px5"></div>
 <span>Образец-пробник:</span><br>1кг – цена <?php print fc50(241,1,150); ?>р.</td></tr>
 </tbody></table>

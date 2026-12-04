@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Иркутск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Иркутск, Иркутская область.</p>
 
 <!--h2 class="h14p">ООО «ТэоХим-Сибирь»</h2-->
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Контакт:</span></td><td>Маковников Станислав Евгеньевич</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79024673214">+7 (902) 467-32-14</a></div><div><a href="tel:+79641119166">+7 (964) 111-91-66</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+79641119166">+7 964 111-91-66</a></div><div><a href="tel:+79024673214">+7 902 467-32-14</a><?php f_print_wa('79024673214', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-irkutsk.ru/" target="_blank">Полимерные наливные полы Иркутск</a></td></tr>
 </tbody>

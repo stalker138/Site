@@ -4,13 +4,13 @@
 <div class="fleft">
 <p><strong>Полиуретан цементное наливное покрытие </strong><br>
 <span class="fs13">Элакор-ПЦ Т1</span> - трехкомпонентный самонивелирующийся состав<br>
-для устройства покрытий толщиной 2 - 4 мм</p>
+для устройства покрытий толщиной 3 - 4 мм</p>
 </div>
 <p class="fright"><l1 id="69" class="fwb">все Полиуретан-цементные полы</l1></p>
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
- <p class="mt0 fwb">Т1 - Полиуретан-цементное наливное покрытие - цена.</p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[125][0] ?></span> Т1 - Полиуретан-цементное наливное покрытие - цена.</p>
  <?php print fmtr2(125); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(125,'<?php print str_replace('%','',$mtr[125][1]); ?>')">Купить Полиуретан-цементное наливное покрытие</div>
@@ -165,6 +165,9 @@
  <td class="tdl">Прочность при сжатии, на 28-й день при +20°С, МПа</td>
  <td>52</td>
 </tr><tr>
+ <td class="tdl">Прочность при разрыве, на 28-й день, при +20°С, МПа</td>
+ <td>5</td>
+</tr><tr>
  <td class="tdl">Температура эксплуатации:<br>
 постоянное воздействие<br>
 кратковременное воздействие до 2 час.</td>
@@ -195,7 +198,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">09окт23</div>
+<div id="dateDoc">27сен24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/pu_pz_t1.jpg" alt="">

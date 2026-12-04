@@ -1,3 +1,4 @@
+<?php if ($pb_page>6000 && $pb_page<7000) { ?>
 var tssCss=0, tssPhW=0, tssPhH=0, tssOLeft=0, tssOTop=0, tssScrTop=0, tssScrNew=0, tssInterval=null, v_tsslist=[[0]];
 $.ready(function(e){
 var i,p; f_storageTSS(); if (v_page>=5100 && v_storage) { $.EH.add(window,'storage',f_storageTSS); }
@@ -195,4 +196,5 @@ t+='<input type="button" class="pb_buttons" value="Отправить" id="idSen
 t+=v_px0+'<div id="idText"></div><div class="pb_hidden" id="idCop">3</div>'+v_px3+'<div class="pb_checked_false" id="idpc" style="padding:2px 5px 0 20px;width:auto;height:20px;font:inherit;"><div class="pb_ch1"></div><span class="pb_chs1">Я согласен (согласна)</span></div><div class="fleft" style="margin:3px 0 0 5px;"><a href="javascript:void(0)" onclick="f_pprivacy()">с политикой конфиденциальности</a></div>';
 $.createDialog('<div class="pb_ah0">Оформление заказа на оборудование</div>',t,w+270,h+360); v_esc=v_dialogEsc=1; $.id('idText1').focus(); f_postCap(); $.uCheckeds();
 }
+<?php } ?>
 </script>{*text0_11*}{*text0_13*}{*text0_16*}

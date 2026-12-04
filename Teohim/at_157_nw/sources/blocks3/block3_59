@@ -1,12 +1,13 @@
 <h1>Наливные полимерные полы Красноярск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Красноярск, Красноярский край, Абакан, Республика Хакасия.</p>
 
 <div class="h14b" style="background:none">«ТэоХим-Сибирь»</div>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Маковников Евгений Владимирович</td></tr>
-<tr><td><span>Телефон г. Красноярск:</span></td><td><div><a href="tel:+79029500099">+7 (902) 950-00-99</a></div><div><a href="tel:+73912945015">+7 (391) 294-50-15</a></div></td></tr>
-<tr><td><span>Телефон г. Абакан:</span></td><td><div><a href="tel:+73902352131">+7 (3902) 35-21-31</a></div><div><a href="tel:+79024673214">+7 902-467-32-14</a></div></td></tr>
+<tr><td><span>Телефон г. Красноярск:</span></td><td><div><a href="tel:+79029500099">+7 902 950-00-99</a></div><div><a href="tel:+73912945015">+7 391 294-50-15</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон г. Абакан:</span></td><td style="padding:0"><div><a href="tel:+73902352131">+7 3902 35-21-31</a></div><div><a href="tel:+79024673214">+7 902 467-32-14</a><?php f_print_wa('79024673214', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div><div><span id="dpIDmail2"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-siberia.ru/" target="_blank">Наливные полимерные полы Красноярск</a></td></tr>
 </tbody>

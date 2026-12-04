@@ -5,7 +5,7 @@
 <div class="px10b"></div><div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ЭД - Анкеровочный подливочный состав - цена.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[76][0] ?></span> Элакор-ЭД - Анкеровочный подливочный состав - цена.</p>
 <?php print fmtr2(76); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(76,'<?php print str_replace('%','',$mtr[76][1]); ?>')">Купить Анкеровочный состав подливочный</div>

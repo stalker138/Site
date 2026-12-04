@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Шпатлёвка-2К - <strong>полиуретановая шпаклевка для бетона цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[33][0] ?></span> Шпатлёвка-2К - <strong>полиуретановая шпаклевка для бетона цена</strong></p>
 <?php print fmtr2(33); ?>
 <div class="px7"></div>
 <div id="idsal" style="float:left" onclick="f_b(33,'<?php print str_replace('%','',$mtr[33][1]); ?>')">Купить полиуретановую шпаклевку для бетона</div>

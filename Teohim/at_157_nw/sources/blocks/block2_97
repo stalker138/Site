@@ -13,7 +13,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ «Люкс» - <strong>лак для дерева цена</strong>, руб/кг</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[185][0] ?></span> Элакор-ПУ «Люкс» - <strong>лак для дерева цена</strong>, руб/кг</p>
 <?php print fmtr2(185,'Цена лака для дерева в зависимости от количества.<br>С учетом НДС и тары.'); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(185,'<?php print str_replace('%','',$mtr[185][1]); ?>')">Купить Лак для дерева</div>
@@ -27,11 +27,11 @@
 <table class="tfas" style="padding:2px"><tbody>
 <tr><td colspan="3" class="fwb">Фасовка:</td></tr>
 <tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>7кг</td><td>+ 1кг</td><td>= <span>8кг</span></td></tr>
-<tr><td>14кг</td><td>+ 2кг</td><td>= <span>16кг</span></td></tr>
+<tr><td>8кг</td><td>+ 1кг</td><td>= <span>9кг</span></td></tr>
+<tr><td>16кг</td><td>+ 2кг</td><td>= <span>18кг</span></td></tr>
 <tr><td colspan="3" style="height:1px"></td></tr>
 <tr><td colspan="3"><span>Образец-пробник:</span>></td></tr>
-<tr><td colspan="3">0,7 + 0,1 = 0,8кг - цена <?php print fc50(185,0.8,150); ?>р</td></tr>
+<tr><td colspan="3">0,8 + 0,1 = 0,9кг - цена <?php print fc50(185,0.9,150); ?>р</td></tr>
 </tbody></table>
 </div>
 <div style="position:relative;float:right">
@@ -55,7 +55,7 @@
 
 <p class="fwb fs13">Основные технические характеристики.</p>
 <ul>
- <li>Двухкомпонентный лак для дерева: соотношение компонентов А : Б = 7 : 1.</li>
+ <li>Двухкомпонентный лак для дерева: соотношение компонентов А : Б = 8 : 1.</li>
  <li>Содержит растворители, массовый сухой остаток – не менее 55%.</li>
  <li>Температура нанесения +5…+25гр.С, влажность воздуха – не более 80%, влажность поверхности – не более 4масс.%.</li>
  <li>Способ нанесения: валики, кисти, воздушное и безвоздушное распыление.</li>
@@ -87,7 +87,7 @@
 
 <p>Уточнить цену лака для дерева и купить лак для дерева полиуретановый Элакор-ПУ «Люкс» Вы можете сделав заказ на нашем сайте или позвонить нам.</p>
 
-<div id="dateDoc">21сен23</div>
+<div id="dateDoc">19дек24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/lak-dereva.jpg" alt="">

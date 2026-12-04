@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Йошкар-Ола</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Йошкар-Ола, Республика Марий Эл.</p>
 
 <h2 class="h14p">ООО «Синтэкс»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Марусин Иван Эдуардович</td></tr>
-<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+78362702021">+7 (8362) 70-20-21</a></div><div><a href="tel:+79020152021">+7 (902) 015-20-21</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон</span>:</td><td style="padding:0"><div><a href="tel:+78362702021">+7 8362 70-20-21</a></div><div><a href="tel:+79020152021">+7 902 015-20-21</a><?php f_print_wa('79020152021', 1, 1) ?></div></td></tr>
 <tr><td><span>Склад</span>:</td><td><div>г. Йошкар-Ола, Сернурский тракт, д.18, пом.№3</div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-mariel.ru/" target="_blank">Полимерные наливные полы Йошкар-Ола</a></td></tr>

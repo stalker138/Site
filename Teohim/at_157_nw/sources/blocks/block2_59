@@ -10,50 +10,68 @@
 </div>
 <p class="fright"><l2 id="63" class="fs13 fwb">Все Эпоксидные наливные полы</l2></p>
 <div class="px0"></div>
-<p>Базовый цвет:  RAL7035 (светло-серый). Другие цвета – под заказ, колеровка по RAL.</p>
+<p>Базовые цвета: RAL7035 (светло-серый), RAL7040 (средне-серый). Другие цвета – под заказ, колеровка по RAL.</p>
 <div class="px10b"></div>
 <div class="px10"></div>
 
 <div class="dmtrl">
- <p class="mt0 fwb">Элакор-ЭД - Эпоксидный наливной пол Классик цена.</p>
- <?php print fmtr2(57); ?>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[57][0] ?></span> Эпоксидный наливной пол Классик цена. Базовые.</p>
+<?php print fmtr2(57); ?>
 <div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(57,'<?php print str_replace('%','',$mtr[57][1]); ?>')">Купить Самовыравнивающийся<br>эпоксидный наливной пол</div>
+<div id="idsal" style="float:none" onclick="f_b(57,'<?php print str_replace('%','',($mtr[57][1].'</span><br>Модификация: <span>Базовые')); ?>')">Купить эпоксидный наливной пол Классик - Базовый</div>
+<div class="px10"></div>
+<p class="fwb"><span class="fwn"><?php print $mtr[70][0] ?></span> Эпоксидный наливной пол Классик цена. Цветные.</p>
+<?php print fmtr2(70); ?>
+<div class="px5"></div>
+<div id="idsal" style="float:none" onclick="f_b(70,'<?php print str_replace('%','',($mtr[70][1].'</span><br>Модификация: <span>Цветные')); ?>')">Купить эпоксидный наливной пол Классик - Цветной</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_5*}
-<div class="px5"></div>
-<table style="color:#555555"><tbody><tr><th class="fs11 fwb" colspan="2">Стоимость за м2 за 1мм толщины покрытия:</th></tr>
-<tr><td class="fs11">- Кварцнаполненное покрытие –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*0.657+17.238);?>р</td></tr>
-<tr><td class="fs11">- Наливной Промышленный пол (кварц 1:1) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])+9);?>р</td></tr>
-<tr><td class="fs11">- Наливное покрытие (кварц 30%) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*1.35+3.645);?>р</td></tr>
-<tr><td class="fs11">- Наливное покрытие (без кварца) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*1.63);?>р</td></tr>
-</tbody></table>
-<div class="px0"></div>
+<p class="mt0">Хранить и транспортировать при температуре от 0° до +25°С.</p>
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">
-<div class="dfas" style="width:180px">
+<div class="px5"></div>
+<div class="dfas" style="width:200px">
 <table class="tfas" style="padding:5px"><tbody>
-<tr><td class="fwb">Фасовка:</td><td class="fs11 tar">Базовые</td><td class="tar" style="padding-left:5px;">Цветные</td></tr>
-<tr><td>Комп. «А»</td><td class="tar">25,5кг</td><td class="tar">23,8кг</td></tr>
-<tr><td>Комп. «Б»</td><td class="tar">3,4кг</td><td class="tar">3,4кг</td></tr>
-<tr><td class="fwb">Комплект</td><td class="tar fwb">28,9кг</td><td class="tar fwb">27,2кг</td></tr>
+<tr><td colspan="2" class="fwb">Фасовка: Базовые</td></tr>
+<tr><td class="tal" style="white-space:nowrap">Комп «А»</td><td class="tal" style="white-space:nowrap">+ Комп «Б»</td><td class="tal" style="white-space:nowrap">= <span>Комплект</span></td></tr>
+<tr><td class="tac">25,5кг</td><td class="tac">3,4кг</td><td class="tal">= <span>28,9кг</span></td></tr>
 <tr><td colspan="3" style="height:1px"></td></tr>
 <tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">1,32+0,18=1,5кг - цена <?php print fc50(57,1.5,150); ?>р</td></tr>
+<tr><td colspan="3">1,05+0,14=1,19кг - цена <?php print fc50(57,1.19,150); ?>р</td></tr>
+</tbody></table>
+<div class="px30"></div>
+<table class="tfas" style="padding:5px"><tbody>
+<tr><td colspan="2" class="fwb">Фасовка: Цветные</td></tr>
+<tr><td class="tal" style="white-space:nowrap">Комп «А»</td><td class="tal" style="white-space:nowrap">+ Комп «Б»</td><td class="tal" style="white-space:nowrap">= <span>Комплект</span></td></tr>
+<tr><td class="tac">23,8кг</td><td class="tac">3,4кг</td><td class="tal">= <span>27,2кг</span></td></tr>
+<tr><td colspan="3" style="height:1px"></td></tr>
+<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
+<tr><td colspan="3">1,05+0,15=1,2кг - цена <?php print fc50(70,1.2,150); ?>р</td></tr>
 </tbody></table>
 </div>
 <div style="position:relative;float:right">
 <img class="pb_ismall" style="width:120px;height:101px;"src="/img/bottles/epoksidnyj-nalivnoj-pol3_s.jpg" onclick="$.zoomImg(this,'/img/bottles/epoksidnyj-nalivnoj-pol3.jpg',200,25,800,800,'Эпоксидный наливной пол',-25);" title="Эпоксидный наливной пол" alt="Эпоксидный наливной пол"/>
 <div class="plus01"></div>
 </div>
-<div class="px5"></div>
-{*text5_4*}
 <div class="px0"></div>
 </div>
 <div class="px10"></div>
 {*text4_11*}
+<div class="px10b"></div>
+<div class="px10"></div>
+<div class="dmtrl">
+<table style="color:#555555"><tbody><tr><th class="fs11 fwb" colspan="2">Стоимость за м2 за 1мм толщины покрытия:</th></tr>
+<tr><td class="fs11">- Кварцнаполненное покрытие –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*0.657+17.238);?>р</td></tr>
+<tr><td class="fs11">- Наливной Промышленный пол (кварц 1:1) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])+9);?>р</td></tr>
+<tr><td class="fs11">- Наливное покрытие (кварц 30%) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*1.35+3.645);?>р</td></tr>
+<tr><td class="fs11">- Наливное покрытие (без кварца) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*1.63);?>р</td></tr>
+</tbody></table>
+</div>
+<div class="dmtrr">
+{*text5_4*}
+<div class="px0"></div>
+</div>
 <div class="px12"></div>
 
 {*text4_12*}
@@ -266,7 +284,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">27мар24</div>
+<div id="dateDoc">20дек24</div>
 
 <div class="pb_hidden">
  <img src="/img/labels/epoksidnyj-nalivnoj-pol.jpg" alt="">

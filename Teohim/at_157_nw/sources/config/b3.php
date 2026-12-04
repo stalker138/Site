@@ -1073,13 +1073,13 @@
 *number*179
 *options*		1000000000
 *file*			block3_179
-*name*			Письмо 1--20 -.Светостойкость материалов «Элакор»
+*name*			Письмо 1--21 -.Светостойкость материалов «Элакор»
 *end*179
 
 *number*180
-*options*		0000000000
+*options*		1000000000
 *file*			block3_180
-*name*			empty
+*name*			Письмо 1--14 -.Изменение ТУ Элакор ПУ 2009
 *end*180
 
 *number*181
@@ -2811,57 +2811,57 @@
 *end*468
 
 *number*469
-*options*		0000000000
+*options*		1000000000
 *file*			block3_469
-*name*			empty
+*name*			Отзыв ООО "ГСП-2" Производственная компания АО «Газстройпром»
 *end*469
 
 *number*470
-*options*		0000000000
+*options*		1000000000
 *file*			block3_470
-*name*			empty
+*name*			Отзыв  ПАО «Банк  «Санкт-Петербург»
 *end*470
 
 *number*471
-*options*		0000000000
+*options*		1000000000
 *file*			block3_471
-*name*			empty
+*name*			Отзыв ООО «НОНТОН»
 *end*471
 
 *number*472
-*options*		0000000000
+*options*		1000000000
 *file*			block3_472
-*name*			empty
+*name*			Отзыв  СПб ГБУЗ «Городская больница №15»
 *end*472
 
 *number*473
-*options*		0000000000
+*options*		1000000000
 *file*			block3_473
-*name*			empty
+*name*			Отзыв  ЗАО «МЖК-Строй»
 *end*473
 
 *number*474
-*options*		0000000000
+*options*		1000000000
 *file*			block3_474
-*name*			empty
+*name*			Отзыв  ЗАО «Невский проект Водоканал»
 *end*474
 
 *number*475
-*options*		0000000000
+*options*		1000000000
 *file*			block3_475
-*name*			empty
+*name*			Отзыв ООО «РУБЕЖ»  Северо-западная строительная корпорация
 *end*475
 
 *number*476
-*options*		0000000000
+*options*		1000000000
 *file*			block3_476
-*name*			empty
+*name*			Отзыв Санкт-Петербургский городской суд
 *end*476
 
 *number*477
-*options*		0000000000
+*options*		1000000000
 *file*			block3_477
-*name*			empty
+*name*			Отзыв АО «Пикалевский торговый дом»
 *end*477
 
 *number*478

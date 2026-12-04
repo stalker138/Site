@@ -16,7 +16,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
- <p class="mt0 fwb">Эпоксидный наливной пол Промышленный цена.</p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[58][0] ?></span> Эпоксидный наливной пол Промышленный цена.</p>
  <?php print fmtr2(58); ?>
 <div class="px5"></div>
 <div id="idsal" class="tal" style="float:none;" onclick="f_b(58,'<?php print str_replace('%','',$mtr[58][1]); ?>')">Купить Промышленный Эпоксидный наливной пол</div>

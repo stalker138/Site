@@ -9,7 +9,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ЭД - <strong>Наливной Пол Прозрачный цена</strong>.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[63][0] ?></span> Элакор-ЭД - <strong>Наливной Пол Прозрачный цена</strong>.</p>
 <?php print fmtr2(63); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(63,'<?php print str_replace('%','',$mtr[63][1]); ?>')">Купить прозрачный наливной пол</div>
@@ -23,15 +23,15 @@
 <table class="tfas" style="padding:2px"><tbody>
 <tr><td colspan="3" class="fwb">Фасовка:</td></tr>
 <tr><td>Компонент «А»</td><td>&nbsp;</td><td>10кг</td></tr>
-<tr><td>Компонент «Б»</td><td>&nbsp;</td><td>4,8кг</td></tr>
-<tr><td class="fwb">Итого комплект</td><td>&nbsp;</td><td class="fwb">14,8кг</td></tr>
+<tr><td>Компонент «Б»</td><td>&nbsp;</td><td>4,7кг</td></tr>
+<tr><td class="fwb">Итого комплект</td><td>&nbsp;</td><td class="fwb">14,7кг</td></tr>
 <tr><td colspan="3" style="height:1px"></td></tr>
 <tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
 <tr><td colspan="3">0,5 + 0,24 = 0,74кг – цена <?php print fc50(63,0.74,150); ?>р.</td></tr>
 </tbody></table>
 </div>
 <div style="position:relative;float:right">
-<img class="pb_ismall" style="width:140px;height:95px" src="/img/bottles/prozrachnyj-nalivnoj-pol_s.jpg" onclick="$.zoomImg(this,'/img/bottles/prozrachnyj-nalivnoj-pol.jpg',200,25,900,600,'Прозрачный наливной пол',-25);" title="Прозрачный наливной пол" alt="Прозрачный наливной пол"/>
+<img class="pb_ismall" style="width:93px;height:95px" src="/img/bottles/ed_np_2k_prozr_s.jpg" onclick="$.zoomImg(this,'/img/bottles/ed_np_2k_prozr.jpg',200,25,980,1000,'Прозрачный наливной пол',-25);" title="Прозрачный наливной пол" alt="Прозрачный наливной пол"/>
 <div class="plus01"></div>
 </div>
 <div class="px0"></div>
@@ -42,8 +42,8 @@
 {*text4_11*}
 <div class="px10b"></div><div class="px10"></div>
 <p class="fleft mt0 mr5 fwb fs13 c1">Внимание!</p>
-<p class="fleft mt0 fwb fs13">С июня 2017г разработан и производится новый наливной прозрачный пол - <a href="https://youtu.be/hgDF7pG7Xos" target="_blank">ВИДЕО</a><br>
-Растекается ИДЕАЛЬНО даже в слое 0,5мм!</p>
+<p class="fleft mt0 fwb fs13">С июня 2017г разработан и производится новый наливной прозрачный пол.<?php if (1==2) { ?> - <a href="https://youtu.be/hgDF7pG7Xos" target="_blank">ВИДЕО</a><?php } ?><br>
+Растекается ИДЕАЛЬНО даже в слое 1мм!</p>
 <div class="px12"></div>
 
 {*text4_12*}
@@ -52,6 +52,8 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
+
+<?php print '<a class="pdf1" style="margin-left:10px;" href="https://teohim.ru/downloads/prozrachnyj-nalivnoj-pol.pdf?'.filemtime($pb_root.'downloads/prozrachnyj-nalivnoj-pol.pdf').'" title="Прозрачный наливной пол. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p><span>Эпоксидные прозрачные наливные полы</span> предназначены для устройства прозрачного слоя декоративных покрытий:</p>
 <ul>
@@ -135,7 +137,7 @@
 <div class="px5"></div>
 
 <p class="fwb fs13 c2">Приготовление прозрачного наливного пола Элакор-ЭД.</p>
-<p>Соотношение компонентов А : Б – 100 : 48 (по массе).<br>
+<p>Соотношение компонентов А : Б – 100 : 47 (по массе).<br>
 Перемешивание выполнять миксером для красок с частотой вращения 100-200об/мин.<br>
 Предварительно компонент «А» НЕ перемешивать!<br>
 Начать перемешивать компонент «А» и сразу постепенно влить в него компонент «Б».<br>
@@ -150,14 +152,8 @@
 <p class="fwb fs13 c2">Нанесение.</p>
 <ul>
  <li>Для нанесения с заданным расходом применяется: ракля с зубчатыми полотнами или усами; или зубчатый шпатель.</li>
- <li>Для минимальных расходов рекомендуем полотна (Идеальная растекаемость. Прокатка игольчатым валиком НЕ требуется):
-   <ul class="mt0">
-    <li style="list-style-type:circle">зуб S1 – расход 550-600 г/м<sup>2</sup> – толщина слоя 0,50-0,55мм.</li>
-    <li style="list-style-type:circle">зуб S2 – расход 800-900 г/м<sup>2</sup> – толщина слоя 0,75-0,85мм.</li>
-   </ul>
- </li>
- <li>При толщине 1мм и более прокатать свежеуложенный слой игольчатым валиком для удаления всех пузырьков воздуха.</li>
- <li>Для полной прозрачности толщина слоя должна быть не более 5мм.</li>
+ <li>После распределения Наливного пола необходимо прокатать свежеуложенный слой игольчатым валиком для удаления всех пузырьков воздуха.</li>
+ <li>Для полной прозрачности толщина слоя должна быть не более 6мм.</li>
 </ul>
 
 <p><span>Выдержка после нанесения</span>, при температуре +10…+20°С: через 3дня – пешеходная нагрузка, через 7 дней – полная нагрузка.</p>
@@ -174,7 +170,7 @@
 
 <table class="tsrt"><tbody>
 <tr><th>Наименование показателя</th><th style="width:80px">Значение</th></tr>
-<tr><td class="tdl">Массовое отношение компонентов А:Б<br><span class="c1">Внимание!</span> Соотношение может меняться. Точное соотношение указано на этикетке компонента «А».</td><td>100:48</td></tr>
+<tr><td class="tdl">Массовое отношение компонентов А:Б<br><span class="c1">Внимание!</span> Соотношение может меняться. Точное соотношение указано на этикетке компонента «А».</td><td>100:47</td></tr>
 <tr>
  <td class="tdl">Массовая доля нелетучих веществ, %</td>
  <td>100</td>
@@ -245,8 +241,8 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">18сен23</div>
+<div id="dateDoc">18ноя24</div>
 
 <div class="pb_hidden">
- <img src="/img/bottles/prozrachnyj-nalivnoj-pol.jpg" alt="">
+ <img src="/img/bottles/ed_np_2k_prozr.jpg" alt="">
 </div>

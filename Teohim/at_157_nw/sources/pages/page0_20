@@ -5,7 +5,7 @@ $m1=' style="color:#f5530e; background:#ffffff;"'; $m1f='color:#f5530e;backgroun
   <li><l1 id="10" style="font-size:15px;<?php if($pb_page==1010) print $m1f; ?>" title="Все материалы Элакор - описания, цены.">Материалы - ЦЕНЫ</l1></li>
   <li><l1 id="23" style="font-size:15px;<?php if($pb_page==1023) print $m1f; ?>" title="Расчет покрытий Элакор: количество и цена материалов, стоимость работ.">КАЛЬКУЛЯТОР полов</l1></li>
   <li><l1 id="25"<?php if($pb_page==1025) print $m1; ?> title="Помощник выбора покрытий Элакор в зависимости от задач, условий эксплуатации и т.п."><span style="font-weight:normal; letter-spacing:1px;">Помощник выбора</span></l1></li>
-  <li><l0 id="221"<?php if($pb_page==221) print $m1; ?> title="Купить материалы или заказать выполнение работ «под ключ»."><span style="font-weight:normal; letter-spacing:1px;">Заказ</span></l0></li>
+  <li><l0 id="221"<?php if($pb_page==221) print $m1; ?> title="Купить материалы или заказать выполнение работ «под ключ»."><span style="font-weight:normal; letter-spacing:1px;">Как Заказать</span></l0></li>
 </ul>
 <ul id="dl_menu_second">
   <li class="dlli"><l1 id="21"<?php if($pb_page==1021) print $m2; if($pb_page==1254 || $pb_page==1255 || $pb_page==1251) print $m4; ?>><?php if($pb_page==1021 || $pb_page==1254 || $pb_page==1255 || $pb_page==1251) print '- &nbsp;'; else print '<span class="fs15 fwb">+</span> '; ?>Промышленные полы</l1>

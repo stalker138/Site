@@ -7,7 +7,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
- <p class="mt0 fwb">Элакор-ПУ - Резиновый наливной пол ЦЕНА</p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[30][0] ?></span> Элакор-ПУ - Резиновый наливной пол ЦЕНА</p>
  <?php print fmtr2(30); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(30,'<?php print str_replace('%','',$mtr[30][1]); ?>')">Купить Резиновый наливной пол</div>

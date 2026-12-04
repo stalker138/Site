@@ -4,7 +4,7 @@
 <div class="px10b"></div><div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0">Элакор-ЭД Грунт-2К/60 - <strong>эпоксидная грунтовка цена</strong></p>
+<p class="mt0"><span class="fwn"><?php print $mtr[43][0] ?></span> Элакор-ЭД Грунт-2К/60 - <strong>эпоксидная грунтовка цена</strong></p>
 <?php print fmtr2(43); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(43,'<?php print str_replace('%','',$mtr[43][1]); ?>')">Купить эпоксидную грунтовку</div>
@@ -20,7 +20,6 @@
 <tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
 <tr><td>10кг</td><td>+ 2,5кг</td><td>= <span>12,5кг</span></td></tr>
 <tr><td>20кг</td><td>+ 5кг</td><td>= <span>25кг</span></td></tr>
-<tr><td>40кг</td><td>+ 10кг</td><td>= <span>50кг</span></td></tr>
 <tr><td colspan="3" style="height:1px"></td></tr>
 <tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
 <tr><td colspan="3">0,8 + 0,2 = 1кг - цена <?php print fc50(43,1,150); ?>р</td></tr>

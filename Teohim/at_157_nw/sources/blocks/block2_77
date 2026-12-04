@@ -5,7 +5,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-МБ1 <strong>Флюат – цена</strong> КОНЦЕНТРАТ</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[227][0] ?></span> Элакор-МБ1 <strong>Флюат – цена</strong> КОНЦЕНТРАТ</p>
 <?php print fmtr2(227); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(227,'<?php print str_replace('%','',$mtr[227][1]); ?>')">Купить Флюат</div>
@@ -18,7 +18,7 @@
 <div class="dfas">
 <table class="tfas" style="padding:3px 5px"><tbody>
 <tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>П/п канистры:<br>5, 10, 30л.
+<tr><td><div class="px5"></div>П/п канистры:<br>10, 30л.
 <div class="px5"></div>
 <span>Образец-пробник:</span><br>1л – цена <?php print fc50(227,1,150); ?>р.</td></tr>
 </tbody></table>

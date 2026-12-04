@@ -4,13 +4,13 @@
 <div class="fleft">
 <p><strong>Полиуретан-цементный наливной пол</strong> <span class="fs13">Элакор-ПЦ Т2</span><br>
 Трехкомпонентный самонивелирующийся состав<br>
-для устройства покрытий толщиной 4-6мм.</p>
+для устройства покрытий толщиной 5-7мм.</p>
 </div>
 <p class="fright"><l1 id="69" class="fwb">все Полиуретан-цементные полы</l1></p>
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
- <p class="mt0 fwb">Элакор-ПЦ Т2 - Полиуретан-цементный наливной пол - цена.</p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[126][0] ?></span> Элакор-ПЦ Т2 - Полиуретан-цементный наливной пол - цена.</p>
  <?php print fmtr2(126); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(126,'<?php print str_replace('%','',$mtr[126][1]); ?>')">Купить Полиуретан цементный наливной пол</div>
@@ -198,7 +198,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">10сен23</div>
+<div id="dateDoc">12авг24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/pu_pz_t2.jpg" alt="">

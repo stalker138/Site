@@ -5,7 +5,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb"><strong>Однокомпонентный Матовый лак ЦЕНА</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[97][0] ?></span> <strong>Однокомпонентный Матовый лак ЦЕНА</strong></p>
 <?php print fmtr2(97); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(97,'<?php print 'Лак Матовый (однокомпонентный)'; ?>')">Купить Матовый лак однокомпонентный</div>

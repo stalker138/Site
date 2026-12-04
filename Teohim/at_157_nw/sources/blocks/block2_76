@@ -1,11 +1,11 @@
 <h1>Силер для бетона</h1>
-<p class="fwb"><strong>Силер</strong> – акриловая влагоудерживающая пропитка для бетона, бетонных полов, топпинга.</p>
+<p class="fwb"><strong>Силер</strong> – полимерная влагоудерживающая пропитка для бетона, бетонных полов, топпинга.</p>
 <p class="mt3">Другие названия: кюринг топпинга, пропитка кюринг для бетона, мембранообразующая пропитка, пропитка – мембранообразователь.</p>
 <div class="px10b"></div>
 <div class="px10"></div>
 
 <div class="dmtrl">
- <p class="mt0 fwb">Элакор-ПУ <span>Силер цена</span></p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[105][0] ?></span> Элакор-ПУ <span>Силер цена</span></p>
  <?php print fmtr2(105); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(105,'<?php print str_replace('%','',$mtr[105][1]); ?>')">Купить Силер</div>

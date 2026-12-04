@@ -195,21 +195,21 @@
 *end*32
 
 *number*33
-*options*		0000000000
+*options*		1000000000
 *file*			text0_33
-*name*			empty33
+*name*			mtr, idCen, Цены на все материалы из файла /sys/materials (в каждом DIVe для материала по 6 SPANов с ценами)
 *end*33
 
 *number*34
-*options*		0000000000
+*options*		1000000000
 *file*			text0_34
-*name*			empty34
+*name*			mtrt, idCent  = С ТАРОЙ = Цены на все материалы из файла /sys/materials_new (в каждом DIVe для материала по 6 SPANов с ценами, Тара
 *end*34
 
 *number*35
-*options*		0000000000
+*options*		1000000000
 *file*			text0_35
-*name*			empty35
+*name*			КОРЗИНА - блок-ссылка с краткой информацией поверх контента.
 *end*35
 
 *number*36
@@ -363,15 +363,15 @@
 *end*60
 
 *number*61
-*options*		0000000000
+*options*		1000000000
 *file*			text0_61
-*name*			empty61
+*name*			JS - Всплыващие подказки для прайс-листа
 *end*61
 
 *number*62
-*options*		0000000000
+*options*		1000000000
 *file*			text0_62
-*name*			empty62
+*name*			PHP Вывод WA/Telegram на страницах представительств
 *end*62
 
 *number*63

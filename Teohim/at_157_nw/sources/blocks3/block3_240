@@ -1,17 +1,17 @@
 <h1>Сертификат пожарной безопасности «Элакор МБ2»</h1>
 <div class="px5"></div>
-<a class="pdf2" href="/pub/sert/05/pozh-sert-elakor-mb2.pdf" target="_blank" title="">Скачать</a>
+<?php print '<a class="pdf2" href="/pub/sert/05/pozh-sert-elakor-mb2.pdf?'.filemtime($pb_root.'pub/sert/05/pozh-sert-elakor-mb2.pdf').'" target="_blank">Скачать</a>'; ?>
 <a href="#text" class="fright mt10">Текстовый вариант</a>
 <div class="px5"></div>
 
-<div class="otzitem"><img src="/img/srt/pozh-sert-elakor-mb2.jpg" alt="Сертификат пожарной безопасности «Элакор МБ2»"/></div>
+<div class="otzitem"><img src="/img/srt/pozh-sert-elakor-mb2-2024.jpg" alt="Сертификат пожарной безопасности «Элакор МБ2»"/></div>
 <div class="px10"></div>
 
 <div class="h18i" id="text">Текстовый вариант</div>
+
+<?php if (1==2) { ?>
 <div class="px10b"></div>
-
-
-<div class="h16srt">СИСТЕМА ДОБРОВОЛЬНОЙ СЕРТИФИКАЦИИ «БЕЗОПАСНОСТЬ И КАЧЕСТВО»</div>
+<div class="h16srt">СИСТЕМА ДОБРОВОЛЬНОЙ СЕРТИФИКАЦИИ ПОЖАРНОЙ БЕЗОПАСНОСТИ</div>
 <div class="h14srt">Свидетельство о регистрации № РОСС RU.И559.04.ЖР00</div>
 <div class="h16srt">СЕРТИФИКАТ СООТВЕТСТВИЯ</div>
 <div class="h14srt">№ ССБК.RU.ПБ25.Н00622&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;№ ПС <span class="c1">007294</span></div>
@@ -41,3 +41,4 @@
 
 <p class="fleft">Руководитель (заместитель руководителя) органа по сертификации<br>Эксперт (эксперты)</p>
 <p class="fright">А.В Беляков<br>А.В. Колчин</p>
+<?php } ?>

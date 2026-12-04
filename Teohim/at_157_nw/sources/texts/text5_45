@@ -1,3 +1,21 @@
+<?php
+function f_print_wa($n_tel='', $wa=0, $tg=0) {//вывод значков WhatsApp/Telegram
+  $out='';
+  if ($n_tel == "") return;
+  if ($wa==0 && $tg==0) return;
+  $out='<div style="margin:0; padding:0; position:relative; top:2px;">';
+  if ($wa!=0) {
+  $out.=' &nbsp; <a class="consult" href="https://api.whatsapp.com/send?phone='.$n_tel.'"><img src="/img/css/whatsapp.png" alt="Связаться WhatsApp" title="Связаться WhatsApp" style="width:16px;"></a>';
+  }
+  if ($tg!=0) {
+  $out.=' &nbsp; <a class="consult" href="https://t.me/+'.$n_tel.'"><img src="/img/css/telegram.png" alt="Связаться Telegram" title="Связаться Telegram" style="width:16px;"></a>';
+  }
+  $out.='</div>';
+  print $out;
+}
+
+?>
+
 <p class="fwb">Официальный представитель ООО «ТэоХим»:  по Дальневосточному Федеральному округу, в т.ч. Хабаровский край, Амурская область, Еврейская АО, Магаданская область, Камчатский край, Сахалинская область.</p>
 <h2 class="h14p">ООО «ТЭОХИМ-ДВ»</h2>
 <?php if($pb_page==3125) { ?><p><em>г. Хабаровск, Пр-кт 60 лет Октября, д. 170 (региональный склад)</em></p>
@@ -6,11 +24,11 @@
 <table class="tbl2">
 <tbody>
 <tr><td style="width:200px"><span>Руководитель</span>:</td><td colspan="3">Морозов Сергей Анатольевич</td></tr>
-<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+74212209381">+7 (4212) 20-93-81</a></div></td><td>&nbsp;<!--+7 (4212) 25-49-51--></td><td>&nbsp;</td></tr>
-<tr><td><span>Сотовый</span>:</td><td><div><a href="tel:+79141589381">+7 914 158 93 81</a></div></td><td>&nbsp;<!--+7 914 772 49 51--></td><td>&nbsp;</td></tr>
-<tr><td><span>Отдел продаж</span>:</td><td><div><a href="tel:+79144076648">+7 914 407 66 48</a> Антон</div></td><td>&nbsp;<!--+7 914 772 49 51--></td><td>&nbsp;</td></tr>
+<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+74212209381">+7 4212 20-93-81</a></div></td><td>&nbsp;<!--+7 (4212) 25-49-51--></td><td>&nbsp;</td></tr>
+<tr><td style="padding:3px 0"><span>Сотовый</span>:</td><td style="padding:0"><div><a href="tel:+79141589381">+7 914 158-93-81</a><?php f_print_wa('79141589381', 1) ?></div></td><td>&nbsp;<!--+7 914 772 49 51--></td><td>&nbsp;</td></tr>
+<tr><td style="padding:3px 0"><span>Отдел продаж</span>:</td><td style="padding:0"><div><a href="tel:+79144076648">+7 914 407-66-48</a><?php f_print_wa('79144076648', 0, 1) ?> Антон</div></td><td>&nbsp;<!--+7 914 772 49 51--></td><td>&nbsp;</td></tr>
 <?php if($pb_page==3125) { ?>
-<tr><td><span>Финансовый отдел</span>:</td><td><div><a href="tel:+79141545484">+7 914 154 54 84</a></div></td><td>&nbsp;<!--+7 914 772 49 51--></td><td>&nbsp;</td></tr>
+<tr><td><span>Финансовый отдел</span>:</td><td><div><a href="tel:+79141545484">+7 914 154-54-84</a></div></td><td>&nbsp;<!--+7 914 772 49 51--></td><td>&nbsp;</td></tr>
 <?php }?>
 <tr><td><span>E-mail</span>:</td><td colspan="3"><span id="dpIDmail">&nbsp;</span></td></tr>
 <?php if($pb_page==3029) { ?>

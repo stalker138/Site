@@ -7,7 +7,7 @@
 <div class="px10b"></div><div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Грунт-Цинк - Цинковый грунт эпоксидный - цена.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[163][0] ?></span> Грунт-Цинк - Цинковый грунт эпоксидный - цена.</p>
 <?php print fmtr2(163); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(163,'<?php print str_replace('%','',$mtr[163][1]); ?>')">Купить Эпоксидный цинковый грунт (грунтовку)</div>

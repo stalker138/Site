@@ -18,7 +18,7 @@ $pl[26]='<l2 id="71" onclick="'.$gtagmtr.'">';  // </l2> 1.4.3. Полиурет
 //$pl[26]='<a href="https://teohim.ru/downloads/poliuretan-nalivnoj-pol-napolnennyi.pdf?'.filemtime($pb_root.'downloads/poliuretan-nalivnoj-pol-napolnennyi.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.4.3. Полиуретановый наливной пол Наполненный
 $pl[27]='<l2 id="60" onclick="'.$gtagmtr.'">'; // </l2> 1.4.1. Полиуретановый наливной пол Классик
 $pl[28]='<l2 id="68" onclick="'.$gtagmtr.'">'; // </l2> Наливной пол Эластичный-1
-$pl[29]='<l2 id="62" onclick="'.$gtagmtr.'">'; // </l2> Антистатический полиуретановый наливной пол
+$pl[29]='<l2 id="62" onclick="'.$gtagmtr.'">'; // </l2> Антистатический полиуретановый наливной пол АСТ-7
 $pl[30]='<l2 id="69" onclick="'.$gtagmtr.'">'; // </l2> Наливной пол Эластичный-2 (Наливной Резиновый пол)
 $pl[31]='<a href="https://teohim.ru/downloads/poliuretan-naliv-pol-sk-prof.pdf?'.filemtime($pb_root.'downloads/poliuretan-naliv-pol-sk-prof.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.4.9. Полиуретановый наливной пол СК ПРОФ
 $pl[32]='<l2 id="72" onclick="'.$gtagmtr.'">'; // </l2> 1.4.4. Наливной пол БР (без растворителя)
@@ -41,23 +41,26 @@ $pl[46]='<a href="https://teohim.ru/downloads/elakor-edv-lak-v.pdf?'.filemtime($
 // $pl[47]='<a href="https://teohim.ru/downloads/elakor-edv-nalivnoy-pol-v-120422.pdf" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.5. Наливной пол-В - водный эпоксидный наливной пол
 $pl[48]='<a href="https://teohim.ru/downloads/elakor-edv-emal-v.pdf?'.filemtime($pb_root.'downloads/elakor-edv-emal-v.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.4. Эмаль-В – водоразбавляемая эпоксидная краска 
 $pl[49]='<l2 id="15" onclick="'.$gtagmtr.'">';  // </l2> Эмаль-2К/100 - эпоксидная краска
-$pl[51]='<a href="https://teohim.ru/downloads/epoxide-emal2k80.pdf?'.filemtime($pb_root.'downloads/epoxide-emal2k80.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> Эмаль 2К-80
-$pl[52]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-emal-ast-7.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-ast-7.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> // 3.7. %Антистатическая краска% - Люкс АСТ-7, АСТ-6 (светостойкая)
+$pl[51]='<a href="https://teohim.ru/downloads/epoxide-emal2k80.pdf?'.filemtime($pb_root.'downloads/epoxide-emal2k80.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 3.7. Эмаль 2К-80 АСТ-7
+$pl[52]='<l2 id="55" onclick="'.$gtagmtr.'">';  // </l2> // 3.8. %Антистатическая краска% - Люкс АСТ-7 (светостойкая)
 $pl[53]='<l2 id="16" onclick="'.$gtagmtr.'">';  // </l2> Лак-2К - эпоксидный лак (прозрачный светостойкий)
 $pl[54]='<a href="https://teohim.ru/downloads/elakor-edv-lak-v-gl.pdf?'.filemtime($pb_root.'downloads/elakor-edv-lak-v-gl.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.2. Лак-В - Глянцевый эпоксидный лак (водоразбавляемый)
-$pl[57]='<l2 id="59" onclick="'.$gtagmtr.'">';  // </l2> 2.4.1. Эпоксидный наливной пол Классик
-$pl[58]='<l2 id="58" onclick="'.$gtagmtr.'">';  // </l2> 2.4.2. Эпоксидный наливной пол Промышленный
+$pl[56]='<l2 id="62" rel="nofollow">'; // </l2> Антистатический полиуретановый наливной пол АСТ-6
+$pl[57]='<l2 id="59" onclick="'.$gtagmtr.'">';  // </l2> 2.4.2. Эпоксидный наливной пол Классик АСТ-6
+$pl[58]='<l2 id="58" onclick="'.$gtagmtr.'">';  // </l2> 2.4.1. Эпоксидный наливной пол Промышленный
 //$pl[58]='<a href="https://teohim.ru/downloads/epoksid-nalivnoj-pol-promyshlennyj.pdf?'.filemtime($pb_root.'downloads/epoksid-nalivnoj-pol-promyshlennyj.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.4.1. Эпоксидный наливной пол Промышленный
 // $pl[59]='<l2 id="64" onclick="'.$gtagmtr.'">';  // </l2> Эпоксидный наливной пол Г1 (группа горючести Г1)
 $pl[60]='<a href="https://teohim.ru/downloads/epoksid-nalivnoj-pol-dekor.pdf?'.filemtime($pb_root.'downloads/epoksid-nalivnoj-pol-dekor.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.4.5. Эпоксидный наливной пол ДЕКОР
-$pl[61]='<l2 id="65" onclick="'.$gtagmtr.'">';  // </l2> Наливной пол Белый Экстра (чистый белый цвет)
+$pl[61]='<l2 id="65" onclick="'.$gtagmtr.'">';  // </l2> Наливной пол Белый (чистый белый цвет)
 $pl[62]='<a href="https://teohim.ru/downloads/ed-naliv-pol-sk-prof.pdf?'.filemtime($pb_root.'downloads/ed-naliv-pol-sk-prof.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.4.7. Эпоксидный наливной пол СК ПРОФ
 $pl[63]='<l2 id="66" onclick="'.$gtagmtr.'">';  // </l2> Прозрачный наливной пол (для 3D полов)
 $pl[64]='<l2 id="53" onclick="'.$gtagmtr.'">';  // </l2> Смола АРТ – прозрачная смола для заливки
-$pl[65]='<l2 id="67" onclick="'.$gtagmtr.'">';  // </l2> Антистатический наливной пол (токопроводящий)
+$pl[65]='<l2 id="67" onclick="'.$gtagmtr.'">';  // </l2> Антистатический наливной пол (токопроводящий) АСТ-7
 $pl[66]='<l2 id="36" onclick="'.$gtagmtr.'">';  // </l2> 3.2. АСТ Пропитка
-$pl[67]='<a href="https://teohim.ru/downloads/ast-sk-prof-pol.pdf?'.filemtime($pb_root.'downloads/ast-sk-prof-pol.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 3.8. Элакор-ЭД АСТ Наливной пол СК ПРОФ
+$pl[67]='<a href="https://teohim.ru/downloads/ast-sk-prof-pol.pdf?'.filemtime($pb_root.'downloads/ast-sk-prof-pol.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 3.6. Элакор-ЭД АСТ Наливной пол СК ПРОФ АСТ-7
 $pl[68]='<a href="https://teohim.ru/downloads/elakor-ed-in-sostav.pdf?'.filemtime($pb_root.'downloads/elakor-ed-in-sostav.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.7.5. Элакор-ЭД Инъекционный состав
+$pl[69]='<l2 id="67" rel="nofollow">';  // </l2> Антистатический наливной пол (токопроводящий) АСТ-6
+$pl[70]='<l2 id="59" onclick="'.$gtagmtr.'">';  // </l2> 2.4.3. Эпоксидный наливной пол Классик АСТ-7
 $pl[71]='<l2 id="18" onclick="'.$gtagmtr.'">';  // </l2> Шпатлёвка-2К - эпоксидная шпатлевка
 $pl[72]='<l2 id="17" onclick="'.$gtagmtr.'">';  // </l2> Шпатлёвка-2К БП - эпоксидная шпатлевка
 $pl[73]='<l2 id="30" onclick="'.$gtagmtr.'">';  // </l2> 2.5.3. Ремонтный эпоксидный состав (ровнитель для пола)
@@ -72,18 +75,23 @@ $pl[79]='<l2 id="20" onclick="'.$gtagmtr.'">';  // </l2> 1.1.1. Грунт-П - 
 $pl[81]='<l2 id="21" onclick="'.$gtagmtr.'">';  // </l2> Грунт-25 - полиуретановая грунтовка
 $pl[83]='<l2 id="22" onclick="'.$gtagmtr.'">';  // </l2> Грунт-2К/50 - грунтовка глубокого проникновения
 $pl[85]='<l2 id="23" onclick="'.$gtagmtr.'">';  // </l2> Грунт-2К/40 - максимально глубокая грунтовка
+$pl[90]='<a href="https://teohim.ru/downloads/epoxide-emal2k80.pdf?'.filemtime($pb_root.'downloads/epoxide-emal2k80.pdf').'" rel="nofollow" target="_blank">';  // </a> 3.7.1.Эмаль 2К-80 АСТ-6
+$pl[91]='<l2 id="55" rel="nofollow">';  // </l2> // 3.8.1. %Антистатическая краска% - Люкс АСТ-6 (светостойкая)
+$pl[92]='<a href="https://teohim.ru/downloads/ast-sk-prof-pol.pdf?'.filemtime($pb_root.'downloads/ast-sk-prof-pol.pdf').'" rel="nofollow" target="_blank">';  // </a> 3.6.1. Элакор-ЭД АСТ Наливной пол СК ПРОФ АСТ-6
 $pl[93]='<l2 id="25" onclick="'.$gtagmtr.'">';  // </l2> Лак для камня, кирпича
 // $pl[95]='<l2 id="26" onclick="'.$gtagmtr.'">';  // </l2> 1.3.2. Лак Полуматовый , блеск 25-30% (однокомпонентный)
 // $pl[97]='<l2 id="27" onclick="'.$gtagmtr.'">';  // </l2> 1.3.3. Лак Матовый , блеск 9-11% (однокомпонентный)
-$pl[97]='<a onclick="'.$gtagmtr.'" href="/downloads/pu-2k-lak-matovyj.pdf?'.filemtime($pb_root.'downloads/pu-2k-lak-matovyj.pdf').'" target="_blank">';  // </a> 1.3.3. Лак 2К Матовый двухкомпонентный
+$pl[97]='<l2 id="51" onclick="'.$gtagmtr.'">';  // </l2> 1.3.3. Лак 2К Матовый двухкомпонентный
 $pl[101]='<l2 id="28" onclick="'.$gtagmtr.'">';  // </l2> Лак Универсальный – однокомпонентный
-$pl[105]='<l2 id="76" onclick="'.$gtagmtr.'">';  // </l2> Силер - влагоудерживающая пропитка для бетона, топпинга
+$pl[105]='<l2 id="76" onclick="'.$gtagmtr.'">';  // </l2> 1.1.8. Силер - влагоудерживающая пропитка для бетона, топпинга
+$pl[106]='<l2 id="75" onclick="'.$gtagmtr.'">';  // </l2> 1.1.9. Силер-Б - силер без запаха
 
 $pl[111]='<l2 id="31" onclick="'.$gtagmtr.'">';  // </l2> Колор-Паста для полиуретанов
 $pl[115]='<l2 id="32" onclick="'.$gtagmtr.'">';  // </l2> Тонер для цветных лаков
 $pl[119]='<l2 id="34" onclick="'.$gtagmtr.'">';  // </l2> Элакор-ДТ - тиксотропная и матирующая добавка
 // $pl[121]='<l2 id="35" onclick="'.$gtagmtr.'">';  // </l2> Элакор-ДА (антистатическая добавка)
 
+$pl[123]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-t1-ast7.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t1-ast7.pdf').'" target="_blank">';  // </a> 1.5.5. Антистатический Полиуретан-цементный пол Т1 АСТ-7, 3-7мм
 $pl[124]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-t4.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t4.pdf').'" target="_blank">';  // </a> 1.5.4. Полиуретан-цементный пол Т4
 $pl[125]='<l2 id="86" onclick="'.$gtagmtr.'">';  // </l2> 1.5.1. Полиуретан-цементный пол Т1
 $pl[126]='<l2 id="87" onclick="'.$gtagmtr.'">';  // </l2> 1.5.2. Полиуретан-цементный пол Т2
@@ -97,6 +105,7 @@ $pl[129]='<l2 id="89" onclick="'.$gtagmtr.'">';  // </l2> 1.5.7. Полиуре�
 //$pl[129]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-grunt.pdf?'.filemtime($pb_root.'downloads/elakor-pz-grunt.pdf').'" target="_blank">';  // </a> 1.5.7. Полиуретан-цементный грунт
 
 $pl[131]='<l2 id="37" onclick="'.$gtagmtr.'">';  // </l2> Люкс Грунт - двухкомпонентный грунт
+$pl[134]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-emal-elast.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-elast.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.3.1. Люкс Эмаль Эластичная (светостойкая)
 $pl[135]='<l2 id="38" onclick="'.$gtagmtr.'">';  // </l2> Люкс Эмаль - двухкомпонентная краска
 $pl[136]='<l2 id="45" onclick="'.$gtagmtr.'">';  // </l2> 4.2.2. Люкс Эмаль - двухкомпонентная краска полуматовая
 //$pl[136]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pu-ljuks-emal-polumat.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-polumat.pdf').'" target="_blank">';  // </a> 4.2.2. Люкс Эмаль Полуматовая светостойкая 
@@ -203,7 +212,7 @@ $pl2[13]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-2k100.p
 $pl2[81]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-25.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-25.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.5. Грунт-25 - полиуретановая грунтовка (ремонтная)
 $pl2[83]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-2k-50.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-2k-50.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.3. Грунт-2К/50 - грунтовка глубокого проникновения
 $pl2[85]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-2k-40.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-2k-40.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.4. Грунт-2К/40 - максимально глубокая грунтовка 
-$pl2[105]='<a href="https://teohim.ru/downloads/elakorpol/sealer.pdf?'.filemtime($pb_root.'downloads/elakorpol/sealer.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.9. Силер - влагоудерживающая пропитка бетона, топпинга.
+$pl2[105]='<a href="https://teohim.ru/downloads/elakorpol/sealer.pdf?'.filemtime($pb_root.'downloads/elakorpol/sealer.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.8. Силер - влагоудерживающая пропитка бетона, топпинга.
 $pl2[137]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-emal.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-emal.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.2.3. Люкс Эмаль Матовая 
 $pl2[154]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-lak-v-polumat.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-lak-v-polumat.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.6.3. Люкс Лак-В Полуматовый (водный)
 $pl2[157]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-lak-r-elast-gl.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-lak-r-elast-gl.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.9.1. Люкс Лак-Р Эластичный Глянцевый
@@ -216,6 +225,12 @@ $mtr=false; $mtr[]=false; for ($i=1; $i<351; $i++) {
     $pos=strpos($txt,chr(10)); if ($pos==false) break; $str=substr($txt,0,$pos); $txt=substr($txt,$pos+1);
     if ($str!=' ') $mtr[]=explode(chr(9),$str); // $mtr[$i][1]=preg_replace('/\%/','',$mtr[$i][1]);
     else $mtr[]=false;
+}
+$txt=@file_get_contents($pb_root.'sys/materials_new');
+$mtrt=false; $mtrt[]=false; for ($i=1; $i<351; $i++) {
+    $pos=strpos($txt,chr(10)); if ($pos==false) break; $str=substr($txt,0,$pos); $txt=substr($txt,$pos+1);
+    if ($str!=' ') $mtrt[]=explode(chr(9),$str); // $mtrt[$i][1]=preg_replace('/\%/','',$mtrt[$i][1]);
+    else $mtrt[]=false;
 }
 // ПОКРЫТИЯ
 $txt=@file_get_contents($pb_root.'sys/covers'); $pkr=false; $pkr[]=false; for ($i=1; $i<221; $i++) {
@@ -315,7 +330,7 @@ $plf[201]='<l2 id="199">';  // </l2> 201 10.1. Покрытие лаком па�
 $plf[203]='<l1 id="1" class="atemp">';  // </l1>   203 10.0. ССЫЛКА НА ГЛАВНУЮ   Светостойкое покрытие лаком для дерева (полиуретановое, износостойкое, полностью прозрачное)
 $plf[205]='<l1 id="1" class="atemp">';  // </l1>    205 10.0. ССЫЛКА НА ГЛАВНУЮ   Покрытие акриловым лаком для дерева (паропроницаемое, полностью прозрачное)
 $plf[209]='<l1 id="1" class="atemp">';  // </l1>    209 10.0. ССЫЛКА НА ГЛАВНУЮ   Покрытие цветным лаком для дерева (тонирующая пропитка - «лазурь»)
-//$plf[213]='<l2 id="198">';  // </l2> 213 10.2. Цветное покрытие для дерева (полиуретановое, износостойкое)
+//$plf[213]='<l2 id="198">';   // </l2> 213 10.2. Цветное покрытие для дерева (полиуретановое, износостойкое)
 $plf[219]=''; // 219 Правила ЭКСПЛУАТАЦИИ - Полиуретановые наливные полы 
 $plf[220]=''; // 220 Правила ЭКСПЛУАТАЦИИ - Эпоксидные наливные полы
 
@@ -378,7 +393,9 @@ $plc[]='<l2 id="236" class="blk_cover_calc" title="Расчет количест
 $plc[]=''; $plc[]=''; $plc[]='';    //    90 91 92
 $plc[]='<l2 id="237" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    93 94
 $plc[]='<l2 id="238" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    95
-$plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';    //    96 97 98 99 100
+$plc[]='';   //    96
+$plc[]='<l2 id="239" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    //  </l2>  97
+$plc[]=''; $plc[]=''; $plc[]='';    //    98 99 100
 
 $plc[]='<l1 id="174" class="blk_cover_calc" title="Химическая очистка бетона, бетонного пола" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l1>    101 102
 $plc[]=''; $plc[]='';    // </l1>    103 104
@@ -501,7 +518,7 @@ $plt[]=''; //$plt[]='<l2 id="198" class="blk_cover_tech" title="Покрытие
 $plt[]=''; $plt[]=''; $plt[]=''; $plt[]=''; $plt[]=''; $plt[]=''; $plt[]='';  //    214 - 220
 
 /* **************************************************  */
-//Ссылки на скачку PDF-файлов $pdwnl
+//Ссылки на скачку PDF-файлов $pdwnl ИНСТРУКЦИИ
 
 $pdwnl[11]='<'.'a href="/instructions/poliuretanovaja-propitka.pdf?'.filemtime($pb_root.'instructions/poliuretanovaja-propitka.pdf').'" class="tpdf" target="_blank" title="Полиуретановая пропитка ТЕХНОЛОГИЯ'; 
 $pdwnl[13]='<'.'a href="/instructions/propitka-glubokaja.pdf?'.filemtime($pb_root.'instructions/propitka-glubokaja.pdf').'" class="tpdf" target="_blank" title="Пропитка глубокого проникновения ТЕХНОЛОГИЯ';
@@ -576,9 +593,12 @@ $pdwnl[220]='<'.'a href="/instructions/ekcpluataciya-epoksidnye-nalivnye-poly.pd
 /* =============================================================== ФУНКЦИИ ДЛЯ МАТЕРИАЛОВ =============================================================== */
 
 // Для Материалов - шапка таблицы (десктоп)
-$th='<tr><th class="thml" style="width:365px">Описание материала</th><th>10-39кг</th><th>40-199кг</th><th>200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:30px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
+$th='<tr><th class="thml" style="padding-left:7px;width:370px"><div style="float:left;width:33px;text-align:left">Код</div>Описание материала<</th><th style="width:42px">10-39кг</th><th style="width:45px">40-199кг</th><th style="width:45px">200-499кг</th><th style="width:45px">500-1тн</th><th style="width:42px">1-3тн</th><th style="width:42px">от 3тн</th><th style="width:25px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
+$th5='<tr><th class="thml" style="padding-left:7px;width:365px"><div style="float:left;width:33px;text-align:left">Код</div>Описание материала</th><th>10-39кг</th><th>40-199кг</th><th>200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:25px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
 $thp='<tr><th>10-39кг</th><th>40-199кг</th><th style="white-space:nowrap">200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:30px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
 //$dthm='<tr><th class="thml fs11" style="width:360px">Описание материала</th><th>10-39кг</th><th>40-199кг</th><th>200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:40px">&nbsp;</th></tr>';
+$th7='<tr><th class="thml" style="padding-left:7px;min-width:430px;"><div style="float:left;width:33px;text-align:left">Код</div>Описание материала</th><th style="width:15px"></th><th>10-39кг</th><th>40-199кг</th><th>200-499</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:25px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
+$thp8='<tr><th>10-39кг</th><th>40-199кг</th><th style="white-space:nowrap">200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th><th style="width:30px;"></th><th style="width:30px">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th></tr>';
 
 // Для покрытий fcvr3()
 $tbl1='<div><table class="tmtr" style="box-shadow:none;background:#eeeeee;"><tbody><tr><th rowspan="2" style="width:340px">Перейти в подробный расчет:</th><th colspan="3"><span class="fs12" style="font-weight:bold">Цена за 1 м2, руб.</span></th><th colspan="3"><span class="fs12" style="font-weight:bold">Стоимость за всю площадь, руб.</span></th></tr><tr><th style="width:40px;">Мат-лы</th><th style="width:40px;">Работы</th><th class="fwb" style="width:45px;">Мат+Раб</th><th style="width:70px;">Материалы</th><th style="width:65px;">Работы</th><th class="fwb" style="width:70px;">Мат + Раб</th></tr>';
@@ -602,14 +622,14 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
     $name = $nm;
     if ($n==52){$fs9=' style="font-size:11px;"'; $nm2='- Люкс АСТ-7, АСТ-6</span> <span style="font-size:11px;">(светостойкая)';}
-    if ($n==105){$fs9=' style="font-size:9px;"';}
+    if ($n==105||$n==106){$fs9=' style="font-size:9px;"';}
     if ($n==163){$fs9=' style="font-size:11px;"';}
     if ($m[$n]!=false){
         $out='<tr><td class="tmdl"><span style="font-weight:normal;font-size:12px">'.$f.'</span> '.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
         $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
-        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
+//        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
         $name=str_replace('%','',$name); $name=str_replace('"',('\\'.'"'),$name);
-        $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $out.='<td></td></tr>'; //$out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
     }
 }
 return $out;
@@ -625,13 +645,13 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
     $name = $nm ? $nm : $m[$n][1];
     if ($n==52){$fs9=' style="font-size:11px;"'; $nm2='- Люкс АСТ-7, АСТ-6</span> <span style="font-size:11px;">(светостойкая)';}
-    if ($n==105){$fs9=' style="font-size:9px;"';}
+    if ($n==105||$n==106){$fs9=' style="font-size:9px;"';}
     if ($n==163){$fs9=' style="font-size:11px;"';}
     if ($m[$n]!=false){
-        $out='<tr><td class="tmdl">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
+        $out='<tr><td class="tmdl">'.$new.'<div style="float:left;padding-right:5px;min-width:30px;font-weight:normal;font-size:12px">'.$f.'</div> '.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
         $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
-        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
-        $name=str_replace('%','',$name); $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+//        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
+        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
     }
     if ($pl[$n]) {
         $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span>'.substr($out,$nm+1);
@@ -654,14 +674,14 @@ if ($n!=59 && $n!=121 && $mtr[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     $out='<div class="px5"></div><table class="tmtr"><tbody><tr><th>10-39кг</th><th>40-199кг</th><th>200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th></tr>';
     // $out='<div class="px5"></div><table class="tmtr"><tbody><tr><th>13-50шт</th><th>51-256шт/th><th>257-640шт</th><th>641-1281шт</th><th>1282-3845кг</th><th>от 3000л</th></tr>';
  } else {
-  if ($n==227||$n==105) {
+  if ($n==227||$n==105||$n==106) {
     $out='<div class="px5"></div><table class="tmtr"><tbody><tr><th>10-39л</th><th>40-199л</th><th>200-499л</th><th>500-1000л</th><th>1000-3000л</th><th>от 3000л</th></tr>';
   } else {
     $out='<div class="px5"></div><table class="tmtr"><tbody><tr><th>10-39кг</th><th>40-199кг</th><th>200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th></tr>';
   }
  }
   $out.='<tr'.((($pb_page>2000 && $pb_page<3000) || ($pb_page>5005 && $pb_page<5009))?' style="height:28px;font-weight:bold"':'').'><td>'.$mtr[$n][3].'</td><td>'.$mtr[$n][4].'</td><td>'.$mtr[$n][5].'</td><td>'.$mtr[$n][6].'</td><td>'.$mtr[$n][7].'</td><td>'.$mtr[$n][8].'</td></tr></tbody></table>';
-  if ($f==false) $out.='<p class="fs11 mt5">Цена с НДС, руб/'.($n==39?'шт':(($n==227||$n==105)?'литр':'кг')).', в зависимости от количества.</p>';
+  if ($f==false) $out.='<p class="fs11 mt5">Цена с НДС, руб/'.($n==39?'шт':(($n==227||$n==105||$n==106)?'литр':'кг')).', в зависимости от количества.</p>';
   else { $f=''.$f; if (strlen($f)>10) $out.='<p class="fs11 mt0">'.$f.'</p>'; }
   $out.='<div class="px5"></div>';
 }
@@ -678,7 +698,7 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if ($m[$n]!=false){
         $out='<tr><td class="tmdl">'.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).' <span>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
         $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
-        $name=str_replace('%','',$name); $out.='<td class="fbuy" onclick="'.$gtagord.'f_b('.$n.',\''.$name.' '.($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" onclick="'.$gtagord.'f_b('.$n.',\''.$name.' '.($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
     }
     if (!$pl[$n]) {
         $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span class="fs12">'.substr($out,$nm+1);
@@ -704,7 +724,61 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if ($m[$n]!=false){
         $out1='<tr><td colspan="7" style="height:7px;border:none;background:linear-gradient(to bottom,#a8a8a8 20%,#c8c8c8 40%,#eeeeee 70%,#ffffff 90%);"></td></tr>';
         $out2='<tr><td class="tmdl" id="idtmdl_'.$n.'" colspan="6" style="cursor:pointer;padding-top:2px;line-height:15px">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
-        $name=str_replace('%','',$name); $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out2.='<td rowspan="2"></td></tr>'; // $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $lnk=' onclick="if($.qS('."'#idtmdl_".$n." a'".'))window.location.href=$.qS('."'#idtmdl_".$n." a'".').href"';
+        $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td>';
+    }
+    if ($pl[$n]) {
+        $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'<span>'.substr($out2,$nm+1);
+        $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'</span>'.substr($out2,$nm+1);
+    } else {
+        $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'<span style="font-size:12px; font-weight:bold">'.substr($out2,$nm+1);
+        $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'</span>'.substr($out2,$nm+1);
+    }
+    $m = strpos($out2,'<span> </span>'); if ($m>0) $out2=substr($out2,0,$m).substr($out2,$m+14);
+    $out=$out1.$out2;
+}
+return $out;
+}
+
+// МАТЕРИАЛЫ. Вариант 5. Возвращает отформатированную строку с наименованием материала (основная часть + дополнение). Цены. &#128722 &#128465
+function fmtr5($n=0, $f='',$nm='',$nm2='',$nm1='') {
+global $mtr, $pl;
+$out=''; $m=$mtr; $new='';
+$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
+if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
+    if (!$f) $f=$m[$n][0]; // Номер пункта
+    $name = $nm ? $nm : $m[$n][1];
+    if ($m[$n]!=false){
+        $out='<tr><td class="tmdl">'.$new.'<div style="float:left;min-width:35px;font-weight:normal;font-size:12px">'.$f.'</div> '.(($pl[$n]) ? ('<span class="c2" style="font-size:12px;font-weight:bold">'.$nm1.'</span> '.$pl[$n].$name.'</'.'a>') : $name).($n==52?' <span class="c50p">(АСТ-7, АСТ-6)</span>':'').' <div class="mt-5 lh18"><span class="c50p">'.($nm2 ? $nm2 : $m[$n][2]).'</span></div></td>';
+        $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
+//        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
+        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$nm1.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$nm1.$name.'"></td></tr>';
+    }
+    if ($pl[$n]) {
+        $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span>'.substr($out,$nm+1);
+        $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'</span>'.substr($out,$nm+1);
+    } else {
+        $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span style="font-size:12px; font-weight:bold">'.substr($out,$nm+1);
+        $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'</span>'.substr($out,$nm+1);
+    }
+    $m = strpos($out,'<span> </span>'); if ($m>0) $out=substr($out,0,$m).substr($out,$m+14);
+}
+return $out;
+}
+
+// МАТЕРИАЛЫ. Вариант 6. Возвращает отформатированную строку с наименованием материала (основная часть + дополнение). Цены. &#128722
+function fmtr6($n=0, $f='',$nm='',$nm2='',$nm1='') {
+global $mtr, $pl;
+$m=$mtr; $new='';
+$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
+if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
+    if (!$f) $f=$m[$n][0]; // Номер пункта
+    $name = $nm ? $nm : $m[$n][1];
+    if ($m[$n]!=false){
+        $out1='<tr><td colspan="7" style="height:7px;border:none;background:linear-gradient(to bottom,#a8a8a8 20%,#c8c8c8 40%,#eeeeee 70%,#ffffff 90%);"></td></tr>';
+        $out2='<tr><td class="tmdl" id="idtmdl_'.$n.'" colspan="6" style="cursor:pointer;padding-top:2px;line-height:15px">'.$new.'<div style="float:left;min-width:35px;font-weight:normal;font-size:12px">'.$f.'</div> '.(($pl[$n]) ? ('<span class="c2" style="font-size:12px;font-weight:bold">'.$nm1.'</span> '.$pl[$n].$name.'</'.'a>') : $name).($n==52?' <span class="c50p">(АСТ-7, АСТ-6)</span>':'').' <div style="margin:-1px 0 2px 0"><span class="c50p">'.($nm2 ? $nm2 : $m[$n][2]).'</span></div></td>';
+        $name=str_replace('%','',$name); $out2.='<td rowspan="2"></td></tr>'; // $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="'.$gtagord.'f_b('.$n.',\''.$nm1.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$nm1.$name.'"></td></tr>';
         $lnk=' onclick="if($.qS('."'#idtmdl_".$n." a'".'))window.location.href=$.qS('."'#idtmdl_".$n." a'".').href"';
         $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td>';
     }
@@ -734,6 +808,81 @@ if ($n>9 && $pkr[$n]) {
         $link .= $nm.'</'.'a>'; if ($nm2) $link.=' <span class="fwn" style="font-size:11px">'.$nm2.'</span>';
     } $out2='<tr><td class="tmdl fwb" colspan="6">'.$p.' '.$link.'</td></tr>';
     $out2.='<tr><td id="'.$m_mob.'m'.$n.'">&nbsp;</td><td id="'.$m_mob.'r'.$n.'">&nbsp;</td><td id="'.$m_mob.'mr'.$n.'" class="fwb">&nbsp;</td><td id="'.$m_mob.'mi'.$n.'">&nbsp;</td><td id="'.$m_mob.'ri'.$n.'">&nbsp;</td><td id="'.$m_mob.'mri'.$n.'" class="fwb">&nbsp;</td></tr>';
+    $out=$out1.$out2;
+}
+return $out;
+}
+
+// МАТЕРИАЛЫ. Вариант 7. Возвращает отформатированную строку с наименованием материала (основная часть + дополнение). Цены. &#128722 &#128465
+function fmtr7($n=0, $f='',$nm='',$nm2='',$nm1='') {
+global $mtrt, $pl;
+$out=''; $m=$mtrt; $new=''; $fs9='';
+$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
+if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
+    if (!$f) $f=$m[$n][0]; // Номер пункта
+    $name = $nm ? $nm : $m[$n][1];
+    if ($n==52){$fs9=' style="font-size:11px;"'; }
+    if ($n==105||$n==106){$fs9=' style="font-size:9px;"';}
+    if ($n==163){$fs9=' style="font-size:11px;"';}
+    if ($m[$n]!=false){
+        $out='<tr><td class="tmdl">'.$new.'<div style="float:left;padding-right:5px;min-width:30px;font-weight:normal;font-size:12px">'.$f.'</div> '.(($pl[$n]) ? ('<span class="c2" style="font-size:12px;font-weight:bold">'.$nm1.'</span> '.$pl[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
+        $out.='<td class="dballprice" id="idbld_'.$n.'" title="">?</td>';
+        $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
+//        if ($n==52) { $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
+        $tara=explode('/',$m[$n][17]);
+        $tara[0]=explode(',',$tara[0]); $tara[1]=explode(',',$tara[1]); $tara[2]=explode(',',$tara[2]); $tara[3]=explode(',',$tara[3]);
+        $tara='['.$tara[0][0].','.$tara[0][1].','.$tara[1][0].','.$tara[1][1].','.$tara[2][0].','.$tara[2][1].','.$tara[3][0].','.$tara[3][1].',0,0,0,0]';
+        if ($tara=='[0 ,,,,,,,,0,0,0,0]' || $tara=='[0,,,,,,,,0,0,0,0]') $tara='none';
+        $name=str_replace('%','',$name); if ($nm2==' ') $nm2=''; $nm2 = $nm2 ? $nm2 : $m[$n][2]; if ($nm2==' ') $nm2='';
+        if ($tara=='none' || $m[$n][16]=='0') { $out.='<td></td></tr>'; }
+        else { $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>'; }
+    }
+    if ($pl[$n]) {
+        $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span>'.substr($out,$nm+1);
+        $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'</span>'.substr($out,$nm+1);
+    } else {
+        $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span style="font-size:12px; font-weight:bold">'.substr($out,$nm+1);
+        $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'</span>'.substr($out,$nm+1);
+    }
+    $m = strpos($out,'<span> </span>'); if ($m>0) $out=substr($out,0,$m).substr($out,$m+14);
+}
+return $out;
+}
+// МАТЕРИАЛЫ. Вариант 8. Возвращает отформатированную строку с наименованием материала (основная часть + дополнение). Цены. &#128722
+function fmtr8($n=0, $f='',$nm='',$nm2='',$nm1='') {
+global $mtrt, $pl;
+$out=''; $out1=''; $out2=''; $m=$mtrt; $new=''; $fs9='';
+$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
+/* if($n==21 || $n==30 || $n==31 || $n==38 || $n==40 || $n==45 || $n==46 || $n==47 || $n==48 || $n==50 || $n==52 || $n==60 || $n==64 || $n==73 || $n==128 || $n==129 || $n==164) $new='<div style="float:right;padding:2px;font:bold 12px arial;color:#f00000">new!</div>'; */
+if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
+    if (!$f) $f=$m[$n][0]; // Номер пункта
+    $name = $nm ? $nm : $m[$n][1];
+    if ($n==52){$fs9=' style="font-size:11px;"'; }
+    if ($n==105||$n==106){$fs9=' style="font-size:9px;"';}
+    if ($n==163){$fs9=' style="font-size:11px;"';}
+    if ($m[$n]!=false){
+        $out1='<tr><td colspan="8" style="height:7px;border:none;background:linear-gradient(to bottom,#a8a8a8 20%,#c8c8c8 40%,#eeeeee 70%,#ffffff 90%);"></td></tr>';
+        $out2='<tr><td class="tmdl" id="idtmdl_'.$n.'" colspan="6" style="cursor:pointer;padding-top:2px;line-height:15px">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
+        $out2.='<td rowspan="2" class="dballprice" id="idblm_'.$n.'" title="">?</td>';
+//        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
+        $tara=explode('/',$m[$n][17]);
+        $tara[0]=explode(',',$tara[0]); $tara[1]=explode(',',$tara[1]); $tara[2]=explode(',',$tara[2]); $tara[3]=explode(',',$tara[3]);
+        $tara='['.$tara[0][0].','.$tara[0][1].','.$tara[1][0].','.$tara[1][1].','.$tara[2][0].','.$tara[2][1].','.$tara[3][0].','.$tara[3][1].',0,0,0,0]';
+        if ($tara=='[0 ,,,,,,,,0,0,0,0]' || $tara=='[0,,,,,,,,0,0,0,0]') $tara='none';
+        $name=str_replace('%','',$name); if ($nm2==' ') $nm2=''; $nm2 = $nm2 ? $nm2 : $m[$n][2]; if ($nm2==' ') $nm2='';
+        if ($tara=='none' || $m[$n][16]=='0') { $out2.='<td rowspan="2"></td></tr>'; }
+        else { $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>'; }
+        $lnk=' onclick="if($.qS('."'#idtmdl_".$n." a'".'))window.location.href=$.qS('."'#idtmdl_".$n." a'".').href"';
+        $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td>';
+    }
+    if ($pl[$n]) {
+        $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'<span>'.substr($out2,$nm+1);
+        $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'</span>'.substr($out2,$nm+1);
+    } else {
+        $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'<span style="font-size:12px; font-weight:bold">'.substr($out2,$nm+1);
+        $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'</span>'.substr($out2,$nm+1);
+    }
+    $m = strpos($out2,'<span> </span>'); if ($m>0) $out2=substr($out2,0,$m).substr($out2,$m+14);
     $out=$out1.$out2;
 }
 return $out;
@@ -929,12 +1078,12 @@ $gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
     $name = $nm ? $nm : $m[$n][1];
-    if ($n==105){$fs9=' style="font-size:9px;"';}
+    if ($n==105||$n==106){$fs9=' style="font-size:9px;"';}
     if ($n==163){$fs9=' style="font-size:11px;"';}
     if ($m[$n]!=false){
         $out='<tr><td class="tmdl">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.(($pl2[$n]) ? ($pl2[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
         $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
-        $name=str_replace('%','',$name); $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
     }
     if ($pl2[$n]) {
         $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span>'.substr($out,$nm+1);
@@ -960,7 +1109,7 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if ($n==163){$fs9=' style="font-size:11px;"';}
     if ($m[$n]!=false){
         $out2='<tr><td class="tmdl" id="idtmdl_'.$n.'" colspan="6" style="cursor:pointer;padding-top:2px;line-height:15px" onclick="if($.qS('."'a'".',this))window.location.href=$.qS('."'a'".',this).href">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.(($pl2[$n]) ? ($pl2[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
-        $name=str_replace('%','',$name); $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out2.='<td rowspan="2"></td></tr>'; // $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
         $lnk=' onclick="if($.qS('."'#idtmdl_".$n." a'".'))window.location.href=$.qS('."'#idtmdl_".$n." a'".').href"';
         $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td>';
     }

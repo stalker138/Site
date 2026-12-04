@@ -4,13 +4,13 @@
 <div class="fleft">
 <p><strong>Полиуретан-цементный наливной состав</strong><br>
 <span class="fs13">Элакор-ПЦ Т3</span> - трехкомпонентный состав<br>
-для устройства покрытий толщиной 7-12мм.</p>
+для устройства покрытий толщиной 8-12мм.</p>
 </div>
 <p class="fright"><l1 id="69" class="fwb">все Полиуретан-цементные полы</l1></p>
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
- <p class="mt0 fwb">Т3 - Полиуретан-цементный наливной состав - цена.</p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[127][0] ?></span> Т3 - Полиуретан-цементный наливной состав - цена.</p>
  <?php print fmtr2(127); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(127,'<?php print str_replace('%','',$mtr[127][1]); ?>')">Купить Полиуретан цементный наливной состав</div>
@@ -25,8 +25,8 @@
 <div class="dfas">
 <table class="tfas" style="padding:5px"><tbody>
 <tr><td colspan="2" class="fwb">Фасовка:</td></tr>
-<tr><td>Компонент «А»</td><td class="tar">2,35кг</td></tr>
-<tr><td>Компонент «Б»</td><td class="tar">2,25кг</td></tr>
+<tr><td>Компонент «А»</td><td class="tar">2,4кг</td></tr>
+<tr><td>Компонент «Б»</td><td class="tar">2,2кг</td></tr>
 <tr><td>Компонент «В»</td><td class="tar">25,4кг</td></tr>
 <tr><td class="fwb">Итого Комплект</td><td class="tar fwb">30кг</td></tr>
 </tbody></table>
@@ -129,7 +129,7 @@
 <tr><th>Наименование показателя</th><th style="width:100px;">Значение</th></tr>
 <tr>
  <td class="tdl">Соотношение компонентов А:Б:В, по массе</td>
- <td>2,35 : 2,25 : 25,4</td>
+ <td>2,4 : 2,2 : 25,4</td>
 </tr><tr>
  <td class="tdl">Плотность готового Состава (А+Б+В), кг/л</td>
  <td>2,05 ± 0,02</td>
@@ -197,7 +197,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">12мар24</div>
+<div id="dateDoc">10сен24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/pu_pz_t3.jpg" alt="">

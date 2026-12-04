@@ -2,7 +2,7 @@
 <div class="px15"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ Тонер для Лака (концентрат 50:1) - цена.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[115][0] ?></span> Элакор-ПУ Тонер для Лака (концентрат 50:1) - цена.</p>
 <?php print fmtr2(115); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(115,'<?php print str_replace('%','',$mtr[115][1]); ?>')">Купить Тонер для Лака</div>

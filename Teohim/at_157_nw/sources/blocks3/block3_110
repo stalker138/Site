@@ -1,13 +1,14 @@
 <h1>Наливные полимерные полы Сочи</h1>
+{*text0_62*}
 
-<div class="dtmp"><img src="/img/teohim-s.jpg" alt="ООО «ТэоХим-Юг»"/></div>
+<!--div class="dtmp"><img src="/img/teohim-s.jpg" alt="ООО «ТэоХим-Юг»"/></div-->
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Сочи.</p>
 
 <h2 class="h14p">ООО «ТэоХим-Юг»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Болдырев Сергей Александрович</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79384204470">+7 (938) 420-44-70</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+79384204470">+7 938 420-44-70</a><?php f_print_wa('79384204470', 1) ?></div></td></tr>
 <tr><td><span>Офис продаж:</span></td><td>г. Краснодар, микрорайон 9-й километр, ул. Ярославская, д. 122/3</td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail">&nbsp;</span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-krasnodar.ru" target="_blank">Полимерные наливные полы Сочи</a></td></tr>

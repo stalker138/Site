@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Новокузнецк</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Новокузнецк, Кемеровская область.</p>
 
 <h2 class="h14p">«ТэоХим-Кузбасс»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Маковников Дмитрий Владимирович</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79030777737">+7 (903) 077-77-37</a></div><div><a href="tel:89913758747">+7 (991) 375-87-47</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+79913758747">+7 991 375-87-47</a></div><div><a href="tel:+79030777737">+7 903 077-77-37</a><?php f_print_wa('79030777737', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div><div><span id="dpIDmail2"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-kemerovo.ru/" target="_blank">Полимерные наливные полы Новокузнецк</a></td></tr>
 </tbody>

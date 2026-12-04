@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Донецк</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Донецк, Донецкая Народная Республика.</p>
 
 <h2 class="h14p">ООО «ЦТМ»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель:</span></td><td>Непряхин Василий</td></tr>
-<tr><td><span>Сотовый:</span></td><td><div><a href="tel:+79102453094">+7-910-245-30-94</a></div><div><a href="tel:+79498124367">+7-949-812-43-67</a></div></td></tr>
+<tr><td style="padding:3px 0;"><span>Сотовый:</span></td><td style="padding:0"><div><a href="tel:+79498124367">+7 949 812-43-67</a></div><div><a href="tel:+79102453094">+7 910 245-30-94</a><?php f_print_wa('79102453094', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div><div><span id="dpIDmail2"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-donbass.ru" target="_blank">Полимерные наливные полы Донецк</a><br><a href="https://ctm36.ru" target="_blank">ctm36.ru</a></td></tr>
 </tbody>

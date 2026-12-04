@@ -24,8 +24,8 @@
 <div class="px10"></div>
 </div>
 <div class="dfbcl2_209">
-<img class="pb_ismall" src="/img/209-1.jpg" onclick="$.zoomImg(this,'/img/209-1.jpg',200,25,415,551,'Антитепловизионное одеяло',-25);" title="Антитепловизионное одеяло" alt="Антитепловизионное одеяло" />
-<img class="pb_ismall" src="/img/209-2_.jpg" style="float:right;margin:10px 20px 0 0;" onclick="$.zoomImg(this,'/img/209-2_.jpg',200,25,378,564,'Антитепловизионное одеяло в чехле',-25);" title="Антитепловизионное одеяло в чехле" alt="Антитепловизионное покрывало в чехле" />
+<img class="pb_ismall" src="/img/ando1_s.jpg" onclick="$.zoomImg(this,'/img/ando1.jpg',200,25,1020,1280,'Антитепловизионное одеяло, сторона 1',-25);" title="Антитепловизионное одеяло, сторона 1" alt="Антитепловизионное одеяло, сторона 1" />
+<img class="pb_ismall" src="/img/ando2_s.jpg" style="float:right;margin:10px 20px 0 0;" onclick="$.zoomImg(this,'/img/ando2.jpg',200,25,981,1280,'Антитепловизионное одеяло, сторона 2',-25);" title="Антитепловизионное одеяло, сторона 2" alt="Антитепловизионное одеяло, сторона 2" />
 <div class="px10"></div>
 </div>
 </div>
@@ -37,14 +37,14 @@
 </div>
 <div class="dfbcl2_209">
 <div class="px10"></div>
-<div class="fwb fs13">Тел. <a class="consult" href="tel:+79066576350" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">+7-906-657-6350</a> (WhatsApp, Telegram)</div>
+<div class="fwb fs13">Тел. <a class="consult" href="tel:+79066576350" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">+7-906-657-6350</a> &nbsp;<a class="consult" style="position:relative; top:2px;" href="https://api.whatsapp.com/send?phone=79066576350"><img src="/img/css/whatsapp.png" style="width:16px;"></a> &nbsp;<a class="consult" style="position:relative; top:2px;" href="https://t.me/+79066576350"><img src="/img/css/telegram.png" style="width:16px;"></a></div>
 </div>
 </div>
 <div class="px10b"></div>
 <div class="px5"></div>
 <p><span class="fs13 c2">ХАРАКТЕРИСТИКИ</span></p>
 <p class="mt5">- <span>Размер 205х150см</span>.<br>
-- <span>Окраска: мох/мох</span>.<br>
+- <span>Окраска: Серый город (сторона 1) / Болото арк (сторона 2)</span>.<br>
 - Размер в свёрнутом виде в чехле – примерно: диаметр 25см, длина 45см. Масса с чехлом – около 1,2кг.<br>
 - Полная защита от осадков – покрывало полностью водонепроницаемо.<br>
 - Антидроновое покрывало поставляется в сумке-чехле.</p>
@@ -74,3 +74,7 @@
 <div class="px10"></div>
 <div id="dateDoc">15апр24</div><div class="px0"></div>
 
+<div class="pb_hidden">
+ <img src="/img//img/ando1.jpg" alt="">
+ <img src="/img//img/ando2.jpg" alt="">
+</div>

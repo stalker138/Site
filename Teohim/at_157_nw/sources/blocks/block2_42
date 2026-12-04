@@ -4,7 +4,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
-<p class="mt0 fwb">«Люкс» Лак-Р <strong>Полиуретановый Матовый лак цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[145][0] ?></span> «Люкс» Лак-Р <strong>Полиуретановый Матовый лак цена</strong></p>
 <?php print fmtr2(145); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(145,'<?php print str_replace('%','',$mtr[145][1]); ?>')">Купить Полиуретановый Матовый лак</div>

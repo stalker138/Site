@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Лак-60 - <strong>полиуретановый лак для бетона цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[23][0] ?></span> Лак-60 - <strong>полиуретановый лак для бетона цена</strong></p>
 <?php print fmtr2(23); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(23,'<?php print str_replace('%','',$mtr[23][1]); ?>')">Купить полиуретановый лак</div>
@@ -15,7 +15,7 @@
 <div class="dfas">
 <table class="tfas" style="padding:3px 5px"><tbody>
 <tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>Металлическая тара:<br>10, 20, 50, 200кг
+<tr><td><div class="px5"></div>Металлическая тара:<br>10, 20кг
 <div class="px5"></div>
 <span>Образец-пробник:</span><br>1кг – цена <?php print fc50(23,1,150); ?>р.</td></tr>
 </tbody></table>

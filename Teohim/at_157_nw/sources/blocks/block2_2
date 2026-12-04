@@ -6,7 +6,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb fs13">Полиуретановый двухкомпонентный грунт цена</p>
+<p class="mt0 fwb fs13"><span class="fwn"><?php print $mtr[13][0] ?></span> Полиуретановый двухкомпонентный грунт цена</p>
 <?php print fmtr2(13); ?>
 <div class="px10"></div>
 <div id="idsal" style="float:none" onclick="f_b(13,'<?php print str_replace('%','',$mtr[13][1]); ?>')">Купить Полиуретановый грунт двухкомпонентный</div>
@@ -20,9 +20,10 @@
 <table class="tfas" style="padding:2px"><tbody>
 <tr><td colspan="3" class="fwb">Фасовка:</td></tr>
 <tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>9кг</td><td>+ 6кг</td><td>= <span>15кг</span></td></tr>
 <tr><td>18кг</td><td>+ 12кг</td><td>= <span>30кг</span></td></tr>
-<tr><td>45кг</td><td>+ 30кг</td><td>= <span>75кг</span></td></tr>
+<tr><td colspan="3" style="height:1px"></td></tr>
+<tr class="c50p"><td>Под заказ</td><td>(+18р/кг) :</td></tr>
+<tr class="c50p"><td>9кг</td><td>+ 6кг</td><td>= <span>15кг</span></td></tr>
 <tr><td colspan="3" style="height:1px"></td></tr>
 <tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
 <tr><td colspan="3">0,45 + 0,3 = 0,75кг - цена <?php print fc50(13,0.75,150); ?>р</td></tr>

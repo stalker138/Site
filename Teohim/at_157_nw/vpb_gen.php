@@ -25,15 +25,16 @@ $tmp3='error¡</span>Неправильная ссылка'.$spanr;
 
 // Генерация
 for ($j=0; $j<8; $j++) {
-  if ($v_index>0) $j=$v_index-1; $txt=$tx[$j]; $pos0=0;
+  if ($v_index>0) $j=$v_index-1; $txt=$tx[$j]; $pos0=0; $v_priority=0;
   for ($i=1; $i<1000; $i++) {
 	if ($v_number!=0) $i=$v_number; $pos=strpos($txt,'*number*'.$i.chr(10),$pos0); if ($pos==false) {
 		if ($v_number!=0) { print 'error¡</span>'.$px5.'Отсутствует страница'.$spanr.'page'.$j.'_'.$i.'</span>'.$px5.'Перезагрузите админку ( совместный доступ ).'.$spanr; exit; }
 		$pos=strpos($txt,'*number*',$pos0); if ($pos!=false && $pos>=$pos0) {
 			$pos1=strpos($txt,chr(10),$pos); if ($pos1==false) { print $tmt1.$pba_files[$j].'.php'; exit; }
-			$i=(int)substr($txt,$pos+8,$pos1-$pos-8); 
+			$i=(int)substr($txt,$pos+8,$pos1-$pos-8);
 		} else { $i=1000; continue; }
-	} $pos0=$pos+8; $pos1=strpos($txt,'*end*'.$i.chr(10),$pos); $v_link=strpos($txt,'*link*'.$t3,$pos);
+	} $pos1=strpos($txt,'*options*',$pos); $v_priority=(int)substr($txt,$pos1+13,1);
+	$pos0=$pos+8; $pos1=strpos($txt,'*end*'.$i.chr(10),$pos); $v_link=strpos($txt,'*link*'.$t3,$pos);
 	if ($pos1==false || $v_link==false || $v_link>$pos1) { print $tmt1.$pba_files[$j].'.php'; exit; }
 	$t=@file_get_contents($pb_path_pages.'page'.$j.'_'.$i); if($t==false) { if($v_number!=0) { print 'ok¡Отсутствует содержимое страницы'.$spanr.'page'.$j.'_'.$v_number.'</span>'; exit; } else continue; }
 	$pos2=strpos($txt,chr(10),$v_link); $v_link=substr($txt,$v_link+9,$pos2-$v_link-9); // $v_link - URL страницы для генерации.
@@ -52,7 +53,7 @@ for ($j=0; $j<8; $j++) {
 	$pos2=strpos($txt,'*keyw*'.$t3,$pos); $pos2+=9; $pos3=strpos($txt,chr(10),$pos2); if ($pos2==false || $pos3==false || $pos2<$pos || $pos3<$pos2) { print $tmt1.$pba_files[$j].'.php'; exit; }
 	$v_keyw=trim(substr($txt,$pos2,$pos3-$pos2)); $v_keyw = (empty($v_keyw)||$v_keyw=='empty') ? ' ' : htmlspecialchars($v_keyw);
 	$pos2=strpos($txt,'*desc*'.$t3,$pos); $pos2+=9; $pos3=strpos($txt,chr(10),$pos2); if ($pos2==false || $pos3==false || $pos2<$pos || $pos3<$pos2) { print $tmt1.$pba_files[$j].'.php'; exit; }
-	$v_desc=trim(substr($txt,$pos2,$pos3-$pos2)); $v_desc = (empty($v_desc)||$v_desc=='empty') ? ' ' : htmlspecialchars($v_desc);	$v_desc=str_replace('{1}','Опыт 27 лет, более 10000 объектов.',$v_desc);
+	$v_desc=trim(substr($txt,$pos2,$pos3-$pos2)); $v_desc = (empty($v_desc)||$v_desc=='empty') ? ' ' : htmlspecialchars($v_desc);	$v_desc=str_replace('{1}','Опыт 28 лет, более 10000 объектов.',$v_desc);
 
 		$t=preg_replace('/\t/',$pb_replace_tab,$t);
 		$t=preg_replace('/\r/','',$t);
@@ -66,7 +67,7 @@ for ($j=0; $j<8; $j++) {
 	//  Проверка и вставка системного шаблона {*tpl0*} - если он указан
 	$pos2=strpos($t,'{*tpl0*}',0); if ($pos2!=false) { // Если вставлять title,keywords,description необходимо ТОЛЬКО php-файлам, то раскомментировать 1 и 3 строки ниже.
 	  // $file=$v_link; if (substr($file,-1)=='/') $file.=$pb_main_file; if (substr($file,-4)=='.php') {
-		$t=substr($t,0,$pos2).'<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>'.$v_title.'</title><meta name="description" content="'.$v_desc.'"/><meta name="keywords" content="'.$v_keyw.'"/><meta name="generator" content="Vcorp generator (www.vcorp.ru/generator/)"/>'.substr($t,$pos2+8);
+		$t=substr($t,0,$pos2).'<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>'.$v_title.'</title><meta name="description" content="'.$v_desc.'"/><meta name="keywords" content="'.$v_keyw.'"/>'.substr($t,$pos2+8);
 	  // }
 	} $t=preg_replace('/{\*tpl0\*}/i','',$t);
 	$pos2=0; // Замена {*tplN*} на содержимое
@@ -76,7 +77,10 @@ for ($j=0; $j<8; $j++) {
 		$pos3=strpos($t,'*}',$pos2); $pos4=strpos($t,'{*',$pos2+2);
 		if ($pos3==false || ($pos3>0 && $pos4>0 && $pos3>$pos4)) { if ($n>0) { print $t1.'{*tpl'.$n.$t2; exit; } }
 		if ($n==0) $pos2+=2; else {
-			$repl=@file_get_contents($pb_path_templates.'tpl'.$n); if ($repl==false) $repl=''; $t=substr($t,0,$pos2).$repl.substr($t,$pos3+2);
+			$repl=@file_get_contents($pb_path_templates.'tpl'.$n); if ($repl==false) $repl='';
+			if($v_priority>0 && $n==4) { $repl=chr(10).'<meta name="robots" content="index, follow, noarchive"/>'.chr(10).$repl; }
+			if($v_priority==0 && $n==4) { $repl=chr(10).'<meta name="robots" content="noindex, nofollow, noarchive"/>'.chr(10).$repl; }
+			$t=substr($t,0,$pos2).$repl.substr($t,$pos3+2);
 			$pos2+=strlen($repl);
 		}
 	}
@@ -204,63 +208,6 @@ for ($j=0; $j<8; $j++) {
 		@rewind($fh); if (-1==@fwrite($fh,$t)) { @fflush($fh); @fclose($fh); print 'error¡Не удалось записать файл:'.$px5.$file; exit; }
 		else { @ftruncate($fh,ftell($fh)); }
 		@fflush($fh); @fclose($fh); @chmod($file, $pb_attr_files);
-
-	/* БЛОК - ВЕРСИЯ ДЛЯ ПЕЧАТИ */
-	// Вырезка контента из сгенерированной страницы
-	if (($j>2 && j<5) || ($j==0 && $i>=$pb_sitemap_start && $i<220) || ($j==1 && $i!=23) || ($j==2 && ($i<201 || $i>300))) {
-		if ($j==1 && $i==10) {
-			$pos3=strpos($t,'<!--mobilePrice-->'); $pos4=strpos($t,'<!--/mobilePrice-->'); if($pos3!=false && $pos4!=false) {
-				$t=substr($t,0,$pos3).substr($t,$pos4+19);
-			}
-		}
-		$v_c='<!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>'.$v_title.'</title><link rel="icon" href="/favicon.ico" type="image/ico"/>';
-		$v_c.='<meta name="author" content="ООО ТэоХим"/><meta name="copyright" lang="ru" content="ООО ТэоХим"/><meta name="owner" content="ООО ТэоХим"/><meta name="generator" content="Vcorp generator (www.vcorp.ru/generator/)"/>';
-		$v_c.='<meta name="robots" content="noindex, nofollow"/><link rel="canonical" href="https://teohim.ru'.$v_link.'"/>';
-
-		$v_c.='<link rel="stylesheet" href="/cssjs/';
-		if ($j!=1 || ($i!=1 && $i!=14)) $v_c.='a';
-		$v_c.='print_014.css" type="text/css" media="all"/>';
-
-		$pos3=strpos($t,'<style type="text/css">',0); $pos4=strpos($t,'</style>',0);
-		$pos3=substr($t,$pos3,$pos4-$pos3); // Получение уникального CSS страницы
-		$pos4=strpos($pos3,'@media',0); if ($pos4!==false) $pos3=substr($pos3,0,$pos4);
-		$v_c.=$pos3.'.temp1_price,#id_oc_all { display:none; }</style>';
-
-		$v_c.='<script>document.addEventListener("DOMContentLoaded", f_opener, false); function f_opener(){ var t,p1,p2; if(window["opener"]) { t=window.opener.document.getElementById("dcontent").innerHTML; p1=t.indexOf("<!--mobilePrice-->"); p2=t.indexOf("<!--/mobilePrice-->"); if(p1>0 && p2>0)t=t.substr(0,p1)+t.substr(p2+19); document.getElementById("dcontent").innerHTML = t; } else window.close(); }</script>';
-		$v_c.='</head><body><div id="main_p"><div class="px10"></div><div id="teohim_pl"></div><div id="teohim_pr"><p class="tac fwb fs14">ООО «ТэоХим»</p><p>Москва: <span>(495) 221-22-52</span><br>Россия: <span>8-800-100-50-10</span></p></div>';
-		$v_c.='<div id="link_p"><a href="javascript:void(window.print())">Печать</a></div><div class="px10b"></div><div class="px10"></div>';
-		$v_c.='<div id="dcontent" style="float:none; margin:0 auto; min-height:auto;">';
-		$v_c.='</div><div id="pb_page">'.($j*1000+$i).'</div></div>';
-		$v_c.='<script type="text/javascript" charset="UTF-8" src="/cssjs/vcorp_js_0002.js"></script>';
-		$v_c.='<script type="text/javascript" charset="UTF-8" src="/cssjs/js_020.js"></script><script></script>';
-		$v_c.='</body></html>';
-
-		// Запись сгенерированного php - файла по указанному URL ( в папку /print/ )
-		$file=$v_link; if (substr($file,-1)=='/') $file.=$pb_main_file;
-		if (substr($file,0,1)=='/') $file=substr($file,1);
-		$file=$pb_path_root.'print/'.$file; $v_lnk='/print/'.$v_link;
-		// Следующую одну строку можно закомментировать, если в директории рядом с php-файлом /index.php  МОЖЕТ находиться не связанный с ним html-выдачей файл /index.html
-		if ($pb_main_file=='index.php' && substr($file,-10)==('/'.$pb_main_file)) { $fh=substr($file,0,strlen($file)-3).'html'; if (file_exists($fh)) @unlink($fh); } // Удаление кеша (файла /index.html)
-		@chmod($file, $pb_attr_files); $fh=@fopen($file,'w');
-		if ($fh==false) {
-			$ar=explode('/',$v_lnk); $r=$pb_path_root; $r=substr($r,0,strlen($r)-1); $cnt=count($ar); $c=0;
-			if ($cnt>0) {
-			  $cnt-=1; foreach ($ar as $af) {
-				if ($af!=trim($af)) { print 'error¡</span>Неправильный URL (есть пробелы)'.$t7; exit; }
-				if (!empty($af)) {
-					$r.='/'.$af;
-					if (is_dir($r)==false && $c<$cnt) { @mkdir($r,$pb_attr_folders); @chmod($r,$pb_attr_folders); }
-				} $c+=1;
-			  }
-			  @chmod($file, $pb_attr_files); $fh=@fopen($file,'w');
-			}
-		}
-		if ($fh!=false) {
-			@rewind($fh); if (-1==@fwrite($fh,$v_c)) { @fflush($fh); @fclose($fh); } else { @ftruncate($fh,ftell($fh)); }
-			@fflush($fh); @fclose($fh); @chmod($file, $pb_attr_files);
-		}
-	}
-	/* КОНЕЦ БЛОКА - ВЕРСИЯ ДЛЯ ПЕЧАТИ */
 
 	}
 

@@ -7,7 +7,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb"><strong>Средство для очистки цена</strong> - Концентрат</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[231][0] ?></span> <strong>Средство для очистки цена</strong> - Концентрат</p>
 <?php print fmtr2(231); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(231,'<?php print str_replace('%','',$mtr[231][1]); ?>')">Купить Средство для очистки</div>

@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Оренбург</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Оренбург, Оренбургская область.</p>
 
 <h2 class="h14p">ООО «ТэоХим-Оренбург»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель:</span></td><td>Тропп Олег Евгеньевич</td></tr>
-<tr><td><span>Телефон:</span></td><td><a href="tel:+79325502151">+7 (932) 550 21 51</a></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><a href="tel:+79325502151">+7 932 550-21-51</a><?php f_print_wa('79325502151', 1, 1) ?></td></tr>
 <tr><td><span>E-mail</span>:</td><td><span id="dpIDmail"></span></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://orenburg-teohim.ru" target="_blank">Полимерные наливные полы Оренбург</a></td></tr>
 </tbody>

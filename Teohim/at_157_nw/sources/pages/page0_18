@@ -13,7 +13,7 @@ $st1=' class="pb_ms" style="border-bottom:none; background:#d0d0d0;"'; $st2=' st
   <li<?php print ($pb_page==1010)?$st:''; ?>><div></div><?php if ($pb_page!=1010) print '<l1 id="10">'; ?><span>Материалы &nbsp;-&nbsp; ЦЕНЫ</span><?php if ($pb_page!=1010) print '</l1>'; ?></li>
   <li<?php print ($pb_page==1023)?$st:''; ?>><div></div><?php if ($pb_page!=1023) print '<l1 id="23">'; ?><span>Калькулятор</span><?php if ($pb_page!=1023) print '</l1>'; ?></li>
   <li<?php print ($pb_page==1025)?$st:''; ?>><div></div><?php if ($pb_page!=1025) print '<l1 id="25">'; ?><span>Помощник выбора</span><?php if ($pb_page!=1025) print '</l1>'; ?></li>
-  <li<?php print ($pb_page==221)?$st1:$st2; ?>><div></div><?php if ($pb_page!=221) print '<l0 id="221">'; ?><span>Заказ</span><?php if ($pb_page!=221) print '</l0>'; ?></li>
+  <li<?php print ($pb_page==221)?$st1:$st2; ?>><div></div><?php if ($pb_page!=221) print '<l0 id="221">'; ?><span>Как Заказать</span><?php if ($pb_page!=221) print '</l0>'; ?></li>
   </menu>
 </li>
 <li class="<?php print ($pb_page==1005 || $pb_page==1021 || $pb_page==1051 || $pb_page==1053 || $pb_page==1069 || $pb_page==1251 || $pb_page==1254 || $pb_page==1255 || $pb_page==1101 || $pb_page==1102 || $pb_page==1169 || $pb_page==2061 || $pb_page==2063 || $pb_page==2081 || $pb_page==2083 || ($pb_page>1000 && $pb_page<1005) || ($pb_page>1040 && $pb_page<1044) || ($pb_page>1150 && $pb_page<1154) || ($pb_page>1160 && $pb_page<1164))?'pb_mo':'pb_mc'; ?>"><div></div><span class="fwb fs14">Полы</span>

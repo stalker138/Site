@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Кызыл</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Кызыл, Республика Тыва.</p>
 
 <div class="h14p" style="">«ТэоХим-Сибирь» </div>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Маковников Евгений Владимирович</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+73902352131">+7 (3902) 35-21-31</a></div><div><a href="tel:+79024673214">+7 902-467-32-14</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+73902352131">+7 3902 35-21-31</a></div><div><a href="tel:+79024673214">+7 902 467-32-14</a><?php f_print_wa('79024673214', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-tyva.ru/" target="_blank">Наливные полимерные полы Кызыл</a></td></tr>
 </tbody>

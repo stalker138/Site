@@ -15,7 +15,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Эластобетон-А1 – <strong>добавка для бетона цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[243][0] ?></span> Эластобетон-А1 – <strong>добавка для бетона цена</strong></p>
 <?php print fmtr2(243); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(243,'<?php print str_replace('%','',$mtr[243][1]); ?>')">Купить химическую добавку в бетон</div>
@@ -29,7 +29,7 @@
 <div class="dfas">
 <table class="tfas" style="padding:3px 5px"><tbody>
 <tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>П/п канистры:<br>5кг, 10кг, 40кг.
+<tr><td><div class="px5"></div>П/п канистры:<br>12кг, 40кг.
 <div class="px5"></div>
 <span>Образец-пробник:</span><br>1кг – цена <?php print fc50(243,1,150); ?>р.</td></tr>
 </tbody></table>

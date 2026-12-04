@@ -4,7 +4,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
-<p class="mt0 fwb">Связующее-2К/Т - <strong>эпоксидный компаунд цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[75][0] ?></span> Связующее-2К/Т - <strong>эпоксидный компаунд цена</strong></p>
 <?php print fmtr2(75); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(75,'<?php print str_replace('%','',$mtr[75][1]); ?>')">Купить эпоксидный компаунд</div>

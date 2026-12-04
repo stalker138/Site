@@ -17,7 +17,7 @@
 *number*3
 *options*		1000000000
 *file*			block5_3
-*name*			Тест ОТЗЫВЫ
+*name*			ТЕСТ - ПОКРЫТТИЯ - ПОЛИМЕРНЫЕ - Покрытие с песком полиуретановое - «Каменный ковер»
 *end*3
 
 *number*4
@@ -35,7 +35,7 @@
 *number*6
 *options*		1000000000
 *file*			block5_6
-*name*			ТЕСТ ФОТО - Покрытия для асфальта 22
+*name*			ТЕСТ ВИДЕО
 *end*6
 
 *number*7
@@ -111,21 +111,21 @@
 *end*18
 
 *number*19
-*options*		0000000000
+*options*		1000000000
 *file*			block5_19
-*name*			empty19
+*name*			ПУСТО
 *end*19
 
 *number*20
-*options*		0000000000
+*options*		1000000000
 *file*			block5_20
-*name*			empty20
+*name*			Контакты копия
 *end*20
 
 *number*21
 *options*		0000000000
 *file*			block5_21
-*name*			empty21
+*name*			Контакты старая версия сохранена 15.10.24
 *end*21
 
 *number*22

@@ -5,7 +5,7 @@
 <div class="px10"></div>
 <div class="px0b"></div>
 <div class="div_mc">
-<h3 class="divh3">Приборы Контроля<span></span></h3><div class="px0"></div>
+<h3 class="divh3">1. Приборы Контроля<span></span></h3><div class="px0"></div>
 <div style="box-shadow:4px 4px 7px 0 #999999;">
 <table class="tsrt">
     <tbody>
@@ -38,7 +38,7 @@
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3">Для полимерных наливных полов <span>(ракли, вкладыши, игольчатый валик, иглоступы…)</span></h3><div class="px0"></div>
+<h3 class="divh3">2. Для полимерных наливных полов <span>(ракли, вкладыши, игольчатый валик, иглоступы…)</span></h3><div class="px0"></div>
 <div style="box-shadow:4px 4px 7px 0 #999999;">
 <table class="tsrt">
     <tbody>
@@ -51,21 +51,21 @@
         </tr>
         <tr>
             <td class="tdl">Подошва Stayer для наливных полов (иглоступы), 25мм</td>
-            <td class="prtd1">1150р.</td>
+            <td class="prtd1">1200р.</td>
             <td>шт</td>
             <td>6</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/5_9.jpg',200,20,1200,800,'Подошва Stayer для наливных полов (иглоступы), 25мм',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Валик Игольчатый Stayer, 75х250мм</td>
-            <td class="prtd1">875р.</td>
+            <td class="prtd1">790р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/stayer75_250.jpeg',200,20,1200,900,'Валик Игольчатый Stayer, 75х250мм',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Валик Игольчатый Stayer, 75х400мм</td>
-            <td class="prtd1">1500р.</td>
+            <td class="prtd1">1700р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/stayer75_400.jpg',200,20,990,727,'Валик Игольчатый Stayer, 75х400мм',-10)"></td>
@@ -128,7 +128,7 @@
         </tr>
         <tr>
             <td class="tdl">Разбавитель-К, п/п кан. 10л, 30л</td>
-            <td class="prtd1">200р.</td>
+            <td class="prtd1">250р.</td>
             <td>л</td>
             <td></td>
             <td></td>
@@ -141,7 +141,7 @@
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3">Маршалит, Кварц-мука, Кварц окатанный, Декор <span>(чипсы, блёстки)</span></h3><div class="px0"></div>
+<h3 class="divh3">3. Маршалит, Кварц-мука, Кварц окатанный, Декор <span>(чипсы, блёстки)</span></h3><div class="px0"></div>
 <div style="box-shadow:4px 4px 7px 0 #999999;">
 <table class="tsrt">
     <tbody>
@@ -244,7 +244,7 @@
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3">Кисти, Валики, Щетки, Ручки, Скотч <span></span></h3><div class="px0"></div>
+<h3 class="divh3">4. Кисти, Валики, Щетки, Ручки, Скотч <span></span></h3><div class="px0"></div>
 <div style="box-shadow:4px 4px 7px 0 #999999;">
 <table class="tsrt">
     <tbody>
@@ -259,19 +259,19 @@
             <td class="tdl">Кисть, натур. щетина, 20мм</td>
             <td class="prtd1">25р.</td>
             <td>шт</td>
-            <td>29</td>
+            <td>12</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_1.jpg',200,20,600,600,'Кисть, натур. щетина, 20мм',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Кисть, натур. щетина, 50мм</td>
-            <td class="prtd1">45р.</td>
+            <td class="prtd1">50р.</td>
             <td>шт</td>
             <td>12</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_2.jpg',200,20,600,600,'Кисть, натур. щетина, 50мм',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Кисть, натур. щетина, 100мм</td>
-            <td class="prtd1">85р.</td>
+            <td class="prtd1">97р.</td>
             <td>шт</td>
             <td>12</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_3.jpg',200,20,600,600,'Кисть, натур. щетина, 100мм',-10)"></td>
@@ -306,14 +306,14 @@
         </tr>
         <tr>
             <td class="tdl">Валик &quot;Нейлон&quot; МИНИ, ворс10мм, 15х110мм</td>
-            <td class="prtd1">62р.</td>
+            <td class="prtd1">65р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_7.jpg',200,20,1000,468,'Валик &quot;Нейлон&quot; МИНИ, ворс10мм, 15х110мм',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Валик &quot;Велюр&quot; МИНИ, ворс 4мм, 15х110мм</td>
-            <td class="prtd1">47р.</td>
+            <td class="prtd1">48р.</td>
             <td>шт</td>
             <td>20</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_9.jpg',200,20,800,600,'Валик &quot;Велюр&quot; МИНИ, ворс 4мм, 15х110мм',-10)"></td>
@@ -334,16 +334,16 @@
         </tr>
         <tr>
             <td class="tdl">Скотч малярный 48х50</td>
-            <td class="prtd1">285р.</td>
+            <td class="prtd1">310р.</td>
             <td>шт</td>
             <td>20</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_12.jpg',200,20,1000,796,'Скотч малярный 48х50',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Скотч упаковочный, прозрачный 48мм х50м</td>
-            <td class="prtd1">125р.</td>
+            <td class="prtd1">135р.</td>
             <td>шт</td>
-            <td></td>
+            <td>6</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_13.jpeg',200,20,1000,796,'Скотч упаковочный, прозрачный 48мм х50м',-10)"></td>
         </tr>
         <tr>
@@ -361,7 +361,7 @@
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3">Шпатели, Миксеры, Пистолет д/герметика<span></span></h3><div class="px0"></div>
+<h3 class="divh3">5. Шпатели, Миксеры, Пистолет д/герметика<span></span></h3><div class="px0"></div>
 <div style="box-shadow:4px 4px 7px 0 #999999;">
 <table class="tsrt">
     <tbody>
@@ -443,7 +443,7 @@
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3">Шлифовальный Инструмент<span></span></h3><div class="px0"></div>
+<h3 class="divh3">6. Шлифовальный Инструмент<span></span></h3><div class="px0"></div>
 <div style="box-shadow:4px 4px 7px 0 #999999;">
 <table class="tsrt">
     <tbody>
@@ -511,7 +511,7 @@
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3">Защита <span>(респираторы, перчатки)</span></h3><div class="px0"></div>
+<h3 class="divh3">7. Защита <span>(респираторы, перчатки)</span></h3><div class="px0"></div>
 <div style="box-shadow:4px 4px 7px 0 #999999;">
 <table class="tsrt">
     <tbody>
@@ -524,7 +524,7 @@
         </tr>
         <tr>
             <td class="tdl">Респиратор РПГ-67 противогазовый (с патронами &quot;А&quot;)</td>
-            <td class="prtd1">950р.</td>
+            <td class="prtd1">1700р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/8_1.jpeg',200,20,1166,1200,'Респиратор РПГ-67 (с патронами &quot;А&quot;)',-10)"></td>
@@ -625,7 +625,7 @@
     </tr>
     <tr>
         <td class="tdl">Таблица Цветов "RAL" К-7</td>
-        <td class="prtd1">3500р.</td>
+        <td class="prtd1">4200р.</td>
         <td>шт</td>
         <td></td>
         <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/1_2.jpg',200,20,750,750,'Таблица Цветов &quot;RAL&quot; К-7',-10)"></td>
@@ -644,4 +644,4 @@
 <p class="mt5"><l0 id="214" class="fwb">Полимерный МДИ</l0> – продажа полиизоцианата WANNATE PM-200, минимальная цена.</p>
 <p class="mt5"><span><l1 id="2">Полимерные наливные полы</l1>  – описания, материалы, цены, технология</span></p>
 </div>
-<div id="dateDoc">23июл24</div><div class="px0"></div>
+<div id="dateDoc">02дек24</div><div class="px0"></div>

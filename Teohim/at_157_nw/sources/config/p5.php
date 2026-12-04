@@ -25,11 +25,11 @@
 *number*3
 *options*		1000000000
 *file*			page5_3
-*name*			Тест ОТЗЫВЫ
-*link*			/test/1/
-*title*			Тест ОТЗЫВЫ
-*keyw*			Тест ОТЗЫВЫ
-*desc*			Тест ОТЗЫВЫ
+*name*			ТЕСТ - ПОКРЫТТИЯ - ПОЛИМЕРНЫЕ - Покрытие с песком полиуретановое - «Каменный ковер»
+*link*			/polymer/pokrytie-peskom/1/
+*title*			ТЕСТ - Покрытие с песком. Каменный ковер. От ПРОИЗВОДИТЕЛЯ
+*keyw*			ТЕСТ - покрытие с песком, покрытия с песком, каменный ковер, наполненное покрытие
+*desc*			ТЕСТ - Полиуретановое покрытие наполненное песком - покрытие «Каменный ковер» для бетоных полов , особо износостойкое
 *end*3
 
 *number*4
@@ -55,11 +55,11 @@
 *number*6
 *options*		1100000000
 *file*			page5_6
-*name*			ТЕСТ ФОТО - Покрытия для асфальта 22
-*link*			/test/photo/
-*title*			ТЕСТ ФОТО - Покрытия для асфальта 22
-*keyw*			ТЕСТ ФОТО - Покрытия для асфальта 22
-*desc*			ТЕСТ ФОТО - Покрытия для асфальта 22
+*name*			ТЕСТ ВИДЕО
+*link*			/test/video/
+*title*			ТЕСТ ВИДЕО
+*keyw*			ТЕСТ ВИДЕО
+*desc*			ТЕСТ ВИДЕО
 *end*6
 
 *number*7
@@ -183,21 +183,21 @@
 *end*18
 
 *number*19
-*options*		0000000000
+*options*		1000000000
 *file*			page5_19
-*name*			empty19
+*name*			ПУСТО
 *link*			empty
 *title*			empty
-*keyw*			empty
-*desc*			empty
+*keyw*			
+*desc*			
 *end*19
 
 *number*20
 *options*		0000000000
 *file*			page5_20
-*name*			empty20
-*link*			empty
-*title*			empty
+*name*			Контакты копия
+*link*			/contacts/1/
+*title*			Контакты копия
 *keyw*			empty
 *desc*			empty
 *end*20
@@ -205,9 +205,9 @@
 *number*21
 *options*		0000000000
 *file*			page5_21
-*name*			empty21
-*link*			empty
-*title*			empty
+*name*			Контакты старая версия сохранена 15.10.24
+*link*			/contacts/2/
+*title*			Контакты старая версия сохранена 15.10.24
 *keyw*			empty
 *desc*			empty
 *end*21

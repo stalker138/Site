@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ <strong>«Эко»-Лак-60 - цена</strong>.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[209][0] ?></span> Элакор-ПУ <strong>«Эко»-Лак-60 - цена</strong>.</p>
 <?php print fmtr2(209); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(209,'<?php print str_replace('%','',$mtr[209][1]); ?>')">Купить «Эко - Лак-60»</div>
@@ -15,7 +15,7 @@
 <div class="dfas">
 <table class="tfas" style="padding:3px 5px"><tbody>
 <tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>Металлическая тара:<br>10, 20, 50, 200кг
+<tr><td><div class="px5"></div>Металлическая тара:<br>10, 20кг
 <div class="px5"></div>
 <span>Образец-пробник:</span><br>1кг – цена <?php print fc50(209,1,150); ?>р.</td></tr>
 </tbody></table>

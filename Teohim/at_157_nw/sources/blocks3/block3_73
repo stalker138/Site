@@ -1,11 +1,13 @@
 <h1>Наливные полимерные полы Махачкала</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Махачкала, Республика Дагестан.</p>
 
 <h2 class="h14p">ООО «ТэоХим-Строй»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred" style="max-width: 180px;"><span>Генеральный директор</span>:</td><td>Сафонов Игорь Владимирович</td></tr>
-<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+79100021238">+7 (910) 002-12-38</a></div></td></tr>
+<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+78007077757">+7 800 707-77-57</a></div><div><div><a href="tel:+74951077757">+7 495 107-77-57</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>WhatsApp</span>:</td><td style="padding:0"><div itemprop="telephone"><a href="https://api.whatsapp.com/send?phone=79100077710">+7 910 007-77-10</a><?php f_print_wa('79100077710', 1) ?></div></td></tr>
 <tr><td></td></tr>
 <tr><td colspan="2"><span>Купить материал / заказать работу:</span>:</td><td></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>

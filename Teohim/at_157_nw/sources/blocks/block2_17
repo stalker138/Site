@@ -3,7 +3,7 @@
 <p>Естественный цвет – около RAL 1013. Без растворителей, без запаха при нанесении.</p>
 <div class="px10b"></div><div class="px10"></div>
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ЭД Шпатлевка-2К БП - <strong>эпоксидная шпатлевка цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[72][0] ?></span> Элакор-ЭД Шпатлевка-2К БП - <strong>эпоксидная шпатлевка цена</strong></p>
 <?php print fmtr2(72); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(72,'<?php print str_replace('%','',$mtr[72][1]); ?>')">Купить эпоксидную шпатлевку</div>
@@ -18,7 +18,6 @@
 <tr><td colspan="3" class="fwb">Фасовка:</td></tr>
 <tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
 <tr><td>25,6кг</td><td>+ 3,2кг</td><td>= <span>28,8кг</span></td></tr>
-<tr><td>60,8кг</td><td>+ 7,6кг</td><td>= <span>68,4кг</span></td></tr>
 <tr><td colspan="3" class="fwb">Фасовка под заказ:</td></tr>
 <tr><td>12,8кг</td><td>+ 1,6кг</td><td>= <span>14,4кг</td></tr>
 <tr><td colspan="3" style="height:1px"></td></tr>
@@ -45,6 +44,9 @@
 
 <div id="mtr_body_1" class="active">
 
+<div class="fright" style="margin:0 0 0 20px;">
+<?php print '<a class="pdf1" href="https://teohim.ru/downloads/epoksidnaja-shpatlevka-2k-bp.pdf?'.filemtime($pb_root.'downloads/epoksidnaja-shpatlevka-2k-bp.pdf').'" title="Элакор-ЭД Шпатлевка-2К БП. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+</div>
 <p class="fwb fs13 c2">НАЗНАЧЕНИЕ</p>
 <ol>
 <li>Шпаклевание - выравнивание поверхностей из бетона и других минеральных материалов – подготовка под <l1 id="102" class="fwb">эпоксидные полы</l1>.</li>

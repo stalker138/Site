@@ -1,10 +1,11 @@
 <h1>Наливные полимерные полы Белгород</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Белгород.</p>
 <h2 class="h14p">ООО «ОПТИМАГАРАНТСТРОЙ»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Непряхина Илона Владимировна</td></tr>
-<tr><td><span>Сотовый</span>:</td><td><div><a href="tel:89601101017">8-960-110-10-17</a></div><div><a href="tel:89107324495">8-910-732-44-95</a></div><div><a href="tel:89102453094">8-910-245-30-94</a></div></td></tr>
+<tr><td style="padding:3px 0;"><span>Сотовый</span>:</td><td style="padding:0"><div><a href="tel:+79601101017">+7 960 110-10-17</a></div><div><a href="tel:+79102453094">+7 910 245-30-94</a></div><div><a href="tel:+79107324495">+7 910 732-44-95</a><?php f_print_wa('79107324495', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт</span>:</td><td id="dpIDsite"><a href="https://teohim-belgorod.ru/" target="_blank">Наливные полимерные полы Белгород</a></td></tr>
 </tbody>

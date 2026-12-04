@@ -1,14 +1,14 @@
 <h1>Наливные полимерные полы Астрахань</h1>
-
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Астрахань, Астраханская область.</p>
 <h2 class="h14p">ООО «М.И.В.»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Директор</span>:</td><td>Щёкина Екатерина Николаевна</td></tr>
-<tr><td><span>Телефоны:</span></td><td><div><a href="tel:+79173370101">+7(917) 337-01-01</a></div><div><a href="tel:+79173386804">+7(917) 338-68-04</a></div></td></tr>
+<tr><td><span>Телефоны:</span></td><td><div><a href="tel:+79173370101">+7 917 337-01-01</a></div><div><a href="tel:+79173386804">+7 917 338-68-04</a></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail">&nbsp;</span></div><div><span id="dpIDmail2"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-astrahan.ru/" target="_blank">Наливные полимерные полы Астрахань</a></td></tr>
-<tr><td colspan="2"><div>Если не смогли дозвониться то позвоните по номеру: <a href="tel:+79064080101">+7(906) 408-01-01</a></div></td></tr>
+<tr><td colspan="2"><div>Если не смогли дозвониться то позвоните по номеру: <a href="tel:+79064080101">+7 906 408-01-01</a><?php f_print_wa('79064080101', 1, 1) ?></div></td></tr>
 </tbody>
 </table>
 <div class="px10b"></div>

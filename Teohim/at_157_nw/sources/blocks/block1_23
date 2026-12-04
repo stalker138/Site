@@ -23,7 +23,7 @@
 <option value="200">&nbsp;&nbsp;М200 (B15)</option><option value="250">&nbsp;&nbsp;М250 (B20)</option><option value="300" selected>&nbsp;&nbsp;М300 (B22.5)</option><option value="350">&nbsp;&nbsp;М350 (B25)</option></select>
 </td></tr></tbody></table>
 </div>
-<div id="dcalc"><div class="px7"></div>Введите данные<br>в зелёные ячейки.<div class="px8"></div><input type="submit" id="id_sub" value="Пересчитать" onclick="f_i_t('refresh')"/></div>
+<div id="dcalc"><div class="px7"></div>Введите данные<br>в зелёные ячейки.<div class="px8"></div><input type="submit" id="id_sub" value="Пересчитать" onclick="f_refresh()"/></div>
 </div>
 </div>
 
@@ -75,11 +75,18 @@
 <div class="div_mc">
 <h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 5. АНТИСТАТИЧЕСКИЕ полы</h3>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
+<p class="fwb fi c3 ls1">НАЛИВНЫЕ полы Антистатические</p>
+<div class="px5"></div>
 <?php print $tbl1;
 print fcvr3(63,'','','(с лентами)');
 print fcvr3(64,'','','(с лентами)');
 print fcvr3(65,'','','(без лент)');
 print fcvr3(66,'','','(без лент)');
+print $tbl2; ?>
+<div class="px0"></div>
+<p class="mt0 fwb fi c3 ls1">ОКРАСОЧНЫЕ покрытия Антистатические</p>
+<div class="px5"></div>
+<?php print $tbl1;
 print fcvr3(67,'','','(с лентами)');
 print fcvr3(68,'','','(с лентами)');
 print fcvr3(69,'','','(без лент)');
@@ -91,7 +98,7 @@ print $tbl2; ?>
 <div class="div_mc">
 <h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. Полиуретан - Цементные полы.</h3>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
-<?php /* print $tbl1.fcvr3(89,'6.1.').fcvr3(93,'6.2.').$tbl2; .fcvr3(95,'6.3.')*/?>
+<?php print $tbl1.fcvr3(97).$tbl2; /* .fcvr3(93,'6.2.').fcvr3(95,'6.3.')*/?>
 </div>
 <div class="px0b"></div>
 
@@ -136,11 +143,18 @@ print $tbl2; ?>
 <div class="div_mc">
 <h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 5. АНТИСТАТИЧЕСКИЕ полы</h3>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
+<p class="fwb fi c3 ls1">НАЛИВНЫЕ полы Антистатические</p>
+<div class="px5"></div>
 <?php print $tblt23;
 print ftbl23(63);
 print ftbl23(64);
 print ftbl23(65);
 print ftbl23(66);
+print $tblt23end; ?>
+<div class="px10"></div>
+<p class="mt0 fwb fi c3 ls1">ОКРАСОЧНЫЕ покрытия Антистатические</p>
+<div class="px5"></div>
+<?php print $tblt23;
 print ftbl23(67);
 print ftbl23(68);
 print ftbl23(69);
@@ -152,7 +166,7 @@ print $tblt23end; ?>
 <div class="div_mc">
 <h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. Полиуретан - Цементные полы.</h3>
 <div class="px0"></div><p class="divh3span d3span">Цена с НДС</p><div class="px0"></div>
-<?php /* print $tblt23.ftbl23(89,'6.1.').ftbl23(93,'6.2.').$tblt23end; */ ?>
+<?php /* print $tblt23.ftbl23(97).$tblt23end; */ ?>
 </div>
 <div class="px0b"></div>
 </div>
@@ -208,4 +222,3 @@ print $tblt23end; ?>
 
 <p><span>Смотрите также:</span><br><l1 id="2" class="sp_lnk">Наливные полимерные полы</l1> – все варианты.</p>
 
-<!--<div id="dateDoc">07окт19</div>-->

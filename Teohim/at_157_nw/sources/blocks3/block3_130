@@ -1,12 +1,13 @@
 <h1>Наливные полимерные полы Якутск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Якутск, Республика Саха.</p>
 
 <h2 class="h14p">ООО «ТэоХим-Якутия»</h2>
 <table class="tbl2">
 <tbody>
-<tr><td style="width:200px"><span>Технический директор</span>:</td><td>Сазонов Вячеслав</td></tr>
-<tr><td style="width:200px"><span>Телефон</span>:</td><td><div><a href"tel:+79142744221">+7 (914) 274 42-21</a></div></td></tr>
-<tr><td style="width:200px"><span>Адрес склада</span>:</td><td>г. Якутск, проспект Михаила Николаева, 9Г</td></tr>
+<tr><td class="tdpred"><span>Технический директор</span>:</td><td>Сазонов Вячеслав</td></tr>
+<tr><td style="padding:3px 0"><span>Телефон</span>:</td><td style="padding:0"><div><a href"tel:+79142744221">+7 914 274 42-21</a><?php f_print_wa('79142744221', 1) ?></div></td></tr>
+<tr><td ><span>Адрес склада</span>:</td><td>г. Якутск, проспект Михаила Николаева, 9Г</td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-yakutija.ru/" target="_blank">Полимерные наливные полы Якутия</a></td></tr>
 </tbody>

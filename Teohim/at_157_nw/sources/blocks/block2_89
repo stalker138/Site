@@ -10,7 +10,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
- <p class="mt0 fwb">Элакор-ПЦ Грунт - Полиуретан-цементная грунтовка - цена.</p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[129][0] ?></span> Элакор-ПЦ Грунт - Полиуретан-цементная грунтовка - цена.</p>
  <?php print fmtr2(129); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(129,'<?php print str_replace('%','',$mtr[129][1]); ?>')">Купить Полиуретан цементную грунтовку</div>

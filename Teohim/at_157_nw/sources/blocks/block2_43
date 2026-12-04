@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">«Люкс» Лак-Р <strong>Глубоко матовый лак цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[147][0] ?></span> «Люкс» Лак-Р <strong>Глубоко матовый лак цена</strong></p>
 <?php print fmtr2(147); ?>
 {*text4_2*}
 <p>Хранить и транспортировать<br>при температуре от 0°С до +25°С.</p>

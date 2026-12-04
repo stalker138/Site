@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">«Люкс» Лак-Р <strong>Полуглянцевый лак цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[141][0] ?></span> «Люкс» Лак-Р <strong>Полуглянцевый лак цена</strong></p>
 <?php print fmtr2(141); ?>
 {*text4_2*}
 {*text4_14*}

@@ -1,4 +1,4 @@
-<h2>Иностранные представительства ООО «ТэоХим»</h2>
+<h2 style="padding:2px 0 2px 10px">Иностранные представительства ООО «ТэоХим»</h2>
 <div class="px10"></div>
 <table class="tbl1"><tbody>
 <tr>
@@ -7,7 +7,7 @@
 <td><l3 id="2" style="font:bold 14px arial">Узбекистан</l3><div class="px3"></div><l3 id="7" style="font:bold 14px arial">Приднестровье</l3><div class="px3"></div><l3 id="4" style="font:bold 14px arial">Армения</l3><div class="px3"></div>&nbsp;<!--<div class="px3"></div><l3 id="10" style="font:bold 14px arial">Эстония</l3>--></td>
 </tr>
 </tbody></table>
-<h2>Российские представительства «ТэоХим» (в алфавитном порядке)</h2>
+<h2 style="padding:2px 0 2px 10px">Российские представительства «ТэоХим» (в алфавитном порядке)</h2>
 <div class="px10"></div>
 <table class="tbl1"><tbody>
 <tr><td style="vertical-align:top">

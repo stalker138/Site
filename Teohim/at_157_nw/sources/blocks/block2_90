@@ -10,7 +10,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
- <p class="mt0 fwb">ПЦ Эмаль - полиуретан-цементная краска - цена.</p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[128][0] ?></span> ПЦ Эмаль - полиуретан-цементная краска - цена.</p>
  <?php print fmtr2(128); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(128,'<?php print str_replace('%','',$mtr[128][1]); ?>')">Купить Полиуретан цементную краску (эмаль)</div>

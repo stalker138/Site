@@ -1,6 +1,6 @@
 {*tpl1*}{*tpl2*}{*tpl3*}{*tpl0*}{*tpl4*}{*tpl5*}
 <?php /* Включение стилевых блоков от text0_101 до text0_199 */ ?>
-.fright { min-width:380px; } a { font-size:13px; line-height:20px; } .h14m { padding:5px 0 5px 10px; }
+.fright { min-width:380px; } .dblock a { font-size:13px; line-height:20px; } .h14m { padding:5px 0 5px 10px; }
 .divh3 span, .h14m span { font-family:arial;font-weight:normal; }
 @media screen and (max-width:999px) { .smiles { display:none; } .fright { min-width:auto; } }
 {*tpl6*}{*tpl7*}{*tpl8*}{*tpl9*}

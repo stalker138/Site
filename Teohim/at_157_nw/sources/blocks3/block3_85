@@ -1,16 +1,16 @@
 <h1>Наливные полимерные полы Новомосковск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Новомосковск (Тульская обл.).</p>
 
 <h2 class="h14p">ООО «ТэоХим-Новомосковск»</h2>
 
-<p class="fwb"><em>Адрес: 301650, Тульская область, г.Новомосковск, ул. Московская д. 30/31</em></p>
+<p><em>Адрес: 301650, Тульская область, г. Новомосковск, ул. Комсомольская, д. 44, помещение 1, офис 2</em></p>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Суслов Алексей Степанович</td></tr>
-<tr><td><span>Ведущий менеджер:</span>:</td><td>Болгов Дмитрий Васильевич <a href="tel:+79509033953.">+7 (950) 903-39-53.</a></td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:84876273700">8 (48762) 7-37-00</a></div></td></tr>
-<tr><td><span>Факс</span>:</td><td><div><a href="tel:84876273700">8 (48762) 7-37-00</a></div></td></tr>
-<tr><td><span>Мобильный:</span>:</td><td><div><a href="tel:89156858880">8-915-685-888-0</a></div><div><a href="tel:89051895555">8-905-189-55-55</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Ведущий менеджер</span>:</td><td style="padding:0"><div>Болгов Дмитрий Васильевич</div><div><a href="tel:+79509033953">+7 950 903-39-53</a><?php f_print_wa('79509033953', 1, 1) ?></div></td></tr>
+<tr><td><span>Телефон/факс:</span></td><td><div><a href="tel:+74876273700">+7 48762 7-37-00</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Мобильный</span>:</td><td style="padding:0"><div><a href="tel:+79156858880">+7 915 685-888-0</a></div><div><a href="tel:+79051895555">+7 905 189-55-55</a><?php f_print_wa('79051895555', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-tula.ru/" target="_blank">Полимерные наливные полы Новомосковск</a></td></tr>
 </tbody>

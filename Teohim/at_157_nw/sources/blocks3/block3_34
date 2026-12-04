@@ -1,10 +1,11 @@
 <h1>Наливные полимерные полы Владимир</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Владимир, Владимирская область.</p>
 <h2 class="h14p">ООО «ТэоХим Яр»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Волков Илья Валерьевич</td></tr>
-<tr><td><span>Телефоны:</span>:</td><td><div><a href="tel:89109731244">8 (910) 973-12-44</a></div><div><a href="tel:84852924040">8 (4852) 92-40-40</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефоны:</span>:</td><td style="padding:0"><div><a href="tel:+74852924040">+7 4852 92-40-40</a></div><div><a href="tel:+79109731244">+7 910 973-12-44</a><?php f_print_wa('79109731244', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-vladimir.ru/" target="_blank">Полимерные наливные полы Владимир</a></td></tr>
 </tbody>

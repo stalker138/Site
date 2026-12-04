@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ Грунт «Эко» – Пищевой грунт цена</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[201][0] ?></span> Элакор-ПУ Грунт «Эко» – Пищевой грунт цена</p>
 <?php print fmtr2(201); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(201,'<?php print str_replace('%','',$mtr[201][1]); ?>')">Купить Пищевой грунт</div>
@@ -15,7 +15,7 @@
 <div class="dfas">
 <table class="tfas" style="padding:3px 5px"><tbody>
 <tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>Металлическая тара:<br>10, 20, 50, 200кг
+<tr><td><div class="px5"></div>Металлическая тара:<br>10, 20кг
 <div class="px5"></div>
 <span>Образец-пробник:</span><br>1кг – цена <?php print fc50(201,1,150); ?>р.</td></tr>
 </tbody></table>

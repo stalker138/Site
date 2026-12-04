@@ -11,7 +11,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">УФ стойкая светостойкая краска Полуматовая - цена.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[136][0] ?></span> УФ стойкая светостойкая краска Полуматовая - цена.</p>
 <?php print fmtr2(136); ?>
 <div class="px7"></div>
 <div id="idsal" style="float:none" onclick="f_b(136,'<?php print str_replace('%','',$mtr[136][1]); ?>')">Купить Полуматовую светостойкую краску (эмаль)</div>
@@ -170,6 +170,10 @@
  <td>не более 1 час</td>
  <td>ГОСТ 19007</td>
  </tr>
+ <tr>
+ <td class="tdl">Форсированная сушка</td>
+ <td colspan="2">Допускается. Температура не более +80°С.<br>Время высыхания до степени 3 при +80°С – не более 10мин.</td>
+ </tr>
 </tbody>
 </table>
 
@@ -270,7 +274,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">08сен23</div>
+<div id="dateDoc">01ноя24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/pu_emal_2k_lux_polumat.jpg" alt="">

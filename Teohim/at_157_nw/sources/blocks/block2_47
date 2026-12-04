@@ -3,7 +3,7 @@
 
 <div class="dmtrl">
 <p class="mt0"><strong>Акриловый лак</strong> для дерева, камня, бетона.</p>
-<p class="mt5 fwb">Элакор-МБ2 <strong>Акриловый лак цена</strong> КОНЦЕНТРАТ</p>
+<p class="mt5 fwb"><span class="fwn"><?php print $mtr[189][0] ?> 8.2.</span> Элакор-МБ2 <strong>Акриловый лак цена</strong> КОНЦЕНТРАТ</p>
 <?php print fmtr2(189,'Цена акрилового лака руб/кг, с учетом НДС и тары.'); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(189,'<?php print str_replace('%','',$mtr[189][1]); ?>')">Купить Акриловый лак</div>
@@ -16,7 +16,7 @@
 <div class="dfas">
 <table class="tfas" style="padding:3px 5px"><tbody>
 <tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>П/п канистры<br>5, 10, 30кг
+<tr><td><div class="px5"></div>П/п канистры<br>10, 30кг
 <div class="px5"></div>
 <span>Образец-пробник:</span><br>1кг – цена <?php print fc50(189,1,150); ?>р.</td></tr>
 </tbody></table>

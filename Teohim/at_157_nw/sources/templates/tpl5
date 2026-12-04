@@ -1,6 +1,6 @@
 <?php
 // $a_pages - массив со списком номеров страниц, для которых применён стиль astyle_NNN.css - без дублирования контента (один контент для десктопа и мобильных).
-$a_pages=array(1001,1014);
+$a_pages=array(1014,1014);
 if (in_array($pb_page,$a_pages)) {
     print '<link rel="stylesheet" href="/cssjs/style_025_00.css" type="text/css"/>';
 } else {

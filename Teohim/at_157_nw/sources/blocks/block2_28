@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ Лак Универсальный - <strong>лак для пола цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[101][0] ?></span> Элакор-ПУ Лак Универсальный - <strong>лак для пола цена</strong></p>
 <?php print fmtr2(101); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(101,'<?php print str_replace('%','',$mtr[101][1]); ?>')">Купить лак для пола</div>

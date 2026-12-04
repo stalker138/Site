@@ -5,7 +5,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0"><span>Элакор-ЭД Смола АРТ</span> - цена эпоксидной смолы для заливки.</p>
+<p class="mt0"><span class="fwn"><?php print $mtr[64][0] ?></span> <span>Элакор-ЭД Смола АРТ</span> - цена эпоксидной смолы для заливки.</p>
 <?php print fmtr2(64); ?>
 <div class="px7"></div>
 <div id="idsal" style="float:left" onclick="f_b(64,'<?php print str_replace('%','',$mtr[64][1]); ?>')">Эпоксидная смола для заливки купить</div>
@@ -21,9 +21,8 @@
 <tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
 <tr><td>8,75кг</td><td>+ 5,25кг</td><td>= <span>14кг</span></td></tr>
 <tr><td colspan="3" style="height:0px"></td></tr>
-<tr><td colspan="3" class="fwb">Розничная фасовка:</td></tr>
+<tr><td colspan="3" class="fwb">Под заказ:</td></tr>
 <tr><td>4кг</td><td>+ 2,4кг</td><td>= 6,4кг</td></tr>
-<tr><td>1кг</td><td>+ 0,6кг</td><td>= 1,6кг</td></tr>
 <tr><td colspan="3" style="height:0px"></td></tr>
 <tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
 <tr><td colspan="3">1+0,6 = 1,6кг - цена <?php print fc50(64,1.6,150); ?>р</td></tr>

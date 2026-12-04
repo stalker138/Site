@@ -16,7 +16,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
-<p class="mt0 fwb">Полиуретановый наливной пол Промышленный - цена.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[35][0] ?></span> Полиуретановый наливной пол Промышленный - цена.</p>
 <?php print fmtr2(35); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(35,'<?php print str_replace('%','',$mtr[35][1]); ?>')">Купить Полиуретановый наливной пол<br>Промышленный</div>

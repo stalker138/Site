@@ -13,7 +13,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
- <p class="mt0 fwb">Полиуретановый наливной пол Классик - цена.</p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[27][0] ?></span> Полиуретановый наливной пол Классик - цена.</p>
  <?php print fmtr2(27); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(27,'<?php print str_replace('%','',$mtr[27][1]); ?>')">Купить Полиуретановый наливной пол<br>Самовыравнивающийся</div>

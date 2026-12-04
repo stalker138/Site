@@ -6,7 +6,7 @@
 <div class="px10b"></div><div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Эпоксидный ремонтный состав - цена.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[73][0] ?></span> Эпоксидный ремонтный состав - цена.</p>
 <?php print fmtr2(73); ?>
 <div class="px7"></div>
 <div id="idsal" style="float:none" onclick="f_b(73,'<?php print str_replace('%','',$mtr[73][1]); ?>')">Купить Ремонтный эпоксидный состав</div>

@@ -1,9 +1,10 @@
 <h1>Наливные полимерные полы Смоленск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Смоленск, Смоленская область.</p>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Контактное лицо:</span></td><td>Макушев Сергей Владимирович</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79203123775">+7 (920) 312-37-75</a></div><div><a href="tel:+79107874060">+7 (910) 787-40-60</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+79107874060">+7 910 787-40-60</a></div><div><a href="tel:+79203123775">+7 920 312-37-75</a><?php f_print_wa('79203123775', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail:</span></td><td><span id="dpIDmail">&nbsp;</span></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-smolensk.ru/" target="_blank">Полимерные наливные полы Смоленск</a></td></tr>
 </tbody>

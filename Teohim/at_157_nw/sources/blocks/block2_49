@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ <strong>«Эко»-Эмаль-60 - цена</strong>.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[205][0] ?></span> Элакор-ПУ <strong>«Эко»-Эмаль-60 - цена</strong>.</p>
 <?php print fmtr2(205); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(205,'<?php print str_replace('%','',$mtr[205][1]); ?>')">Купить «Эко - Эмаль-60»</div>

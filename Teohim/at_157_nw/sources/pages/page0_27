@@ -164,7 +164,7 @@ if ($ml) { ?>
 <?php if ($fs) { ?>
 <tr>
 <td class="tdleft" style="max-width:155px;"<?php if (count($sfs)==3 && ($pb_page==2221 || $pb_page==2222 || $pb_page==2227 || $pb_page==2228 || $pb_page==2229 || $pb_page==2242 || $pb_page==5004 || $pb_page==5005)) print ' rowspan="2"'; ?>><div><?php print $sfs[0] ?></div></td>
-<td class="tdmat"><?php print $sfs[1] ?></td>
+<td class="tdmat" id="o_pfs"><?php print $sfs[1] ?></td>
 <td class="o_tr50" id="o_rfs">0,35</td>
 <td class="o_tr" id="o_cfs">202,00</td>
 <td class="o_t" id="o_kfs" style="width:70px;">350,00</td>
@@ -247,7 +247,7 @@ if ($ml) { ?>
 </div>
 <div class="px5"></div>
 <!--<p class="fleft fs11">Количество материалов округлено до тарного места.</p>-->
-<div class="fright mt7"><input type="button" value="&nbsp;&nbsp;КУПИТЬ расчитанные Материалы&nbsp;&nbsp;" onclick="gtag('event', 'click', {'event_category': 'button-order'}); f_post(5);" style="height:25px; font-weight:bold; font-size:13px; letter-spacing:1px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
+<div class="fright mt7"><input type="button" value="&nbsp;&nbsp;КУПИТЬ рассчитанные Материалы&nbsp;&nbsp;" onclick="gtag('event', 'click', {'event_category': 'button-order'}); f_post(5);" style="cursor:pointer; height:25px; font-weight:bold; font-size:13px; letter-spacing:1px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
 <div class="px15"></div>
 
 <div id="table1" style="display:none;box-shadow:4px 4px 7px 0 #999999;">
@@ -296,5 +296,5 @@ if ($ml) { ?>
 <!--noindex--><p><span>Более точный расчёт стоимости работ предоставляется после осмотра объекта</span>.</p>
 <p style="margin-top:3px">Транспортные и командировочные расходы НЕ включены.</p><!--/noindex-->
 </div>
-<div id="table2p" style="float:right;margin-top:-30px;"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ Работы + Материалы&nbsp;&nbsp;" onclick="gtag('event', 'click', {'event_category': 'button-order'}); f_post(6);" style="height:25px; font-weight:bold; font-size:13px; letter-spacing:1px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
+<div id="table2p" style="float:right;margin-top:-30px;"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ Работы + Материалы&nbsp;&nbsp;" onclick="gtag('event', 'click', {'event_category': 'button-order'}); f_post(6);" style="cursor:pointer; height:25px; font-weight:bold; font-size:13px; letter-spacing:1px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
 <div class="px5"></div>

@@ -5,15 +5,14 @@
 <!--noindex--><l0 id="210" class="fwb c0">Более 100 представительств</l0><!--/noindex--> в России и СНГ.</p>
 <div class="px10b"></div>
 {*text5_7*}
-<h2>Материалы для Полиуретановых наливных полов</h2>
+<h2 class="h2_orange">Материалы для Полиуретановых наливных полов</h2>
 <div class="px5"></div>
 <div class="divPriceD">
 <p class="fleft fwb">Все материалы - самовыравнивающиеся.</p>
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th; for ($i=30; $i<=35; $i++) { print fmtr1($seq_mtr[$i]); }
-print fmtr1(29);
+print $th7.fmtr7(26).fmtr7(35).fmtr7(27).fmtr7(32).fmtr7(28).fmtr7(30).fmtr7(31).fmtr7(29);
 ?></tbody></table>
 </div>
 <div class="divPriceM">
@@ -21,15 +20,14 @@ print fmtr1(29);
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr"><tbody><?php
-print $thp; for ($i=30; $i<=35; $i++) { print fmtr4($seq_mtr[$i]); }
-print fmtr4(29);
+print $thp8.fmtr8(26).fmtr8(35).fmtr8(27).fmtr8(32).fmtr8(28).fmtr8(30).fmtr8(31).fmtr8(29);
 ?></tbody></table>
 <div class="px5"></div>
 </div>
 
 <div class="px10"></div>
 
-<h2>Варианты Полиуретановых наливных покрытий</h2>
+<h2 class="h2_orange">Варианты Полиуретановых наливных покрытий</h2>
 <div class="px10"></div>
 
 <?php print '<div class="px0"></div>';
@@ -102,7 +100,7 @@ print fcvr5(73, 'Полиуретановые наливные покрытия 
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">09сен23</div>
+<div id="dateDoc">10авг24</div>
 
 <div class="pb_hidden">
  <img src="/img/labels/poliuretanovyj-nalivnoj-pol.jpg" alt="">

@@ -12,7 +12,7 @@
 <div class="px5"></div>
 
 <div class="dmtrl">
- <p class="mt0 fwb"><strong>Элакор-ПУ Эмаль-60 - Полуматовая – цена</strong></p>
+ <p class="mt0 fwb"><span class="fwn"><?php print $mtr[20][0] ?></span> <strong>Элакор-ПУ Эмаль-60 - Полуматовая – цена</strong></p>
  <?php print fmtr2(20); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(20,'<?php print str_replace('%','',$mtr[20][1]); ?>')">Купить полуматовую краску</div>
@@ -28,7 +28,7 @@
 <tr><td class="fwb">Фасовка:</td></tr>
 <tr><td class=""><div class="px5"></div>Металлическая тара:<br>10кг, 20кг
 <div class="px5"></div>
-<span>Образец-пробник:</span><br>1,1кг – цена <?php print fc50(20,1,150); ?>р.</td></tr>
+<span>Образец-пробник:</span><br>1кг – цена <?php print fc50(20,1,150); ?>р.</td></tr>
 </tbody></table>
 </div>
 <div style="position:relative;float:right">
@@ -335,7 +335,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">26мар24</div><div class="px0"></div>
+<div id="dateDoc">11дек24</div><div class="px0"></div>
 
 <div class="pb_hidden">
 <img src="/img/bottles/poliuretanovaja_kraska_dlja_betona_p.jpg" alt="">

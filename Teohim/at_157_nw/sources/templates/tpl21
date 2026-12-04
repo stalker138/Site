@@ -1,5 +1,6 @@
 <?php
 function fc50($i=0,$m=0,$n=0) { global $mtr; return ceil($mtr[$i][3]*$m/50)*50+$n; }
+function fc50t($i=0,$m=0,$n=0) { global $mtrt; return ceil($mtrt[$i][3]*$m/50)*50+$n; }
 if (1==1) {
 if (1==2 && !file_exists('index.html')) { // Создание index.html (пока отключено)
   $t=preg_replace('/\n/',' ',ob_get_contents()); $t=preg_replace('/\r/',' ',$t); $t=preg_replace('/\t/',' ',$t); $t=preg_replace('/ +/',' ',$t); $t=preg_replace('/\> +\</','> <',$t);

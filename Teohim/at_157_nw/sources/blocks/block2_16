@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ЭД Лак-2К - <strong>эпоксидный лак - цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[53][0] ?></span> Элакор-ЭД Лак-2К - <strong>эпоксидный лак - цена</strong></p>
 <?php print fmtr2(53); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" class="mt5" onclick="f_b(53,'<?php print str_replace('%','',$mtr[53][1]); ?>')">Купить эпоксидный лак</div>

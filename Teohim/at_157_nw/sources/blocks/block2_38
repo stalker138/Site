@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ «Люкс» Эмаль - <strong>Двухкомпонентная краска цена</strong>.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[135][0] ?></span> Элакор-ПУ «Люкс» Эмаль - <strong>Двухкомпонентная краска цена</strong>.</p>
 <?php print fmtr2(135); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(135,'<?php print str_replace('%','',$mtr[135][1]); ?>')">Купить двухкомпонентную краску</div>
@@ -175,6 +175,10 @@
  <td>не более 1 час</td>
  <td>ГОСТ 19007</td>
  </tr>
+ <tr>
+ <td class="tdl">Форсированная сушка</td>
+ <td colspan="2">Допускается. Температура не более +80°С.<br>Время высыхания до степени 3 при +80°С – не более 10мин.</td>
+ </tr>
 </tbody>
 </table>
 
@@ -266,7 +270,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">08сен23</div>
+<div id="dateDoc">01ноя24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/dvuhkomponentnaja-kraska.jpg" alt="">

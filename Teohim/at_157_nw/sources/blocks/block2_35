@@ -2,7 +2,7 @@
 <div class="px15"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ДА - <strong>антистатическая добавка - цена</strong>.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[121][0] ?></span> Элакор-ДА - <strong>антистатическая добавка - цена</strong>.</p>
 <?php print fmtr2(121); ?>
 {*text4_2*}
 <p class="mt0">Хранить и транспортировать при температуре от –35°С до +25°С</p>

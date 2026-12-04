@@ -1,10 +1,16 @@
 <h1>Цвета материалов Элакор</h1>
 <div class="px5"></div>
 
-<p class="fleft"><span>Базовый цвет всех окрашенных материалов Элакор – RAL-7035 (средне серый).</span><br><span class="td7035 d7035m"><br></span>Другие цвета изготавливаются на заказ.</p>
+<p><span>Базовые цвета всех окрашенных материалов Элакор:</p>
+<p class="fleft" style="margin-top:13px;width:150px">RAL-7035 (светло серый):</span></p>
 <div class="td7035 d7035d"></div>
 <div class="px0"></div>
+<p class="fleft" style="margin-top:13px;width:150px">RAL-7040 (средне серый):</span></p>
+<div class="td7040 d7040d"></div>
+<div class="px10b"></div>
+<p>Другие цвета изготавливаются на заказ.</p>
 <p class="mt5 fwb">Стоимость колеровки: 3000р (независимо от объема партии материала) + Наценка за 1 кг в зависимости от цвета.</p>
+<div class="px10b"></div>
 <p class="mt5"><span>Внимание!</span> <span>Для выбора цвета используйте оригинальную таблицу RAL</span>.<br>Цвета на экране могут отличаться от действительных из-за настроек Вашего монитора.</p>
 <div class="px10"></div>
 
@@ -434,7 +440,6 @@
 <table class="tsrt"><tbody>
 <tr><th style="width:40px">RAL</th><th style="width:80px">Цвет</th><th style="width:80px">Удорожание</th></tr>
 <tr><td class="td1">9001</td><td class="td2" style="background-color:#EFEBDC"></td><td>10р.</td></tr>
-<tr><td class="td1">9002</td><td class="td2" style="background-color:#DDDED4"></td><td>15р.</td></tr>
 <!--<tr><td class="td1">9003</td><td class="td2" style="background-color:#F4F8F4"></td><td>10р.</td></tr>-->
 </tbody></table>
 </div>
@@ -442,8 +447,8 @@
 <div class="px10"></div>
 <table class="tsrt"><tbody>
 <tr><th style="width:40px">RAL</th><th style="width:80px">Цвет</th><th style="width:80px">Удорожание</th></tr>
-<tr><td class="td1">9004</td><td class="td2" style="background-color:#2E3032"></td><td>10р.</td></tr>
-<tr><td class="td1">9005</td><td class="td2" style="background-color:#0A0A0D"></td><td>10р.</td></tr>
+<tr><td class="td1">9002</td><td class="td2" style="background-color:#DDDED4"></td><td>15р.</td></tr>
+<!--<tr><td class="td1">9004</td><td class="td2" style="background-color:#2E3032"></td><td>10р.</td></tr>-->
 <!--<tr><td class="td1">9006</td><td class="td2" style="background-color:#A5A8A6"></td><td></td></tr>-->
 <!--<tr><td class="td1">9007</td><td class="td2" style="background-color:#8F8F8C"></td><td></td></tr>-->
 </tbody></table>
@@ -453,8 +458,9 @@
 <div class="px10"></div>
 <table class="tsrt"><tbody>
 <tr><th style="width:40px">RAL</th><th style="width:80px">Цвет</th><th style="width:80px">Удорожание</th></tr>
-<tr><td class="td1">9010</td><td class="td2" style="background-color:#F7F9EF"></td><td>10р.</td></tr>
-<tr><td class="td1">9011</td><td class="td2" style="background-color:#292C2F"></td><td>10р.</td></tr>
+<tr><td class="td1">9005</td><td class="td2" style="background-color:#0A0A0D"></td><td>30р.</td></tr>
+<!--<tr><td class="td1">9010</td><td class="td2" style="background-color:#F7F9EF"></td><td>10р.</td></tr>-->
+<!--<tr><td class="td1">9011</td><td class="td2" style="background-color:#292C2F"></td><td>10р.</td></tr>-->
 <!--<tr><td class="td1">9016</td><td class="td2" style="background-color:#F7FBF5"></td><td>10р.</td></tr>-->
 <!--<tr><td class="td1">9017</td><td class="td2" style="background-color:#2A2D2F"></td><td></td></tr>-->
 <!--<tr><td class="td1">9018</td><td class="td2" style="background-color:#CFD3CD"></td><td>15р.</td></tr>-->
@@ -466,6 +472,8 @@
 <div class="px10"></div>
 </div>
 <div class="px0b"></div>
+
+<?php if (1==2) { ?>
 <div class="div_mc">
 <h3 class="divh4">Цвета – таблица «Элакор»</h3><div class="px0"></div>
 <div class="divt1">
@@ -533,6 +541,7 @@
 <div class="px10"></div>
 </div>
 <div class="px0b"></div>
+<?php } ?>
 <div class="px5"></div>
 
 </div>

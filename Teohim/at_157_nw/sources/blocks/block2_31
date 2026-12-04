@@ -4,7 +4,7 @@
 <div class="px10b"></div>
 
 <div class="dmtrl">
-<p><strong>Колеровочная паста цена</strong> (базовая)</p>
+<p><span class="fwn"><?php print $mtr[111][0] ?></span> <strong>Колеровочная паста цена</strong> (базовая)</p>
 <?php print fmtr2(111); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(111,'<?php print str_replace('%','',$mtr[111][1]); ?>')">Купить Колеровочную Пасту</div>

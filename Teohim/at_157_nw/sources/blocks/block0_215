@@ -15,29 +15,19 @@
       <th style="width:100px;">Цена за бочку<br>(канистру)</th>
    </tr>
    <tr>
-      <td class="tdl"><span>от 1 канистры</span> (10кг)</td>
-      <td><span>375 руб.</span></td>
-      <td>3 750 руб.</td>
-   </tr>
-   <tr>
-      <td class="tdl"><span>от 1 канистры</span> (30кг)</td>
-      <td><span>350 руб.</span></td>
-      <td>10 500 руб.</td>
-   </tr>
-   <tr>
       <td class="tdl"><span>от 5 бочек</span> (1150кг)</td>
-      <td><span>265 руб.</span></td>
-      <td>60 950 руб.</td>
+      <td><span>290 руб.</span></td>
+      <td>66 700 руб.</td>
    </tr>
    <tr>
       <td class="tdl"><span>от 10 бочек</span> (2300кг)</td>
-      <td><span>260 руб.</span></td>
-      <td>59 800 руб.</td>
+      <td><span>285 руб.</span></td>
+      <td>65 550 руб.</td>
    </tr>
    <tr>
       <td class="tdl"><span>от 10 бочек</span> (2300кг)</td>
-      <td><span>255 руб.</span></td>
-      <td>58 650 руб.</td>
+      <td><span>280 руб.</span></td>
+      <td>64 400 руб.</td>
    </tr>
 </tbody></table>
 <p class="ml10 mt5 fs11">Цена указана с учетом НДС и тары.</p>
@@ -90,7 +80,7 @@
 Хранить в герметичной упаковке, в сухих помещениях.</p>
 <p class="fwb">Предоставляются все необходимые документы и сертификаты.</p>
 
-<div id="dateDoc">10июн24</div>
+<div id="dateDoc">16окт24</div>
 
 <div class="pb_hidden">
   <img src="/img/jepoksidnaja-smola_1_1.jpg" alt="">

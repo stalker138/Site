@@ -1,10 +1,11 @@
 <h1>Наливные полимерные полы Сыктывкар</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Сыктывкар и республика Коми</p>
 
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Кашин Юрий Владимирович</td></tr>
-<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+79229775066">+7 (922) 977-50-66</a></div><div><a href="tel:89127350055">8 (912) 735-00-55</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон</span>:</td><td style="padding:0"><div><a href="tel:+79127350055">+7 912 735-00-55</a></div><div><a href="tel:+79229775066">+7 922 977-50-66</a><?php f_print_wa('79229775066', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td style="width:200px"><span>Сайт</span>:</td><td id="dpIDsite"><a href="https://teohim-komi.ru/" target="_blank" class="sp_lnk">Полимерные наливные полы Сыктывкар</a></td></tr>
 </tbody>

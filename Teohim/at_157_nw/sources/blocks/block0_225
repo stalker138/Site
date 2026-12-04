@@ -19,8 +19,6 @@
 </div>
 <a class="mbutc" href="tel:+79166574429">Быстрая консультация<br><span>+7-916-657-4429</span></a>
 <div class="px20"></div>
-<!--<h2>Наши работы</h2>
-<div class="px5"></div>-->
 <img src="/img/elakorpol/14.jpg" style="width:100%" title="" alt="" />
 <div class="px5"></div>
 <div class="divPriceM2">
@@ -29,9 +27,4 @@
 </div>
 <div class="px20"></div>
 <div class="b220422" onclick="f_vpnp(event)">Выбор полимерного наливного пола</div>
-<!--<div class="px10b"></div><div class="px10"></div>
-<div class="b220422" onclick="f_220422(event)">Выбор полимерного наливного пола</div>
-<div class="px10b"></div>
-<div class="px10"></div>
-{*text0_42*}-->
 <div class="px10"></div>

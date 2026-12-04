@@ -1,14 +1,15 @@
 <h1>Наливные полимерные полы Набережные Челны</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Набережные Челны, Республика Татарстан.</p>
 
 <h2 class="h14p">ООО «ТэоХим-Поволжье»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Теплов Дмитрий Сергеевич</td></tr>
-<tr><td><span>Моб. телефон</span>:</td><td><div><a href="tel:+79272406280">+7 (927) 240-62-80</a></div></td></tr>
-<tr><td><span>WhatsApp</span>:</td><td><div><span><a href="https://wa.me/message/QBMZ27W7LN5NP1">ТэоХим Поволжье</a></span></div></tr>
-<tr><td><span>Телефон</span>:</td><td><div><a href="tel:88002221445">8-800-222-14-45</a></div><div><a href="tel:+78552463635">+7 (8552) 46-36-35</a></div></td></tr>
-<tr><td><span>Факс</span>:</td><td><div><a href="tel:+78552463635">+7 (8552) 46-36-35</a></div></td></tr>
+<tr><td><span>Моб. телефон</span>:</td><td><div><a href="tel:+79272406280">+7 927 240-62-80</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>WhatsApp</span>:</td><td style="padding:0"><div><span><a href="https://wa.me/message/QBMZ27W7LN5NP1">ТэоХим Поволжье</a></span><?php f_print_wa('79272406280', 1, 1) ?></div></tr>
+<tr><td><span>Телефон</span>:</td><td><div><a href="tel:88002221445">8 800 222-14-45</a></div><div><a href="tel:+78552463635">+7 8552 46-36-35</a></div></td></tr>
+<tr><td><span>Факс</span>:</td><td><div><a href="tel:+78552463635">+7 8552 46-36-35</a></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Instagram</span>:</td><td><span><a href="https://instagram.com/teohimkama" target="_blank">teohimkama</a></span></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="http://www.teohim-kama.ru/" target="_blank">Наливные полимерные полы Набережные Челны</a></td></tr>

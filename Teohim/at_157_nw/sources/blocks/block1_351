@@ -3,7 +3,7 @@
 
 <ol class="video">
 
-<li><span class="m_video" onclick="m_alert(1);">Виды полов. От простого к сложному: Фото пол. С узорами. 3D. С наполнителем.</span><br>
+<li><a href="#startpage" class="m_video" onclick="m_alert(1);">Виды полов. От простого к сложному: Фото пол. С узорами. 3D. С наполнителем.</a><br>
 Виды полов, различия, свойства.</li>
 
 <li><span class="m_video" onclick="m_alert(2);">Как и чем различаются наливные полы. Толстый и тонкий.</span><br>
@@ -70,8 +70,14 @@
 <li><span class="m_video" onclick="m_alert(20);">3D пол.Бонус. Подгонка носителя.</span><br>
 Оригинальный способ разметки сложных оснований или как вставляли переборки на яхтах.</li>
 
-<li><span class="m_video" onclick="m_alert(21);">3D пол.Обслуживание и ремонт.</span><br>
+<li><span class="m_video" onclick="m_alert(21);">3D пол. Обслуживание и ремонт.</span><br>
 Описание материалов и технологий для продления срока службы наливных 3D полов.<br>
 Способы и технологии ремонта.</li>
 
 </ol>
+<a id="startpage"></a>
+<div class="px10"></div>
+<h2 class="h2_orange" id="dH2Video">&nbsp;</h2>
+<div class="px0"></div>
+<div id="dVideo"></div>
+<div class="px15"></div>

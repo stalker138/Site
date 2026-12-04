@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Псков</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Псков.</p>
 
 <h2 class="h14p">ООО «Сивил Инжиниринг»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Тоцкий Александр Валентинович</td></tr>
-<tr><td><span>Телефоны:</span>:</td><td><div><a href="tel:+78162684438">+7 (8162) 68-44-38</a></div><div><a href="tel:+79116007937">+7 911 600 79 37</a></div></td></tr>
+<tr><td style="padding:3px 0;"><span>Телефоны:</span>:</td><td style="padding:0;"><div><a href="tel:+78162684438">+7 8162 68-44-38</a></div><div><a href="tel:+79116007937">+7 911 600-79-37</a><?php f_print_wa('79116007937', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div><div><span id="dpIDmail2"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="http://www.civil-engineering.ru/" target="_blank">Полимерные наливные полы 
 <?php if($pb_page==3083) { ?>Новгород<?php } else { ?>Псков<?php } ?></a></td></tr>

@@ -6543,7 +6543,7 @@
 *end*654
 
 *number*655
-*options*		1150000000
+*options*		1100000000
 *file*			page4_655
 *name*			СТАТЬИ - 2. Наливные полы - 45. Износостойкость наливных полов
 *link*			/nalivnye/info/iznosostojkost-nalivnyh-polov/

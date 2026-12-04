@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ <strong>Эмаль для Металла, краска по металлу - цена</strong>.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[165][0] ?></span> Элакор-ПУ <strong>Эмаль для Металла, краска по металлу - цена</strong>.</p>
 <?php print fmtr2(165); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(165,'<?php print str_replace('%','',$mtr[165][1]); ?>')">Купить Эмаль для Металла, краску по металлу</div>

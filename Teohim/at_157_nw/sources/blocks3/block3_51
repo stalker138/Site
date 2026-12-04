@@ -1,4 +1,5 @@
 <h1>Наливные полимерные полы Калуга</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Калуга, Калужская область.</p>
 
 <h2 class="h14p">ООО «ТэоХим-Калуга»</h2>
@@ -6,7 +7,7 @@
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Генеральный директор</span>:</td><td>Журавлев Андрей</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:898541128-00">8-985-411-28-00</a></div><div><a href="tel:8980512722500">8-980-512-72-25</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+7980512722500">+7 980 512-72-25</a></div><div><a href="tel:+79854112800">+7 985 411-28-00</a><?php f_print_wa('79854112800', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-kaluga.ru/" target="_blank">Наливные полимерные полы Калуга</a></td></tr>
 </tbody>

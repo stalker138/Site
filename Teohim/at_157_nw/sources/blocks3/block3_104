@@ -1,4 +1,5 @@
 <h1>Наливные полимерные полы Санкт-Петербург</h1>
+{*text0_62*}
 <p class="fwb">Официальные представители ООО «ТэоХим»: Санкт-Петербург, Ленинградская область.</p>
 <div class="px10"></div>
 
@@ -8,7 +9,7 @@
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred" style="width:97px; max_width:97px;"><span>Руководитель:</span></td><td>Андриевский Андрей Викторович</td></tr>
-<tr><td><span>Телефоны:</span></td><td><div itemprop="telephone"><a href="tel:+78129441556">+7 812 944-15-56</a></div><div itemprop="telephone"><a href="tel:+79313315111">+7 931 331-51-11</a></div><br>&nbsp;</td></tr>
+<tr><td><span>Телефоны:</span></td><td><div itemprop="telephone"><a href="tel:+78129441556">+7 812 944-15-56</a></div><div itemprop="telephone"><a href="tel:+79313315111">+7 931 331-51-11</a><?php f_print_wa('79313315111', 1, 1) ?></div><br>&nbsp;<br>&nbsp;<br>&nbsp;</td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail0"></span></div><br><div><span id="dpIDmail2"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-spb.ru/" target="_blank">Наливные полимерные полы Санкт-Петербург</a></td></tr>
 </tbody>
@@ -23,7 +24,7 @@
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred" style="width:97px; max_width:97px;"><span>Руководитель:</span></td><td>Глазов Илья Николаевич</td></tr>
-<tr><td><span>Телефоны:</span></td><td><div itemprop="telephone"><a href="tel:+78127027444">+7 812 702-74-44</a></div><br><div itemprop="telephone"><a href="tel:+78129827805">+7 812 982-78-05</a></div><br><div itemprop="telephone"><a href="tel:+78129827800">+7 812 982-78-00</a></div></td></tr>
+<tr><td><span>Телефоны:</span></td><td><div itemprop="telephone"><a href="tel:+78129827800">+7 812 982-78-00</a></div><br><div itemprop="telephone"><a href="tel:+79692004880">+7 969 200-48-80</a><?php f_print_wa('79692004880', 1, 1) ?></div><br><br><div itemprop="telephone"><a href="tel:+78127027444">+7 812 702-74-44</a></div><br><div itemprop="telephone"><a href="tel:+78129827805">+7 812 982-78-05</a></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail1"></span></div><br><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohimneva.ru/" target="_blank">Устройство наливных полов Санкт-Петербург</a></td></tr>
 </tbody>

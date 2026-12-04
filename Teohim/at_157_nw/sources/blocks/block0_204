@@ -7,10 +7,6 @@
 <p class="fright"><span>Время работы:</span> будни с 9<sup>00</sup> до 17<sup>00</sup></p>
 <div class="px10"></div>
 
-<!--
-<div style="width:770px; height:400px;" id="map"></div>
-<script type="text/javascript" charset="utf-8" src="https://api-maps.yandex.ru/services/constructor/1.0/js/?sid=2mttgU_c0A8f-nQI4W0lgc9YGDd0zWq_&amp;width=770&amp;height=400&amp;id=map"></script>
--->
 <div class="px10"></div>
 <img src="/pub/03-print900.png" alt=""/>
 <div class="px0"></div>

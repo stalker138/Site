@@ -3,3 +3,4 @@
   <div class="dsleft"></div>
   <div id="dcontent"><section>
 <?php if (1==2) { ?>{*text5_15*}<?php } ?>
+{*text0_34*}

@@ -4,7 +4,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ Антистатический грунт цена</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[15][0] ?></span> Элакор-ПУ Антистатический грунт цена</p>
 <?php print fmtr2(15); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(15,'<?php print str_replace('%','',$mtr[15][1]); ?>')">Купить Антистатический грунт</div>

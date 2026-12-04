@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ Грунт-25 - <strong>полиуретановая грунтовка цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[81][0] ?></span> Элакор-ПУ Грунт-25 - <strong>полиуретановая грунтовка цена</strong></p>
 <?php print fmtr2(81); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(81,'<?php print str_replace('%','',$mtr[81][1]); ?>')">Купить полиуретановую грунтовку</div>

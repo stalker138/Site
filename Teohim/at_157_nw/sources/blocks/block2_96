@@ -5,7 +5,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ <strong>Паркетный лак цена</strong>, руб/кг</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[181][0] ?></span> Элакор-ПУ <strong>Паркетный лак цена</strong>, руб/кг</p>
 <?php print fmtr2(181,'Цена лака для паркета в зависимости от количества.<br>С учетом НДС и тары.'); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(181,'<?php print str_replace('%','',$mtr[181][1]); ?>')">Купить паркетный лак</div>

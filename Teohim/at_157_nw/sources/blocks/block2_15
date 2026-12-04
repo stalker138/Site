@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ЭД Эмаль-2К/100 - <strong>эпоксидная краска<br>(эпоксидная эмаль) фактурная. Цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[49][0] ?></span> Элакор-ЭД Эмаль-2К/100 - <strong>эпоксидная краска<br>(эпоксидная эмаль) фактурная. Цена</strong></p>
 <?php print fmtr2(49); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(49,'<?php print str_replace('%','',$mtr[49][1]); ?>')">Купить эпоксидную краску (эпоксидную эмаль)</div>

@@ -7,7 +7,7 @@
 <div class="px10b"></div><div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Грунт-2К/100 - <span>эпоксидный грунт цена</span></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[41][0] ?></span> Грунт-2К/100 - <span>эпоксидный грунт цена</span></p>
 <?php print fmtr2(41); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(41,'<?php print str_replace('%','',$mtr[41][1]); ?>')">Купить эпоксидный грунт</div>

@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Барнаул</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Барнаул, Алтайский край.</p>
 <h2 class="h14p">ООО «ТэоХим-Алтай»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Коробов Виталий Иванович</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+73852254144">+7 (3852) 254-144</a></div></td></tr>
-<tr><td><span>Сотовый</span>:</td><td><div><a href="tel:+79039479144">+7 903 947 91 44</a></div></td></tr>
+<tr><td><span>Телефон:</span></td><td><div><a href="tel:+73852254144">+7 3852 254-144</a></div></td></tr>
+<tr><td style="padding:3px 0;"><span>Сотовый</span>:</td><td style="padding:0;"><div><a href="tel:+79039479144">+7 903 947-91-44</a><?php f_print_wa('79039479144', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-altay.ru/" target="_blank">Полимерные наливные полы Барнаул</a></td></tr>
 </tbody>

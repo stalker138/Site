@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Невинномысск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Невинномысск, Ставропольский край.</p>
 
 <h2 class="h14p">ООО «ТэоХим Кубань»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Куценко Евгений</td></tr>
-<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79288481061">+7 (928) 848-10-61</a></div><div><a href="tel:+79183140194">+7 (918) 314-01-94</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span></td><td style="padding:0"><div><a href="tel:+79288481061">+7 928 848-10-61</a><?php f_print_wa('79288481061', 1, 1) ?></div><br><div><a href="tel:+79183140194">+7 918 314-01-94</a><?php f_print_wa('79183140194', 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-stavropol.ru/" target="_blank">Полимерные наливные полы Невинномысск</a></td></tr>
 </tbody>

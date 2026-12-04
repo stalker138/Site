@@ -1,4 +1,5 @@
 <h1>Наливные полимерные полы Тюмень</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: г.Тюмень и Тюменская область.</p>
 
 <div class="h14 hnews fwb">ООО «ПОЛИМЕРНЫЕ ТЕХНОЛОГИИ»</div>
@@ -6,8 +7,9 @@
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Чадович Константин Иванович</td></tr>
 <tr><td><span>Адрес</span>:</td><td>г.Тюмень, ул. Проезд Солнечный, 23а, оф. 105</td></tr>
-<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+73452216952">+7 (3452) 21-69-52</a></div><div><a href="tel:+79829481016">+7 (982) 948-10-16</a></div></td></tr>
-<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
+<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+73452216952">+7 3452 21-69-52</a></div><div><a href="tel:+79829481016">+7 982 948-10-16</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>WhatsApp/Telegram</span>:</td><td style="padding:0"><div itemprop="telephone"><a href="https://api.whatsapp.com/send?phone=79090444440">+7 909 044-44-40</a><?php f_print_wa('79090444440', 1, 1) ?></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><!--div><span id="dpIDmail"></span></div--><div><span id="dpIDmail2"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-tm.ru/" target="_blank">Наливные полимерные полы Тюмень</a></td></tr>
 </tbody>
 </table>
@@ -156,6 +158,7 @@
 
 <div class="pb_hidden">
 <span id="spIDmail">im.rutyumen@teoh</span>
+<span id="spIDmail2">ex.ruteohim86@yand</span>
 </div>
 <div class="pb_hidden">
  <img src="/img/pred/tiumen/01.jpg" title="" alt=""/>

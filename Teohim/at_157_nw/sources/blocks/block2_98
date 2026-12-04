@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ Эмаль-60 - <strong>краска для дерева - цена</strong>.</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[193][0] ?></span> Элакор-ПУ Эмаль-60 - <strong>краска для дерева - цена</strong>.</p>
 <?php print fmtr2(193); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:none" onclick="f_b(193,'<?php print str_replace('%','',$mtr[193][1]); ?>')">Купить краску для дерева</div>

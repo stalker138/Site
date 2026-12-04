@@ -9,7 +9,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ Грунт-П - порозаполняющий грунт цена</p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[79][0] ?></span> Элакор-ПУ Грунт-П - порозаполняющий грунт цена</p>
 <?php print fmtr2(79); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(79,'<?php print str_replace('%','',$mtr[79][1]); ?>')">Купить порозаполняющий грунт полиуретановый</div>
@@ -23,13 +23,13 @@
 <div class="dfas">
 <table class="tfas" style="padding:3px 5px;"><tbody>
 <tr><td class="fs11 fwb">Фасовка:</td></tr>
-<tr><td class="fs11"><div class="px5"></div>Металлические вёдра:<br>11, 22кг
+<tr><td class="fs11"><div class="px5"></div>Металл.ведро: 22кг<div class="px5"></div><span class="fs10 fwn c50p">Под заказ (+18р/кг) :<br>Металл.ведро: 11кг</span>
 <div class="px5"></div>
 <span>Образец-пробник:</span><br>1,1кг – цена <?php print fc50(79,1,150); ?>р.</td></tr>
 </tbody></table>
 </div>
 <div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/pu_gr_p_1k_s.jpg" style="width:83px;height:83px;" onclick="$.zoomImg(this,'/img/bottles/pu_gr_p_1k.jpg',200,25,1600,1600,'Элакор-ПУ Грунт-П - порозаполняющий грунт полиуретановый',-25);" title="Элакор-ПУ Грунт-П - порозаполняющий грунт полиуретановый" alt="Элакор-ПУ Грунт-П - порозаполняющий грунт полиуретановый"/>
+<img class="pb_ismall" src="/img/bottles/pu_gr_p_1k_s.jpg" style="width:103px;height:103px;" onclick="$.zoomImg(this,'/img/bottles/pu_gr_p_1k.jpg',200,25,1600,1600,'Элакор-ПУ Грунт-П - порозаполняющий грунт полиуретановый',-25);" title="Элакор-ПУ Грунт-П - порозаполняющий грунт полиуретановый" alt="Элакор-ПУ Грунт-П - порозаполняющий грунт полиуретановый"/>
 <div class="plus01"></div>
 </div>
 <div class="px10"></div>

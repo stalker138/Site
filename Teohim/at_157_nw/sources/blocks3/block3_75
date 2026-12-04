@@ -1,12 +1,13 @@
 <h1>Наливные полимерные полы Мурманск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Мурманск, Мурманская область.</p>
 
 <h2 class="h14p">ООО «ТэоХим-Север»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Кириллов Николай Анатольевич</td></tr>
-<tr><td><span>Телефон:</span>:</td><td><div><a href="tel:+79261876826">+7 (926) 187-68-26</a></div><div><a href="tel:+79212773555">+7 (921) 277-35-55</a></div></td></tr>
-<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон:</span>:</td><td style="padding:0"><div><a href="tel:+79212773555">+7 921 277-35-55</a></div><div><a href="tel:+79261876826">+7 926 187-68-26</a><?php f_print_wa('79261876826', 1) ?></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div><div><span id="dpIDmail2"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-murmansk.ru/" target="_blank">Полимерные наливные полы Мурманск</a></td></tr>
 </tbody>
 </table>
@@ -63,7 +64,7 @@
 <li class="mt5"><l1 id="2" class="fwb">Полимерные наливные полы:</l1>
 <ul class="mt0">
  <li>Полиуретановые  для промышленных помещений, спортивных помещений (эластичный), экономичные наливные полы (высоконаполненный).</li>
- <li>Эпоксидные промышленные и декоративные (прозрачные для 3Д полов, Экстра).</li>
+ <li>Эпоксидные промышленные и декоративные (прозрачные для 3Д полов, Белого пола).</li>
  <li>Антистатические эпоксидные и полиуретановые.</li>
 </ul>
 </li>
@@ -176,7 +177,10 @@
 
 <p class="fleft">Ближайшее представительство: <l3 id="95" class="fwb">наливные полимерные полы Петрозаводск</l3></p>
 <p class="fright">ТэоХим Мурманск Элакор.</p>
-<div class="pb_hidden"><span id="spIDmail">im.rumurmansk@teoh</span></div>
+<div class="pb_hidden">
+<span id="spIDmail">im.rumurmansk@teoh</span>
+<span id="spIDmail2">il.ru9261876826@ma</span>
+</div>
 <div class="pb_hidden">
  <img src="/img/pred/myrmansk/01_01.jpg" title="" alt=""/>
  <img src="/img/pred/myrmansk/01_02.jpg" title="" alt=""/>

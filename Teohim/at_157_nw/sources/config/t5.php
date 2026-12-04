@@ -29,7 +29,7 @@
 *number*5
 *options*		1000000000
 *file*			text5_5
-*name*			34 000 000
+*name*			36 000 000
 *end*5
 
 *number*6
@@ -41,7 +41,7 @@
 *number*7
 *options*		1000000000
 *file*			text5_7
-*name*			2 плашки - слева "Купить МАТЕРИАЛЫ", справа "Заказать РАБОТЫ"
+*name*			3 плашки - слева "Купить МАТЕРИАЛЫ", справа "Заказать РАБОТЫ" и "ОБРАТНЫЙ ЗВОНОК"
 *end*7
 
 *number*8
@@ -57,9 +57,9 @@
 *end*9
 
 *number*10
-*options*		0000000000
+*options*		1000000000
 *file*			text5_10
-*name*			empty10
+*name*			Перейти в КАЛЬКУЛЯТОР полов
 *end*10
 
 *number*11
@@ -69,9 +69,9 @@
 *end*11
 
 *number*12
-*options*		0000000000
+*options*		1000000000
 *file*			text5_12
-*name*			empty12
+*name*			text5_7 + text5_10
 *end*12
 
 *number*13
@@ -173,7 +173,7 @@
 *number*29
 *options*		1000000000
 *file*			text5_29
-*name*			95.26.130.168
+*name*			95.26.132.91
 *end*29
 
 *number*30

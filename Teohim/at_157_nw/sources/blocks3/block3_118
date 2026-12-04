@@ -1,4 +1,5 @@
 <h1>Наливные полимерные полы Тольятти</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Тольятти.</p>
 
 <h2 class="h14p">ООО «ТэоХим Строй»</h2>
@@ -6,8 +7,8 @@
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Кривов Дмитрий Александрович</td></tr>
 <tr><td><span>Адрес</span>:</td><td>г.Тольятти, пр-д. Оптимистов, д.7, оф.2</td></tr>
-<tr><td><span>Телефоны</span>:</td><td><div><a href="tel:+78482633688">+7 (8482) 633-688</a></div></td></tr>
-<tr><td><span>Мобильный:</span>:</td><td><div itemprop="telephone"><a href="tel:+79278933688">+7 (927) 893-36-88</a></div></td></tr>
+<tr><td><span>Телефоны</span>:</td><td><div><a href="tel:+78482633688">+7 8482 633-688</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Мобильный:</span>:</td><td style="padding:0"><div itemprop="telephone"><a href="tel:+79278933688">+7 927 893-36-88</a><?php f_print_wa('79278933688', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="http://teohimtlt.ru/" target="_blank">Полимерные наливные полы Тольятти</a></td></tr>
 </tbody>

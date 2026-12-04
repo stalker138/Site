@@ -9,6 +9,7 @@ $o_mode=0;         // Код операции
 
 if (empty($_POST['mode']) || empty($_POST['cap']) || empty($_POST['url']) || empty($_POST['hcap']) || empty($_POST['ncap']) || empty($_POST['idText0']) || empty($_POST['idText1']) || empty($_POST['idText2']) || empty($_POST['idText3']) || empty($_POST['idText4']) || empty($_POST['idText5']) || empty($_POST['idText6']) || empty($_POST['idArea1']) || empty($_POST['mlist'])) { header("HTTP/1.1 204 No Content"); exit; }
 $mode=(int)$_POST['mode']; if ($mode<1 || $mode>8) { header("HTTP/1.1 204 No Content"); exit; }
+//$tara=(int)$_POST['tara'];  if ($tara==0 || $tara==1) { header("HTTP/1.1 204 No Content"); exit; }
 $postMail = 'zakaz@teohim.ru';
 $postMail2 = 'gruzberg@teohim.ru';
 $postUserMail = '';
@@ -42,7 +43,8 @@ if($mode>2) {
     if (($mode==5 || $mode==6) && $mlist=='empty') { header("HTTP/1.1 204 No Content"); exit; }
     $pb_file_number=$pb_root.'sys/znumber';
     if (file_exists($pb_file_number)) $pb_number=@file_get_contents($pb_file_number); else $pb_number='';
-    $pb_number.='0'; $number=strlen($pb_number)+5500;
+    $pb_number.='0'; $number=strlen($pb_number)+6000;
+/*print ($mode<3)?'ok':('ok'.$number); exit;*/
     $pb_handler=@fopen($pb_file_number,'w');
     if ($pb_handler) {
         @rewind($pb_handler);
@@ -284,6 +286,7 @@ if ($mode==4 || $mode==7|| $mode==8) { // Новый ЗАКАЗ на выпол�
       }
       if ($mode==7 || $mode==8) {
       $cm->addAddress('iv@teohim.ru');
+      $cm->addAddress('px@teohim.ru');
       }
       $cm->addAddress('control@teohim.ru');
       $cm->addAddress('prog1@bk.ru');
@@ -371,7 +374,7 @@ if ($pb_handler) {
     @fflush($pb_handler); @fclose($pb_handler);
 }
 
-print 'ok';
+print ($mode<3)?'ok':('ok'.$number);
 
 /* ********************************************************************************************************* */
 /*

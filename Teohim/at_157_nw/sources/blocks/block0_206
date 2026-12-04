@@ -10,7 +10,7 @@
 <p class="fright"><span>Время работы:</span> будни с 9<sup>00</sup> до 17<sup>00</sup></p>
 <div class="px0"></div>
 <?php //<div class="px0"></div><p>Для ускорения процессов: подготовки заказа, изготовления материалов (если их нет в наличии), перемещения на другой склад (если есть необходимость), присылайте платёжное поручение сразу после осуществления оплаты.</p> ?>
-<p class="fleft p1 mt5 fwb fs13 bg3 b1 br5" style="padding:5px 10px;box-shadow:4px 4px 7px 0 #999999;"><a href="https://yandex.ru/maps/-/CGstFOmo" target="_blank" class="a1 fwb fs14 ti">Как добраться</a></p>
+<p class="fleft p1 mt5 fwb fs13 bg3 b1 br5" style="padding:5px 10px;box-shadow:4px 4px 7px 0 #999999;"><a href="https://yandex.ru/maps/-/CDh5VG3E" target="_blank" class="a1 fwb fs14 ti">Как добраться</a></p>
 <div class="px10"></div>
  
 <?php $amap21=array(0, "55.819499", "37.792376", "Склад №2 ООО «ТэоХим»", 15); ?>

@@ -1,11 +1,12 @@
 <h1>Наливные полимерные полы Орёл</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Орёл, Орловская область.</p>
 
 <h2 class="h14p">ООО "ПДМ-СТРОЙ"</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Базанов Эдуард Владимирович</td></tr>
-<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+79307789777">+7 930 778 9 777</a></div><div><a href="tel:+79307787888">+7 930 778 7 888</a></div></td></tr>
+<tr><td style="padding:3px 0"><span>Телефон</span>:</td><td style="padding:0"><div><a href="tel:+79307787888">+7 930 778 7 888</a></div><div><a href="tel:+79307789777">+7 930 778 9 777</a><?php f_print_wa('79307789777', 1, 1) ?></div></td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт</span>:</td><td id="dpIDsite"><a href="https://teohim-orel.ru/" target="_blank">Полимерные наливные полы Орёл</a></td></tr>
 </tbody>

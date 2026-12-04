@@ -17,14 +17,14 @@ if ($pb_page==211) print '<link rel="canonical" href="https://teohim.ru/colors/"
 {*text1_2*}
 ?>
 <?php if (1==1 && ($pb_page<231 || $pb_page>250)) { ?>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-25733144-1"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CTNS3D2DRP"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
-  gtag('config', 'UA-25733144-1');
+  gtag('config', 'G-CTNS3D2DRP');
 </script>
 <?php } ?>
 

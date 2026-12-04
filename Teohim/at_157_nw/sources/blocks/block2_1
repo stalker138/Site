@@ -2,7 +2,7 @@
 <div class="px10"></div>
 
 <div class="dmtrl">
-<p class="mt0 fwb">Элакор-ПУ Грунт - <strong>грунт для бетона цена</strong></p>
+<p class="mt0 fwb"><span class="fwn"><?php print $mtr[11][0] ?></span> Элакор-ПУ Грунт - <strong>грунт для бетона цена</strong></p>
 <?php print fmtr2(11); ?>
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(11,'<?php print str_replace('%','',$mtr[11][1]); ?>')">Купить грунт по бетону</div>

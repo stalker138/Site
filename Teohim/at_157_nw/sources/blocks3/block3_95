@@ -1,4 +1,5 @@
 <h1>Наливные полимерные полы Петрозаводск</h1>
+{*text0_62*}
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Петрозаводск, Республика Карелия.</p>
 
 <h2 class="h14p">ООО «ТэоХим Карелия»</h2>
@@ -8,7 +9,8 @@
 <tr><td style="width:200px"><span>Контактное лицо:</span>:</td><td colspan="3">Сафонов Игорь Владимирович</td></tr>
 <tr><td><span>Телефон:</span>:</td><td>+7 910 002-12-38</td><td>&nbsp;</td><td>&nbsp;</td></tr>
 <?php } else { ?>
-<tr><td class="tdpred"><span>Руководитель</span>:</td><td><div style="width:200px;">Козлов Руслан Игоревич</div><div>8 (911) 430 61 73</div></td></tr>
+<tr><td class="tdpred"><span>Руководитель</span>:</td><td><div style="width:200px;">Козлов Руслан Игоревич</div></td></tr>
+<tr><td class="tdpred" style="padding:3px 0"><span>Телефон</span>:</td><td style="padding:0"><div><a href="tel:+79114306173">+7 911 430-61-73</a><?php f_print_wa('79114306173', 1, 1) ?></div></td></tr>
 <?php } ?>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-ptz.ru/" target="_blank">Полимерные наливные полы Петрозаводск</a></td></tr>
