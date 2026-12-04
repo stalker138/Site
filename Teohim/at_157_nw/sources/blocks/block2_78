@@ -1,39 +1,51 @@
 <h1>Средство для химической очистки</h1>
 <div class="px5"></div>
-
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=231;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" itemprop="description">
 <p class="fwb fs13">Элакор-МБ3 – Средство для очистки бетона и металла – химическая очистка поверхности.</p>
 <p>Поставляется в виде концентрата, перед применением разводится водой (по объему: 1 часть Концентрат + 3 части воды).</p>
+</div>
+</div>
+
+<?php 
+//fmtr_links();
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[231][0] ?></span> <strong>Средство для очистки цена</strong> - Концентрат</p>
-<?php print fmtr2(231); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(231,'<?php print str_replace('%','',$mtr[231][1]); ?>')">Купить Средство для очистки</div>
-<div class="px5"></div>
-{*text4_6*}
-{*text4_4*}
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "Средство для очистки", "КОНЦЕНТРАТ");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>П/п канистры:<br>6кг, 13кг, 40кг.
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>1,3кг – цена <?php print fc50(231,1.3,150); ?>р.</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Состав для очистки бетона', 'Состав для очистки бетона', 890, 890);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/ochistka-betona_s.jpg" style="width:80px;height:80px;" onclick="$.zoomImg(this,'/img/bottles/ochistka-betona.jpg',200,25,800,1000,'Состав для очистки бетона',-25);" title="Состав для очистки бетона" alt="Состав для очистки бетона"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
-{*text5_4*}
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Средство для очистки');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
+{*text5_4*}
+<div class="px12"></div>
+
 
 <p class="fwb fs13">Назначение.</p>
 
@@ -62,6 +74,6 @@
 
 <div id="dateDoc">21сен23</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/ochistka-betona.jpg" alt="">
-</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Состав для очистки бетона', 'Состав для очистки бетона');
+?>

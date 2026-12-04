@@ -81,6 +81,7 @@ table .tdleft { width:195px; padding:0 0 0 2px; } table .tdmat { padding:0 0 0 2
 .tac { text-align:center; } .tar { padding:0 3px 0 0; text-align:right; } .sepl { height:10px; min-height:10px; background:#f0f0f0; } .nds { font-size:13px; font-weight:bold; }
 .tbl1 td { padding:1px 5px 2px 0; text-align:right; font-weight:bold; font-size:13px; border-collapse:collapse; border:solid 1px #000000; background:#ffff00; box-shadow:#999999 4px 4px 7px 0px; }';
     }
+    $htm.='.dordRal { display:none; visibility:hidden; width:0px; height:0px; color:#000000; overflow:hidden; }';
     $htm.='</style></head><body><div id="dcontent">';
 } else {
     $htm='<!doctype html><html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>';
@@ -146,14 +147,14 @@ if ($mode==2) { // Запрос на обратный звонок
     $o_acb2=array('БЕЗ темы','Купить Материалы','Заказать Работы','КОНСУЛЬТАЦИЯ');
     $o_cb2 = empty($_POST['cb2']) ? 0 : ((int)$_POST['cb2']);
     if ($idText1=='empty' || ($idText2=='empty' && $idText3=='empty')) { header("HTTP/1.1 204 No Content"); exit; }
-    if ($idText2=='empty') $idText2=''; if ($idText3=='empty') $idText3=''; if ($idText4=='empty' || $idText4=='0') $idText4='';
+    if ($idText2=='empty') $idText2=''; if ($idText4=='empty' || $idText4=='0') $idText4='';
     $htm.='Запрос на обратный звонок с teohim.ru ('.$o_acb2[$o_cb2].')</title></head><body><div>';
     $postMail = 'iv@teohim.ru'; if ($o_cb2==1) $postMail = '9568596@mail.ru'; if ($o_cb2==2) $postMail = 'gruzberg@teohim.ru';
     $theme=$o_acb2[$o_cb2].' - Обратный звонок '.date("Y-m-d").' '.date("H:i");
     $out0=$theme.' :'.'<br><br>';
     $out.='Контактное лицо : '.$idText1.'<br>';
     $out.='Телефон &nbsp; &nbsp; &nbsp; &nbsp; : '.$idText2.'<br>';
-    $out.='Почта (e-mail) &nbsp;: '.$idText3.'<br>';
+    $out.='Почта (e-mail) &nbsp;: '.(($idText3=='empty')?'':$idText3).'<br>';
     $out.='URL страницы &nbsp; &nbsp;: '.$url.'<br><br>';
     $out.='Площадь объекта, кв.м. : '.$idText4.'<br><br>';
     $out.='Информация : '.'<br>'.$idArea1.'<br>';

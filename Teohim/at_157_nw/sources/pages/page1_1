@@ -28,6 +28,7 @@ h3 { text-align:left; background:none; }
 <?php /* Включение произвольных JS-скриптов (блоки от text0_201 до text0_299) */ ?>
 {*tpl10*}</head><body>
 <?php /* Большие экраны (от 1000px) */ ?>
+{*text0_1*}
 {*tpl16*}
 {*block1_1*}
 {*tpl17*}

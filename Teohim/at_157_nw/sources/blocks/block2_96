@@ -1,37 +1,52 @@
 <h1 class="lh18">Паркетный лак</h1>
 <div class="px5"></div>
-
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=181;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:520px" itemprop="description">
 <p><strong>Паркетный лак</strong> <span>Элакор-ПУ</span> – однокомпонентный полиуретановый <strong>лак для паркета</strong> и других деревянных поверхностей.</p>
+</div>
+</div>
+
+<?php 
+fmtr_links(array(2097));
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[181][0] ?></span> Элакор-ПУ <strong>Паркетный лак цена</strong>, руб/кг</p>
-<?php print fmtr2(181,'Цена лака для паркета в зависимости от количества.<br>С учетом НДС и тары.'); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(181,'<?php print str_replace('%','',$mtr[181][1]); ?>')">Купить паркетный лак</div>
-<div class="px5"></div>
-{*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –30°С до +25°С.</p>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>Металлическая тара:<br>10, 20, 50, 200кг
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>1кг – цена <?php print fc50(181,1,150); ?>р.</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Паркетный лак', 'Паркетный лак', 871, 871);
+?>
+
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/parketnyj-lak_s.jpg" style="width:80px;height:80px;" onclick="$.zoomImg(this,'/img/bottles/parketnyj-lak.jpg',200,25,800,1000,'Паркетный лак',-25);" title="Паркетный лак" alt="Паркетный лак"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
-{*text5_4*}
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить паркетный лак');
+fmtr_descr($ndx_mtr, ' - Светостойкий паркетный лак');
+?>
+</div>
+{*text5_4*}
+<div class="px12"></div>
+
 
 <p class="fwb fs13 tar"><l2 id="97">Светостойкий паркетный лак</l2></p>
 
@@ -135,6 +150,7 @@
 
 <div id="dateDoc">21сен23</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/parketnyj-lak.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Паркетный лак', 'Паркетный лак');
+?>

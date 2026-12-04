@@ -8,7 +8,7 @@ $out.='<link rel="icon" href="/favicon.ico" type="image/ico"/><meta name="robots
 $out.='<link rel="stylesheet" href="/cssjs/pred_price_001.css" type="text/css"/>';
 $out.='<script type="text/javascript" charset="UTF-8" src="/cssjs/vcorp_js_0000.js"></script>';
 if (substr($a[9],0,4)=='http') $out.='<script type="text/javascript" charset="UTF-8" src="'.$a[9].'/cssjs/price_js_02.php"></script>'; else $out.='<script type="text/javascript">var o_PP="";</script>';
-$out.='<script type="text/javascript" charset="UTF-8" src="/cssjs/pred_price_002.js"></script>';
+$out.='<script type="text/javascript" charset="UTF-8" src="/cssjs/pred_price_002k_09.js"></script>';
 $out.='</head><body><div id="main">';
 $out.='<div id="header">';
 $out.='<div id="logo"><div id="elakor">Элакор<div>™</div></div>промышленные полы<div id="logo1">максимальная защита</div><div id="logo2">минимальные затраты</div></div>';
@@ -19,7 +19,10 @@ $out.='</div>';
 if (substr($a[9],0,4)=='http') {
     $out.='<div class="px20"></div><div class="content" style="min-height:70px;"><h2 style="float:left;">Прайс-лист</h2>';
     $out.='<div style="float:right;"><input type="button" class="pb_buttons" id="iPrice" value="Сохранить цены" style="width:150px;height:30px;" onclick="f_postPred()" /></div>';
-    $out.='<p style="width:550px;font:bold 13px arial;margin:3px auto 0 auto;text-align:center;">Вы можете поменять цены и сохранить изменения.<br>Перед сохранением сравните новые цены с текущими на <a target="_blank" href="'.$a[10].'">вашем сайте</a>.</p><div class="px3"></div>';
+    $out.='<p style="width:550px;font:bold 13px arial;margin:3px auto 0 auto;text-align:center;">Вы можете поменять цены и сохранить изменения.<br>Перед сохранением сравните новые цены с текущими на <a target="_blank" href="'.$a[10].'">вашем сайте</a>.</p><div class="px20"></div>';
+    $out.='<div style="float:left">Курс :&nbsp;</div><div style="float:left"><input type="text" class="inp" id="iPKurs" value="6,3" style="width:30px;height:20px;font-weight:bold;text-align:right;padding-right:5px;" maxlength="5"/></div>';
+    $out.='<div style="float:right"><input type="button" class="pb_buttons" id="iPriceCalc" value="Пересчитать" style="width:120px;height:30px;" onclick="f_priceCalc()" /></div>';
+$out.='<div class="px3"></div>';
     if ($id==2 || ($id>3 && $id<23) || ($id>23 && $id<31) || ($id>31 && $id<35) || ($id>36 && $id<47) || $id>48) {
         $out.='<div class="px10"></div>';
         $out.='<div id="priceCalc">';

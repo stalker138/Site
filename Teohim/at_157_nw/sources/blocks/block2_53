@@ -1,44 +1,51 @@
 <h1>Эпоксидная смола для заливки прозрачная</h1>
-<div class="px3"></div>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=64;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" itemprop="description">
 <p><span>Смола АРТ - </span><strong>эпоксидная смола для заливки прозрачная</strong> – двухкомпонентный светостойкий полностью прозрачный компаунд.</p>
+</div>
+</div>
+
+<?php 
+//fmtr_links();
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0"><span class="fwn"><?php print $mtr[64][0] ?></span> <span>Элакор-ЭД Смола АРТ</span> - цена эпоксидной смолы для заливки.</p>
-<?php print fmtr2(64); ?>
-<div class="px7"></div>
-<div id="idsal" style="float:left" onclick="f_b(64,'<?php print str_replace('%','',$mtr[64][1]); ?>')">Эпоксидная смола для заливки купить</div>
-<div class="px7"></div>
-{*text4_6*}
-{*text4_5*}
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "эпоксидная смола для заливки");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:195px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>8,75кг</td><td>+ 5,25кг</td><td>= <span>14кг</span></td></tr>
-<tr><td colspan="3" style="height:0px"></td></tr>
-<tr><td colspan="3" class="fwb">Под заказ:</td></tr>
-<tr><td>4кг</td><td>+ 2,4кг</td><td>= 6,4кг</td></tr>
-<tr><td colspan="3" style="height:0px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">1+0,6 = 1,6кг - цена <?php print fc50(64,1.6,150); ?>р</td></tr>
-</tbody></table>
+<div class="matf2" style="width:350px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Эпоксидная смола для заливки прозрачная', 'Эпоксидная смола для заливки прозрачная', 485, 398);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:145px;height:120px" src="/img/bottles/smola-art_s.jpg" onclick="$.zoomImg(this,'/img/bottles/smola-art.jpg',200,25,800,650,'Эпоксидная смола для заливки прозрачная',-25);" title="Эпоксидная смола для заливки прозрачная" alt="Эпоксидная смола для заливки прозрачная"/>
-<div class="plus01"></div>
 </div>
-<div class="px0"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Эпоксидная смола для заливки купить');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
 {*text5_4*}
-<div class="px0"></div>
-</div>
-<div class="px10"></div>
-{*text4_11*}
 <div class="px12"></div>
+
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -181,6 +188,7 @@
 
 <div id="dateDoc">18сен23</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/smola-art.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Эпоксидная смола для заливки прозрачная', 'Эпоксидная смола для заливки прозрачная');
+?>

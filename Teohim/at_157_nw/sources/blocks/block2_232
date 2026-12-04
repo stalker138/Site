@@ -1,5 +1,5 @@
 <h1 class="calcH1">Покрытие с песком полиуретановое ЦЕНА</h1>
-<div class="dCalcH1">4.2.</div><div class="px5"></div>
+<div class="dCalcH1">5.2.</div><div class="px5"></div>
 
 <div class="fright mt5 fwb"><div class="mdn"><l2 id="108">Покрытие с песком</l2> Описание</div><div class="px10"></div>
 <?php print(ftech3(37)); ?>
@@ -8,6 +8,8 @@
 
 <p class="fleft">Глубина пропитки бетона 2-3мм, толщина цветного слоя 1,0-4,5мм.<br>
 Внешний вид - однотонная поверхность заданного цвета.<br>Может укладываться при температуре от минус 30ºС.</p>
+<div class="px0"></div>
+<p><!--noindex--><l3 id="201" rel="nofollow">Сертифицировано</l3><!--/noindex--> для предприятий фармацевтической и пищевой промышленности.</p>
 <div class="px10b"></div><div class="px10"></div>
 
 <?php

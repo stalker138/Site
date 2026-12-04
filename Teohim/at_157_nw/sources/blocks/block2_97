@@ -1,6 +1,10 @@
 <h1>Лак для дерева</h1>
 <div class="px5"></div>
-
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=185;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:520px" itemprop="description">
 <p><strong>Лак для дерева</strong> – защитное и декоративное покрытие для деревянных поверхностей: полы, стены, конструкции.</p>
 <p><strong>Лак по дереву</strong> обеспечивает:</p>
 
@@ -9,40 +13,44 @@
  <li>защиту от механических воздействий и истирающих нагрузок;</li>
  <li>улучшение декоративных свойств: проявляет фактуру дерева, придает поверхности нужный блеск (от глянцевого до матового).</li>
 </ul>
+</div>
+</div>
+
+<?php 
+fmtr_links(array(2096));
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[185][0] ?></span> Элакор-ПУ «Люкс» - <strong>лак для дерева цена</strong>, руб/кг</p>
-<?php print fmtr2(185,'Цена лака для дерева в зависимости от количества.<br>С учетом НДС и тары.'); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(185,'<?php print str_replace('%','',$mtr[185][1]); ?>')">Купить Лак для дерева</div>
-<div class="px5"></div>
-{*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от 0°С до +25°С.</p>
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "лак для дерева");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:200px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>8кг</td><td>+ 1кг</td><td>= <span>9кг</span></td></tr>
-<tr><td>16кг</td><td>+ 2кг</td><td>= <span>18кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span>></td></tr>
-<tr><td colspan="3">0,8 + 0,1 = 0,9кг - цена <?php print fc50(185,0.9,150); ?>р</td></tr>
-</tbody></table>
+<div class="matf2" style="width:330px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Лак для дерева', 'Лак для дерева', 871, 871);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:140px;height:105px" src="/img/bottles/lak-dereva_s.jpg" onclick="$.zoomImg(this,'/img/bottles/lak-dereva.jpg',200,25,800,650,'Лак для дерева',-25);" title="Лак для дерева" alt="Лак для дерева"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
-{*text5_4*}
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Лак для дерева');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
+{*text5_4*}
+<div class="px12"></div>
 
 <p><span>Элакор-ПУ Люкс</span> – профессиональный <strong>полиуретановый лак для дерева</strong>, двухкомпонентный, особо износостойкий, химически стойкий, полностью прозрачный, стойкий к световому и ультрафиолетовому излучению.</p>
 <p>Если не требуется высокая светостойкость, Вы можете использовать <span>более экономичный</span> <l2 id="96" class="fwb">Паркетный лак для дерева</l2></p>
@@ -89,6 +97,7 @@
 
 <div id="dateDoc">19дек24</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/lak-dereva.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Лак для дерева', 'Лак для дерева');
+?>

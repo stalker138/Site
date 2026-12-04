@@ -1,44 +1,54 @@
 <h1>Полиуретановая грунтовка</h1>
-<div class="px10"></div>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=81;
+fmtr_micro($ndx_mtr); ?>
+</div>
+<?php 
+fmtr_links(array(1107), array('Все %полиуретановые грунтовки%'));
+?>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[81][0] ?></span> Элакор-ПУ Грунт-25 - <strong>полиуретановая грунтовка цена</strong></p>
-<?php print fmtr2(81); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(81,'<?php print str_replace('%','',$mtr[81][1]); ?>')">Купить полиуретановую грунтовку</div>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_15*}
-<div class="px5"></div>
-</div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fs11 fwb">Фасовка:</td></tr>
-<tr><td class="fs11"><div class="px5"></div>Металлическая тара:<br>8, 18, 48, 180 кг
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>0,8кг – цена <?php print fc50(81,0.8,150); ?>р.</td></tr>
-</tbody></table>
-</div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/poliuretanovaja-gruntovka_s.jpg" style="width:82px;height:82px;" onclick="$.zoomImg(this,'/img/bottles/poliuretanovaja-gruntovka.jpg',200,25,800,1035,'Полиуретановая грунтовка',-25);" title="Полиуретановая грунтовка" alt="Полиуретановая грунтовка"/>
-<div class="plus01"></div>
-</div>
-<div class="px5"></div>
-{*text5_4*}
-<div class="px5"></div>
-<p class="fwb fs13 tar">Все <l1 id="107">полиуретановые грунтовки</l1></p>
-<div class="px5"></div>
-</div>
+<div class="px10b"></div>
 <div class="px10"></div>
+<div class="matflex">
+
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "полиуретановая грунтовка");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановая грунтовка', 'Полиуретановая грунтовка', 873, 873);
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить полиуретановую грунтовку');
+fmtr_descr($ndx_mtr, ' - полиуретановая грунтовка (ремонтная)');
+?>
+</div>
+{*text5_4*}
+<div class="px12"></div>
+
 {*text4_12*}
 <div class="px7"></div>
 
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/elakor-pu-grunt-25.pdf?'.filemtime($pb_root.'downloads/elakor-pu-grunt-25.pdf').'" style="margin-left:10px" title="Элакор-ПУ Грунт-25 - полиуретановая грунтовка (ремонтная). Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p>Прозрачная однокомпонентная влагоотверждаемая <strong>полиуретановая грунтовка</strong> для бетона и полимерных поверхностей.</p>
 <p>После твердения образует твердо-эластичный полимер с высокой ударной вязкостью и высокими механическими свойствами. Обладает чрезвычайно высокой текучестью и проникающей способностью. Сухой остаток (содержание полимера) в два раза меньше, чем у «Элакор-ПУ» Грунт для бетона.</p>
@@ -105,13 +115,7 @@
 
 <div id="mtr_body_4">
 <!--noindex-->
-<ul>
- <li><l3 id="201" class="fwb" rel="nofollow">Свидетельство о государственной регистрации, Таможенный союз</l3> (гигиенический сертификат)</li>
- <li class="mt10"><l3 id="202" class="fwb" rel="nofollow">Сертификат соответствия (пожарной безопасности)</l3></li>
- <li class="mt10"><l3 id="204" class="fwb" rel="nofollow">Сертификат соответствия</l3></li>
- <li class="mt10"><l3 id="206" class="fwb" rel="nofollow">Заключение на применение в детских и лечебно-профилактических учреждениях</l3></li>
- <li class="mt10"><l3 id="207" class="fwb" rel="nofollow">Заключение НИКИМТ «Дезактивируемость и радстойкость»</l3>. Разрешение на применение на объектах Росатома.</li>
-</ul>
+<?php fmtr_srt($a_srt_pu); ?>
 <div class="px5"></div>
 <!--/noindex-->
 </div>
@@ -121,8 +125,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">25окт23</div>
-
-<div class="pb_hidden">
- <img src="/img/bottles/poliuretanovaja-gruntovka.jpg" alt="">
-</div>
+<div id="dateDoc">02фев25</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Полиуретановая грунтовка', 'Полиуретановая грунтовка');
+?>

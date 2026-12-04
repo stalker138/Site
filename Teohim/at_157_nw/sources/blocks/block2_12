@@ -1,46 +1,52 @@
 <h1>Эпоксидный грунт</h1>
-<div class="px10"></div>
-
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=41;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:520px" itemprop="description">
 <p><strong>Эпоксидный грунт</strong> без растворителей, без запаха при нанесении.<br>
 Эпоксидный состав без наполнителей. Плотность 1,05 кг/л.<br>
 <span>Обеспечивает минимальный расход</span> при грунтовании бетонных поверхностей (М350-М200): 0,1-0,25кг/м<sup>2</sup>.</p>
-<div class="px10b"></div><div class="px10"></div>
+</div>
+</div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[41][0] ?></span> Грунт-2К/100 - <span>эпоксидный грунт цена</span></p>
-<?php print fmtr2(41); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(41,'<?php print str_replace('%','',$mtr[41][1]); ?>')">Купить эпоксидный грунт</div>
-<div class="px5"></div>
-{*text4_6*}
-{*text4_5*}
-</div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:200px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>10кг</td><td>+ 4,5кг</td><td>= <span>14,5кг</span></td></tr>
-<tr><td>20кг</td><td>+ 9кг</td><td>= <span>29кг</span></td></tr>
-<tr><td colspan="3" class="fwb">Фасовка под заказ:</td></tr>
-<tr><td>5кг</td><td>+ 2,25кг</td><td>= <span>7,25кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">0,5 + 0,23 = 0,73кг - цена <?php print fc50(41,0.73,150); ?>р</td></tr>
-</tbody></table>
-</div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:145px;height:125px" src="/img/bottles/jepoksidnaja-gruntovka_100_s.jpg" onclick="$.zoomImg(this,'/img/bottles/jepoksidnaja-gruntovka_100.jpg',200,25,800,700,'Эпоксидный грунт',-25);" title="Эпоксидный грунт" alt="Эпоксидный грунт"/>
-<div class="plus01"></div>
-</div>
-<div class="px0"></div>
-{*text5_4*}
-<div class="px0"></div>
-</div>
+<?php 
+//fmtr_links();
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
-{*text4_11*}
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "эпоксидный грунт");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+<div class="matf2" style="width:350px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Эпоксидный грунт', 'Эпоксидный грунт', 958, 807);
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить эпоксидный грунт');
+fmtr_descr($ndx_mtr, ' - Эпоксидный грунт без растворителей');
+?>
+</div>
+{*text5_4*}
 <div class="px12"></div>
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -49,9 +55,7 @@
 
 <div id="mtr_body_1" class="active">
 
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/elakor-ed-2k100.pdf?'.filemtime($pb_root.'downloads/elakor-ed-2k100.pdf').'" title="Эпоксидный грунт без растворителей. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
-<p class="fwb" style="margin-right:150px; text-align:left">Грунт-2К/100 – двухкомпонентный эпоксидный грунт – низковязкий, без растворителей.</p>
+<p class="fwb">Грунт-2К/100 – двухкомпонентный эпоксидный грунт – низковязкий, без растворителей.</p>
 <p class="fwb fs13 c2">Назначение.</p>
 <ul>
   <li>Грунтование бетонных и других минеральных поверхностей (бетонная и керамическая плитка, асфальтобетон, шифер, кирпич, искусственный и натуральный камень  и т.п.) при устройстве эпоксидных полов и покрытий всех типов: тонкослойных (окрасочных), кварцнаполненных, наливных.</li>
@@ -93,13 +97,13 @@
 <p>Уточнить цены и купить эпоксидный грунт Грунт-2К/100 вы можете, позвонив нам или оформив заказ на сайте.</p>
 
 <div class="dph1">Бесцветный эпоксидный пол (пропитка)<div class="px5"></div>
-<img class="pb_ismall" src="/img/jepoksidnaja-gruntovka_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnaja-gruntovka.jpg',200,25,800,600,'Бесцветный эпоксидный пол (пропитка)',-25,1,0,1);" title="Эпоксидная грунтовка" alt="Эпоксидная грунтовка"/>
+<img class="pb_ismall" src="/img/jepoksidnaja-gruntovka_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnaja-gruntovka.jpg',200,25,800,600,'Бесцветный эпоксидный пол (пропитка)',-25,1,0,1);" title="Эпоксидная грунтовка" alt="Эпоксидная грунтовка">
 </div>
 <div class="dph1">Эпоксидный грунт по брекчии<div class="px5"></div>
-<img class="pb_ismall" src="/img/jepoksidnyj-grunt_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnyj-grunt.jpg',200,25,800,600,'Эпоксидный грунт по брекчии',-25,1,0,1);" title="Эпоксидный грунт" alt="Эпоксидный грунт"/>
+<img class="pb_ismall" src="/img/jepoksidnyj-grunt_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnyj-grunt.jpg',200,25,800,600,'Эпоксидный грунт по брекчии',-25,1,0,1);" title="Эпоксидный грунт" alt="Эпоксидный грунт">
 </div>
 <div class="dph1r0">Эпоксидный грунт для бетона<div class="px5"></div>
-<img class="pb_ismall" src="/img/jepoksidnyj-grunt-dlja-betona_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnyj-grunt-dlja-betona.jpg',200,25,800,600,'Эпоксидный грунт для бетона',-25,1,0,1);" title="Эпоксидный грунт для бетона" alt="Эпоксидный грунт для бетона"/>
+<img class="pb_ismall" src="/img/jepoksidnyj-grunt-dlja-betona_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnyj-grunt-dlja-betona.jpg',200,25,800,600,'Эпоксидный грунт для бетона',-25,1,0,1);" title="Эпоксидный грунт для бетона" alt="Эпоксидный грунт для бетона">
 </div>
 
 </div>
@@ -125,9 +129,7 @@
 Компоненты грунта в комплекте - дозированы, дополнительное взвешивание не требуется.<br>
 <span class="fs13 c1">Внимание!</span> Если Вы смешиваете не полный комплект, отмеряйте компоненты на весах.</p>
 
-<p>Компоненты смешивать  миксером для красок, частота вращения 400-600об/мин.<br>
-При перемешивании компонента А постепенно влейте компонент Б.<br>
-Тщательно перемешайте по всему объему тары, около 3мин.</p>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.</p>
 
 <p><span class="fs13 c1">Внимание!</span> После смешивания Эпоксидный грунт СРАЗУ ВЫЛИТЬ на поверхность и распределить валиком или шпателем.</p>
 
@@ -184,11 +186,14 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">06фев24</div><div class="px0"></div>
+<div id="dateDoc">17фев25</div><div class="px0"></div>
 
 <div class="pb_hidden">
- <img src="/img/bottles/jepoksidnaja-gruntovka_100.jpg" alt="">
- <img src="/img/jepoksidnaja-gruntovka.jpg" title="" alt=""/>
- <img src="/img/jepoksidnyj-grunt.jpg" title="" alt=""/>
- <img src="/img/jepoksidnyj-grunt-dlja-betona.jpg" title="" alt=""/>
+ <img src="/img/jepoksidnaja-gruntovka.jpg" title="" alt="">
+ <img src="/img/jepoksidnyj-grunt.jpg" title="" alt="">
+ <img src="/img/jepoksidnyj-grunt-dlja-betona.jpg" title="" alt="">
 </div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Эпоксидный грунт', 'Эпоксидный грунт');
+?>

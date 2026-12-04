@@ -7,8 +7,14 @@
 <?php /* Большие экраны (от 1000px) */ ?>
 {*tpl16*}
 {*text5_31*}
-<p>- Элакор-ПУ Шпатлёвка-2К</p>
-<p>- Элакор-ПУ Шпатлёвка-2К БП</p>
+<img class="pb_ismall" src="/img/qr/qr2-5.png" style="width:250px;height:auto" onclick="$.zoomImg(this,'/img/qr/qr2-5.png',200,25,1030,736,'Элакор-ПУ Шпатлёвка-2К',-25,1,0,1);" title="Элакор-ПУ Шпатлёвка-2К" alt="Элакор-ПУ Шпатлёвка-2К"/>
+{*text5_33*}
+<div class="fleft mr20">
+<?php
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/pu-shpatlevka-2k.pdf?'.filemtime($pb_root.'instructions/pu-shpatlevka-2k.pdf').'" target="_blank"><span class="fs16">Шпатлёвка-2К</span></a></p>';
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/pu-shpatlevka-2k-bp.pdf?'.filemtime($pb_root.'instructions/pu-shpatlevka-2k-bp.pdf').'" target="_blank"><span class="fs16">Шпатлёвка-2К БП</span></a></p>';
+?>
+</div>
 <div class="px10"></div>
 {*tpl17*}
 {*tpl18*}{*tpl19*}{*tpl20*}</body></html>{*tpl21*}

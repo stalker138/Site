@@ -7,49 +7,78 @@
 <div class="px0"></div>
 {*text5_7*}
 <div class="px0"></div>
-
+{*text5_9*}
+<div class="px0"></div>
 <h2 class="h2_orange">Материалы для антистатических полов</h2>
-<div class="px5"></div>
-<p class="fleft fwb ml10 c3">Все составы – самонивелирующиеся (самовыравнивающиеся), искробезопасные.</p>
-<p class="fright">Цена с НДС, р/кг&nbsp;</p>
 <div class="px0"></div>
+
 <div class="divPriceD">
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold"></span> Антистатические Грунты, Пропитки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена с НДС, р/кг</p>
 <div class="px0"></div>
-<p class="fwb fs13 c3 fi ti10">Антистатические Грунты, Пропитки</p>
-<div class="px5"></div>
 <table class="tmtr mtrls"><tbody><?php print $th7.fmtr7(15).fmtr7(66); ?></tbody></table>
-<div class="px5"></div>
-<p class="fwb fs13 c3 fi ti10">Антистатические Наливные полы</p>
-<div class="px5"></div>
-<table class="tmtr mtrls"><tbody><?php print $th7.fmtr7(65).fmtr7(69).fmtr7(29).fmtr7(56).fmtr7(67).fmtr7(92).fmtr7(123); ?></tbody></table>
-<div class="px5"></div>
-<p class="fwb fs13 c3 fi ti10">Антистатические Краски, Эмали</p>
-<div class="px5"></div>
-<table class="tmtr mtrls"><tbody><?php print $th7.fmtr7(51).fmtr7(90).fmtr7(52).fmtr7(91); ?></tbody></table>
-<div class="px5"></div>
+<div class="px10"></div>
 </div>
-<div class="divPriceM">
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold"></span> Антистатические Наливные полы</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена с НДС, р/кг</p>
+<div class="px10"></div>
+<span class="cf00 ml10" style="font-weight:bold">Все составы – самонивелирующиеся (самовыравнивающиеся), искробезопасные.</span>
+<div class="px3"></div>
+<table class="tmtr mtrls"><tbody><?php print $th7.fmtr7(65).fmtr7(69).fmtr7(29).fmtr7(67).fmtr7(92).fmtr7(123); ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold"></span> Антистатические Краски, Эмали</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена с НДС, р/кг</p>
 <div class="px0"></div>
-<p class="fwb fs13 c3 fi ti10">Антистатические Грунты, Пропитки</p>
-<div class="px5"></div>
+<table class="tmtr mtrls"><tbody><?php print $th7.fmtr7(51).fmtr7(90).fmtr7(52).fmtr7(91); ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+</div>
+
+<div class="divPriceM">
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold"></span> Антистатические Грунты, Пропитки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена с НДС, р/кг</p>
+<div class="px0"></div>
 <table class="tmtr"><tbody><?php print $thp8.fmtr8(15).fmtr8(66); ?></tbody></table>
-<div class="px5"></div>
-<p class="fwb fs13 c3 fi ti10">Антистатические Наливные полы</p>
-<div class="px5"></div>
-<table class="tmtr"><tbody><?php print $thp8.fmtr8(65).fmtr8(69).fmtr8(29).fmtr8(56).fmtr8(67).fmtr8(92).fmtr8(123); ?></tbody></table>
-<div class="px5"></div>
-<p class="fwb fs13 c3 fi ti10">Антистатические Краски, Эмали</p>
-<div class="px5"></div>
-<table class="tmtr"><tbody><?php print $thp8; print fmtr8(51).fmtr8(90).fmtr8(52).fmtr8(91); ?></tbody></table>
-<div class="px5"></div>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold"></span> Антистатические Наливные полы</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена с НДС, р/кг</p>
+<div class="px10"></div>
+<p class="fleft mt0 fwb cf00">Все составы – самонивелирующиеся (самовыравнивающиеся), искробезопасные.</p>
+<div class="px3"></div>
+<table class="tmtr"><tbody><?php print $thp8.fmtr8(65).fmtr8(69).fmtr8(29).fmtr8(67).fmtr8(92).fmtr8(123); ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold"></span> Антистатические Краски, Эмали</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена с НДС, р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp8.fmtr8(51).fmtr8(90).fmtr8(52).fmtr8(91); ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
 </div>
 <div class="px5"></div>
 
 <h2 class="h2_orange">Варианты антистатических покрытий для пола</h2>
 <p class="fs11">По способу снятия статического заряда антистатические полы делятся на Токопроводящие и Электрорассеивающие.<br>
 По технологии нанесения – на Наливные и Окрасочные.</p>
-<div class="px0"></div>
-<p class="fwb fs13 c3 fi ti10">НАЛИВНЫЕ полы Антистатические</p>
+<div class="px10b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold"></span> НАЛИВНЫЕ полы Антистатические</h3><div class="px0"></div>
 <div class="px5"></div>
 <div class="div_itstr_tmp">
 <?php print $tblt1;
@@ -59,9 +88,11 @@ print ftech18(65);
 print ftech18(66);
 print ftech18(77);
 print $tblt2; ?>
-</div>
 <div class="px10"></div>
-<p class="mt0 fwb fs13 c3 fi ti10">ОКРАСОЧНЫЕ покрытия Антистатические</p>
+</div></div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold"></span> ОКРАСОЧНЫЕ покрытия Антистатические</h3><div class="px0"></div>
 <div class="px5"></div>
 <div class="div_itstr_tmp">
 <?php print $tblt1;
@@ -72,9 +103,10 @@ print ftech18(70);
 print ftech18(76);
 print ftech18(79);
 print $tblt2; ?>
-</div>
 <div class="px10"></div>
-{*text5_4*}
+</div></div>
+<div class="px0b"></div>
+
 <div class="px10"></div>
 <h2 class="h2_orange">Нормативные требования к антистатическим полам</h2>
 <p>В зависимости от назначения <span>полимерный антистатический пол</span> должен иметь характеристики согласно СП 29.13330.2011.Полы.</p>
@@ -100,6 +132,10 @@ print $tblt2; ?>
  <td class="tdl">Rg: 5х10<sup>4</sup> - 10<sup>7</sup> Ом</td>
 </tr>
 </tbody></table>
+<p><span>Для устройства покрытий:</span><br>
+- согласно п.5.11, п.5.12, п.5.14 – используются антистатические материалы «Элакор» <span>модификации АСТ-7</span>;<br>
+- согласно п.5.13 - используются антистатические материалы «Элакор» <span>модификации АСТ-6</span>.</p>
+
 <p><span>Пункт 5.11.</span> – Покрытие характеризуется удельным поверхностным электрическим сопротивлением (Rs)  - распределяет заряд по поверхности. <span>Выполняется без токоотводящих лент</span>.</p>
 <p><span>Пункты 5.12-5.14.</span> – Покрытия характеризуются электрическим сопротивлением между поверхностью пола и системой заземления (Rg)   (отводят заряд на «заземление»). <span>Выполняются с токоотводящими медными лентами</span>.</p>
 <p>Соответственно, антистатические полы можно разделить на два типа, которые отличаются по принципу действия и технологии устройства: Электрорассеивающие (п.5.11.) и Токопроводящие (п.п.5.12-5.14.).</p>
@@ -128,4 +164,4 @@ print $tblt2; ?>
 </ul>
 <div class="px10"></div>
 
-<div id="dateDoc">25ноя24</div>
+<div id="dateDoc">27янв25</div>

@@ -1,29 +1,46 @@
 <h1>Цветной лак для дерева и бетона</h1>
-<div class="px15"></div>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=115;
+fmtr_micro($ndx_mtr); ?>
+</div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[115][0] ?></span> Элакор-ПУ Тонер для Лака (концентрат 50:1) - цена.</p>
-<?php print fmtr2(115); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(115,'<?php print str_replace('%','',$mtr[115][1]); ?>')">Купить Тонер для Лака</div>
-<div class="px5"></div>
-{*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –50°С до +25°С</p>
-<div class="px0"></div>
-</div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:250px">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div><span>Образец-пробник: </span>0,1кг – цена 200р.<div class="px5"></div></td></tr>
-</tbody></table>
-</div>
+<?php 
+//fmtr_links(array(1107));
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
-{*text5_4*}
-<div class="px5"></div>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ПУ Тонер для Лака', 'Элакор-ПУ Тонер для Лака', 892, 596);
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Тонер для Лака');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
+{*text5_4*}
+<div class="px12"></div>
 
 <p><span>Тонер для Лака применяется</span> для окрашивания лаков и грунтовок на основе органических растворителей.<br>
 НЕ применяется для водных лаков и грунтовок.</p>
@@ -85,3 +102,7 @@
 </ul>
 
 <div id="dateDoc">13сен23</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Элакор-ПУ Тонер для Лака', 'Элакор-ПУ Тонер для Лака');
+?>

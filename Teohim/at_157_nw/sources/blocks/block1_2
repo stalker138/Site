@@ -17,7 +17,7 @@ print $th7.fmtr7(26).fmtr7(35).fmtr7(27).fmtr7(32).fmtr7(28).fmtr7(30).fmtr7(31)
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th7.fmtr7(58).fmtr7(57).fmtr7(70).fmtr7(60).fmtr7(61).fmtr7(62).fmtr7(63).fmtr7(65);
+print $th7.fmtr7(58).fmtr7(57).fmtr7(60).fmtr7(61).fmtr7(62).fmtr7(63).fmtr7(65);
 ?></tbody></table>
 <div class="px5"></div>
 <p><l1 id="69" class="fwb c2 fs14">Полиуретан цементные наливные полы</l1></p>
@@ -35,7 +35,7 @@ print $thp8.fmtr8(26).fmtr8(35).fmtr8(27).fmtr8(32).fmtr8(28).fmtr8(30).fmtr8(31
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr"><tbody><?php
-print $thp8.fmtr8(58).fmtr8(57).fmtr8(70).fmtr8(60).fmtr8(61).fmtr8(62).fmtr8(63).fmtr8(65);
+print $thp8.fmtr8(58).fmtr8(57).fmtr8(60).fmtr8(61).fmtr8(62).fmtr8(63).fmtr8(65);
 ?></tbody></table>
 <div class="px5"></div>
 <p><l1 id="69" class="fwb c2 fs14">Полиуретан цементные наливные полы</l1></p>

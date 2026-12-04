@@ -53,7 +53,7 @@ for ($j=0; $j<8; $j++) {
 	$pos2=strpos($txt,'*keyw*'.$t3,$pos); $pos2+=9; $pos3=strpos($txt,chr(10),$pos2); if ($pos2==false || $pos3==false || $pos2<$pos || $pos3<$pos2) { print $tmt1.$pba_files[$j].'.php'; exit; }
 	$v_keyw=trim(substr($txt,$pos2,$pos3-$pos2)); $v_keyw = (empty($v_keyw)||$v_keyw=='empty') ? ' ' : htmlspecialchars($v_keyw);
 	$pos2=strpos($txt,'*desc*'.$t3,$pos); $pos2+=9; $pos3=strpos($txt,chr(10),$pos2); if ($pos2==false || $pos3==false || $pos2<$pos || $pos3<$pos2) { print $tmt1.$pba_files[$j].'.php'; exit; }
-	$v_desc=trim(substr($txt,$pos2,$pos3-$pos2)); $v_desc = (empty($v_desc)||$v_desc=='empty') ? ' ' : htmlspecialchars($v_desc);	$v_desc=str_replace('{1}','Опыт 28 лет, более 10000 объектов.',$v_desc);
+	$v_desc=trim(substr($txt,$pos2,$pos3-$pos2)); $v_desc = (empty($v_desc)||$v_desc=='empty') ? ' ' : htmlspecialchars($v_desc);	$v_desc=str_replace('{1}','Опыт 29 лет, более 10000 объектов.',$v_desc);
 
 		$t=preg_replace('/\t/',$pb_replace_tab,$t);
 		$t=preg_replace('/\r/','',$t);
@@ -67,7 +67,7 @@ for ($j=0; $j<8; $j++) {
 	//  Проверка и вставка системного шаблона {*tpl0*} - если он указан
 	$pos2=strpos($t,'{*tpl0*}',0); if ($pos2!=false) { // Если вставлять title,keywords,description необходимо ТОЛЬКО php-файлам, то раскомментировать 1 и 3 строки ниже.
 	  // $file=$v_link; if (substr($file,-1)=='/') $file.=$pb_main_file; if (substr($file,-4)=='.php') {
-		$t=substr($t,0,$pos2).'<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>'.$v_title.'</title><meta name="description" content="'.$v_desc.'"/><meta name="keywords" content="'.$v_keyw.'"/>'.substr($t,$pos2+8);
+		$t=substr($t,0,$pos2).'<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>'.$v_title.'</title><meta name="description" content="'.$v_desc.'"><meta name="keywords" content="'.$v_keyw.'">'.substr($t,$pos2+8);
 	  // }
 	} $t=preg_replace('/{\*tpl0\*}/i','',$t);
 	$pos2=0; // Замена {*tplN*} на содержимое
@@ -78,8 +78,8 @@ for ($j=0; $j<8; $j++) {
 		if ($pos3==false || ($pos3>0 && $pos4>0 && $pos3>$pos4)) { if ($n>0) { print $t1.'{*tpl'.$n.$t2; exit; } }
 		if ($n==0) $pos2+=2; else {
 			$repl=@file_get_contents($pb_path_templates.'tpl'.$n); if ($repl==false) $repl='';
-			if($v_priority>0 && $n==4) { $repl=chr(10).'<meta name="robots" content="index, follow, noarchive"/>'.chr(10).$repl; }
-			if($v_priority==0 && $n==4) { $repl=chr(10).'<meta name="robots" content="noindex, nofollow, noarchive"/>'.chr(10).$repl; }
+			if($v_priority>0 && $n==4) { $repl=chr(10).'<meta name="robots" content="index, follow, noarchive">'.chr(10).$repl; }
+			if($v_priority==0 && $n==4) { $repl=chr(10).'<meta name="robots" content="noindex, nofollow, noarchive">'.chr(10).$repl; }
 			$t=substr($t,0,$pos2).$repl.substr($t,$pos3+2);
 			$pos2+=strlen($repl);
 		}
@@ -179,7 +179,8 @@ for ($j=0; $j<8; $j++) {
 	if ($v_mode==30) {
 		$file=$v_link; if (substr($file,-1)=='/') $file.=$pb_main_file; @chmod($pb_path_root.substr($v_link,0,strlen($v_link)-1),$pb_attr_folders);
 		if (substr($file,-4)=='.php') { // Если php-файл, то первой строкой генерируются RunTime - переменные:
-		  $repl='<?php $pb_root="'.$pb_path_root.'"; $pb_start_site="'.$pb_path_site.'"; '; // Текущая папка корня веб-ресурса (например для возможности делать include независимо от реального местоположения скриптов).
+		  $repl='<?php $pb_domain="'.$pb_domain.'"; '; // prorocol + domain
+		  $repl.='$pb_root="'.$pb_path_root.'"; $pb_start_site="'.$pb_path_site.'"; '; // Текущая папка корня веб-ресурса (например для возможности делать include независимо от реального местоположения скриптов).
 		  if ($j==0 && ($pb_sitemap_start==0 || $pb_sitemap_start>$i)) { // Если php-скрипт общего назначения (не только url-страница). ВСЕГДА в колонке page0_ !!!
 			$repl.='$pb_php'.$i.'=true; $pb_special='.$i.';'; // Наличие переменной $pb_phpN (где N - номер в колонке page0_) говорит о включении этого php-скрипта в конечный php-скрипт. $pb_special - номер строки в колонке 0 для спец.скрипта.
 		  } else { // Остальные php-скрипты (url - страницы).

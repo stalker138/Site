@@ -1,46 +1,54 @@
 <h1>Силер-Б для бетона</h1>
-<p class="fwb"><strong>Силер-Б</strong> – полимерная влагоудерживающая пропитка для бетона, бетонных полов, топпинга, не имеет запаха растворителей.</p>
-<p class="mt3">Другие названия: кюринг топпинга, пропитка кюринг для бетона, мембранообразующая пропитка, пропитка – мембранообразователь, средство для ухода за бетоном.</p>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=106;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" itemprop="description">
+<p class="fwb tal"><strong>Силер-Б</strong> – полимерная влагоудерживающая пропитка для бетона, бетонных полов, топпинга, не имеет запаха растворителей.</p>
+<p class="mt3 tal">Другие названия: кюринг топпинга, пропитка кюринг для бетона, мембранообразующая пропитка, пропитка – мембранообразователь, средство для ухода за бетоном.</p>
+</div>
+</div>
 <div class="px10b"></div>
 <div class="px10"></div>
+<div class="matflex">
 
-<div class="dmtrl">
- <p class="mt0 fwb"><span class="fwn"><?php print $mtr[106][0] ?></span> Элакор-ПУ <span>Силер-Б цена</span></p>
- <?php print fmtr2(106); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(106,'<?php print str_replace('%','',$mtr[106][1]); ?>')">Купить Силер-Б</div>
-<div class="px5"></div>
-{*text4_6*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –40°С до +30°С.</p>
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px10n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fs11 fwb">Фасовка:</td></tr>
-<tr><td class="fs11"><div class="px5"></div>Пластиковые канистры:<br>30л, 10л.
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>1л – цена <?php print fc50(106,1,150); ?>р.</td></tr>
-</tbody></table>
+
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Силер-Б', 'Силер-Б', 888, 888);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/sealer_s.jpg" style="width:83px;height:83px;" onclick="$.zoomImg(this,'/img/bottles/sealer.jpg',200,25,800,1000,'Силер-Б',-25);" title="Силер-Б" alt="Силер-Б"/>
-<div class="plus01"></div>
 </div>
-<div class="px10"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Силер-Б');
+fmtr_descr($ndx_mtr, ' - полимерная влагоудерживающая пропитка для бетона, бетонных полов, топпинга, не имеет запаха');
+?>
+</div>
 {*text5_4*}
-<div class="px0"></div>
-</div>
-<div class="px10"></div>
-<div class="px10n"></div>
+<div class="px12"></div>
+
 {*text4_12*}
 <div class="px7"></div>
 
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/sealer-b.pdf?'.filemtime($pb_root.'downloads/sealer-b.pdf').'" style="margin:0 0 10px 10px" title="Силер-Б - полимерная влагоудерживающая пропитка для бетона, бетонных полов, топпинга, не имеет запаха. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
 <p class="tal"><span>Силер-Б</span> Элакор-ПУ (кюринг) - прозрачная полимерная влагоудерживающая паропроницаемая мембранообразующая <l1 id="167" class="fwb" rel="nofollow">пропитка для бетона</l1>; стяжек с упрочненным верхним слоем (топпинг); бетонных пескоцементных и полимерцементных поверхностей. Не имеет запаха при применении за счёт использования специальных растворителей. Предназначен для создания мембраны и удержания влаги в бетоне в процессе его гидротации.</p>
 <p><span>Элакор - Силер-Б для бетона надёжно обеспечивает основной показатель влагоудержания:<br>
 Удельная потеря влаги бетонной поверхностью (ASTM C309) - 4,5-5,0 г/100см<sup>2</sup></span>.<br>
@@ -85,7 +93,7 @@
 <p><span>Способы нанесения</span>: валики, кисти (стойкие к растворителям); безвоздушное распыление.<br>
 После отбора материала плотно закрывайте тару. Не допускайте попадания воды в материал!</p>
 
-<p>Для затертых поверхностей: наносить за 1 слой, расход 0,1-0,2л/м².<br>
+<p>Для затертых поверхностей: наносить за 1 слой, расход 0,1-0,15л/м².<br>
 Обеспечить равномерное распределение материала по поверхности.<br>
 Если поверхность пористая или шероховатая, расход может возрасти.</p>
 
@@ -129,14 +137,7 @@
 
 <div id="mtr_body_4">
 <!--noindex-->
-<ul>
- <li><l3 id="201" class="fwb" rel="nofollow">Свидетельство о государственной регистрации, Таможенный союз</l3> (гигиенический сертификат)</li>
- <li class="mt10"><l3 id="202" class="fwb" rel="nofollow">Сертификат соответствия (пожарной безопасности)</l3></li>
- <li class="mt10"><l3 id="204" class="fwb" rel="nofollow">Сертификат соответствия</l3></li>
- <li class="mt10"><l3 id="205" class="fwb" rel="nofollow">Письмо РОСТЕСТ</l3></li>
- <li class="mt10"><l3 id="206" class="fwb" rel="nofollow">Заключение на применение в детских и лечебно-профилактических учреждениях</l3></li>
- <li class="mt10"><l3 id="207" class="fwb" rel="nofollow">Заключение НИКИМТ «Дезактивируемость и радстойкость»</l3>. Разрешение на применение на объектах Росатома.</li>
-</ul>
+<?php fmtr_srt($a_srt_pu); ?>
 <div class="px5"></div>
 <!--/noindex-->
 </div>
@@ -146,8 +147,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">20дек24</div>
-
-<div class="pb_hidden">
- <img src="/img/bottles/sealer.jpg" alt="">
-</div>
+<div id="dateDoc">02фев25</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Силер-Б', 'Силер-Б');
+?>

@@ -2,220 +2,224 @@
 // Набор функций форматированного вывода строк для материалов.
 // Каждая функция имеет входной параметр - индекс (номер строки) материала или покрытия, второй параметр - произвольное имя (анкор ссылки выделяется %...%)
 // Каждая функция возвращает согласно индексу строку таблицы с описанием материала или покрытия, анкорами, ссылками и т.д.
-$gtagmtr="gtag('event', 'click', {'event_category': 'button-materials'});";
+$gtagmtr='';
 
 $pl=false; for ($i=0; $i<=350; $i++) { $pl[]=''; }
-$pl[11]='<l2 id="1" onclick="'.$gtagmtr.'">';  // </l2> 1.1.2. Элакор-ПУ Грунт - грунт для бетона
-$pl[13]='<l2 id="2" onclick="'.$gtagmtr.'">';  // </l2> 1.1.7. ПУ Грунт-2К/100 - полиуретановый грунт без растворителя
-$pl[15]='<l2 id="14" onclick="'.$gtagmtr.'">';  // </l2> Антистатический грунт
-$pl[17]='<l2 id="3" onclick="'.$gtagmtr.'">';  // </l2> Эмаль-60 - полиуретановая краска для бетона
-$pl[18]='<l2 id="7" onclick="'.$gtagmtr.'">';  // </l2> Эмаль-2К/100 - фактурная, без растворителей
-$pl[19]='<l2 id="4" onclick="'.$gtagmtr.'">';  // </l2> Эмаль-2К - краска для асфальта
-$pl[20]='<l2 id="6" onclick="'.$gtagmtr.'">';  // </l2> Эмаль-60 - Полуматовая
-$pl[22]='<l2 id="24" onclick="'.$gtagmtr.'">';  // </l2> Эмаль-60 Глянцевая полиуретановая
-$pl[23]='<l2 id="5" onclick="'.$gtagmtr.'">';  // </l2> Лак-60 - полиуретановый лак
-$pl[26]='<l2 id="71" onclick="'.$gtagmtr.'">';  // </l2> 1.4.3. Полиуретановый наливной пол Наполненный
-//$pl[26]='<a href="https://teohim.ru/downloads/poliuretan-nalivnoj-pol-napolnennyi.pdf?'.filemtime($pb_root.'downloads/poliuretan-nalivnoj-pol-napolnennyi.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.4.3. Полиуретановый наливной пол Наполненный
-$pl[27]='<l2 id="60" onclick="'.$gtagmtr.'">'; // </l2> 1.4.1. Полиуретановый наливной пол Классик
-$pl[28]='<l2 id="68" onclick="'.$gtagmtr.'">'; // </l2> Наливной пол Эластичный-1
-$pl[29]='<l2 id="62" onclick="'.$gtagmtr.'">'; // </l2> Антистатический полиуретановый наливной пол АСТ-7
-$pl[30]='<l2 id="69" onclick="'.$gtagmtr.'">'; // </l2> Наливной пол Эластичный-2 (Наливной Резиновый пол)
-$pl[31]='<a href="https://teohim.ru/downloads/poliuretan-naliv-pol-sk-prof.pdf?'.filemtime($pb_root.'downloads/poliuretan-naliv-pol-sk-prof.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.4.9. Полиуретановый наливной пол СК ПРОФ
-$pl[32]='<l2 id="72" onclick="'.$gtagmtr.'">'; // </l2> 1.4.4. Наливной пол БР (без растворителя)
-//$pl[32]='<a href="https://teohim.ru/downloads/poliuretan-nalivnoj-pol-br.pdf?'.filemtime($pb_root.'downloads/poliuretan-nalivnoj-pol-br.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.4.4. Наливной пол БР (без растворителя)
-$pl[33]='<l2 id="8" onclick="'.$gtagmtr.'">';  // </l2> Шпатлёвка-2К - полиуретановая шпатлевка для бетона
-$pl[34]='<l2 id="10" onclick="'.$gtagmtr.'">';  // </l2> Шпатлёвка-2К БП - полиуретановая шпатлевка для бетона некрашенная
-$pl[35]='<l2 id="70" onclick="'.$gtagmtr.'">';  // </l2> 1.4.2. Полиуретановый наливной пол Промышленный
-//$pl[35]='<a href="https://teohim.ru/downloads/poliuretan-nalivnoj-pol-promyshlennyj.pdf?'.filemtime($pb_root.'downloads/poliuretan-nalivnoj-pol-promyshlennyj.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.4.2. Полиуретановый наливной пол Промышленный  
-$pl[37]='<l2 id="9" onclick="'.$gtagmtr.'">';  // </l2> Герметик-2К – герметик для швов бетонных полов
-$pl[39]='<l2 id="29" onclick="'.$gtagmtr.'">';  // </l2> Герметик PU-40 – однокомпонентный, 600мл, цена за шт.
-$pl[40]='<l2 id="13" onclick="'.$gtagmtr.'">';  // </l2> 2.1.2. Грунт-2К/100П - эпоксидный грунт порозаполняющий
+$pl[11]='<l2 id="1">';  // </l2> 1.1.2. Элакор-ПУ Грунт - грунт для бетона
+$pl[13]='<l2 id="2">';  // </l2> 1.1.7. ПУ Грунт-2К/100 - полиуретановый грунт без растворителя
+$pl[15]='<l2 id="14">';  // </l2> Антистатический грунт
+$pl[17]='<l2 id="3">';  // </l2> Эмаль-60 - полиуретановая краска для бетона
+$pl[18]='<l2 id="7">';  // </l2> 1.2.6. Эмаль-2К/100 - фактурная, без растворителей
+$pl[19]='<l2 id="4">';  // </l2> Эмаль-2К - краска для асфальта
+$pl[20]='<l2 id="6">';  // </l2> Эмаль-60 - Полуматовая
+$pl[21]='<a href="https://teohim.ru/downloads/poliuretan-emal-gladkaya.pdf?'.filemtime($pb_root.'downloads/poliuretan-emal-gladkaya.pdf').'" target="_blank">';  // </a> 1.2.7. Эмаль-2К/100 - гладкая, без растворителей
+$pl[22]='<l2 id="24">';  // </l2> Эмаль-60 Глянцевая полиуретановая
+$pl[23]='<l2 id="5">';  // </l2> Лак-60 - полиуретановый лак
+$pl[26]='<l2 id="71">';  // </l2> 1.4.3. Полиуретановый наливной пол Наполненный
+//$pl[26]='<a href="https://teohim.ru/downloads/poliuretan-nalivnoj-pol-napolnennyi.pdf?'.filemtime($pb_root.'downloads/poliuretan-nalivnoj-pol-napolnennyi.pdf').'" target="_blank">';  // </a> 1.4.3. Полиуретановый наливной пол Наполненный
+$pl[27]='<l2 id="60">'; // </l2> 1.4.1. Полиуретановый наливной пол Классик
+$pl[28]='<l2 id="68">'; // </l2> Наливной пол Эластичный-1
+$pl[29]='<l2 id="62">'; // </l2> Антистатический полиуретановый наливной пол АСТ-7
+$pl[30]='<l2 id="69">'; // </l2> Наливной пол Эластичный-2 (Наливной Резиновый пол)
+$pl[31]='<l2 id="64">'; // </l2> 1.4.9. Полиуретановый наливной пол СК ПРОФ
+$pl[32]='<l2 id="72">'; // </l2> 1.4.4. Наливной пол БР (без растворителя)
+//$pl[32]='<a href="https://teohim.ru/downloads/poliuretan-nalivnoj-pol-br.pdf?'.filemtime($pb_root.'downloads/poliuretan-nalivnoj-pol-br.pdf').'" target="_blank">';  // </a> 1.4.4. Наливной пол БР (без растворителя)
+$pl[33]='<l2 id="8">';  // </l2> Шпатлёвка-2К - полиуретановая шпатлевка для бетона
+$pl[34]='<l2 id="10">';  // </l2> Шпатлёвка-2К БП - полиуретановая шпатлевка для бетона некрашенная
+$pl[35]='<l2 id="70">';  // </l2> 1.4.2. Полиуретановый наливной пол Промышленный
+//$pl[35]='<a href="https://teohim.ru/downloads/poliuretan-nalivnoj-pol-promyshlennyj.pdf?'.filemtime($pb_root.'downloads/poliuretan-nalivnoj-pol-promyshlennyj.pdf').'" target="_blank">';  // </a> 1.4.2. Полиуретановый наливной пол Промышленный  
+$pl[37]='<l2 id="9">';  // </l2> Герметик-2К – герметик для швов бетонных полов
+$pl[39]='<l2 id="29">';  // </l2> Герметик PU-40 – однокомпонентный, 600мл, цена за шт.
+$pl[40]='<l2 id="13">';  // </l2> 2.1.2. Грунт-2К/100П - эпоксидный грунт порозаполняющий
 
-//$pl[40]='<a href="https://teohim.ru/downloads/elakor-ed-2k100p.pdf?'.filemtime($pb_root.'downloads/elakor-ed-2k100p.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> Грунт-2К/100П - эпоксидный грунт порозаполняющий
-$pl[41]='<l2 id="12" onclick="'.$gtagmtr.'">';  // </l2> Грунт-2К/100 - эпоксидный грунт (без растворителей)
-$pl[42]='<a href="https://teohim.ru/downloads/elakor-ed-grunt-2k-pr.pdf?'.filemtime($pb_root.'downloads/elakor-ed-grunt-2k-pr.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.1.1. Грунт-2К/ПР - грунт порозаполняющий (с растворителем)
-$pl[43]='<l2 id="11" onclick="'.$gtagmtr.'">';  // </l2> Грунт-2К/60 - эпоксидная грунтовка (с растворителем)
-//$pl[45]='<l2 id="14" onclick="'.$gtagmtr.'">';  // </l2> Антистатический грунт
-$pl[45]='<a href="https://teohim.ru/downloads/elakor-edv-grunt-v.pdf?'.filemtime($pb_root.'downloads/elakor-edv-grunt-v.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.1. Грунт-В - водный эпоксидный грунт 
-$pl[46]='<a href="https://teohim.ru/downloads/elakor-edv-lak-v.pdf?'.filemtime($pb_root.'downloads/elakor-edv-lak-v.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.3. Лак-В-В - матовый эпоксидный лак (водоразбавляемый)
-// $pl[47]='<a href="https://teohim.ru/downloads/elakor-edv-nalivnoy-pol-v-120422.pdf" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.5. Наливной пол-В - водный эпоксидный наливной пол
-$pl[48]='<a href="https://teohim.ru/downloads/elakor-edv-emal-v.pdf?'.filemtime($pb_root.'downloads/elakor-edv-emal-v.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.4. Эмаль-В – водоразбавляемая эпоксидная краска 
-$pl[49]='<l2 id="15" onclick="'.$gtagmtr.'">';  // </l2> Эмаль-2К/100 - эпоксидная краска
-$pl[51]='<a href="https://teohim.ru/downloads/epoxide-emal2k80.pdf?'.filemtime($pb_root.'downloads/epoxide-emal2k80.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 3.7. Эмаль 2К-80 АСТ-7
-$pl[52]='<l2 id="55" onclick="'.$gtagmtr.'">';  // </l2> // 3.8. %Антистатическая краска% - Люкс АСТ-7 (светостойкая)
-$pl[53]='<l2 id="16" onclick="'.$gtagmtr.'">';  // </l2> Лак-2К - эпоксидный лак (прозрачный светостойкий)
-$pl[54]='<a href="https://teohim.ru/downloads/elakor-edv-lak-v-gl.pdf?'.filemtime($pb_root.'downloads/elakor-edv-lak-v-gl.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.2. Лак-В - Глянцевый эпоксидный лак (водоразбавляемый)
+//$pl[40]='<a href="https://teohim.ru/downloads/elakor-ed-2k100p.pdf?'.filemtime($pb_root.'downloads/elakor-ed-2k100p.pdf').'" target="_blank">';  // </a> Грунт-2К/100П - эпоксидный грунт порозаполняющий
+$pl[41]='<l2 id="12">';  // </l2> Грунт-2К/100 - эпоксидный грунт (без растворителей)
+$pl[42]='<l2 id="73">';  // </l2> 2.1.1. Грунт-2К/ПР - грунт порозаполняющий (с растворителем)
+$pl[43]='<l2 id="11">';  // </l2> Грунт-2К/60 - эпоксидная грунтовка (с растворителем)
+//$pl[45]='<l2 id="14">';  // </l2> Антистатический грунт
+$pl[45]='<a href="https://teohim.ru/downloads/elakor-edv-grunt-v.pdf?'.filemtime($pb_root.'downloads/elakor-edv-grunt-v.pdf').'" target="_blank">';  // </a> 2.9.1. Грунт-В - водный эпоксидный грунт 
+$pl[46]='<a href="https://teohim.ru/downloads/elakor-edv-lak-v.pdf?'.filemtime($pb_root.'downloads/elakor-edv-lak-v.pdf').'" target="_blank">';  // </a> 2.9.3. Лак-В-В - матовый эпоксидный лак (водоразбавляемый)
+// $pl[47]='<a href="https://teohim.ru/downloads/elakor-edv-nalivnoy-pol-v-120422.pdf" target="_blank">';  // </a> 2.9.5. Наливной пол-В - водный эпоксидный наливной пол
+$pl[48]='<a href="https://teohim.ru/downloads/elakor-edv-emal-v.pdf?'.filemtime($pb_root.'downloads/elakor-edv-emal-v.pdf').'" target="_blank">';  // </a> 2.9.4. Эмаль-В – водоразбавляемая эпоксидная краска 
+$pl[49]='<l2 id="15">';  // </l2> Эмаль-2К/100 - эпоксидная краска
+$pl[51]='<l2 id="110">';  // </l2> 3.7. Эмаль 2К-80 АСТ-7
+$pl[52]='<l2 id="55">';  // </l2> // 3.8. %Антистатическая краска% - Люкс АСТ-7 (светостойкая)
+$pl[53]='<l2 id="16">';  // </l2> 2.3.1. Лак-2К - эпоксидный лак (прозрачный светостойкий)
+$pl[54]='<a href="https://teohim.ru/downloads/elakor-edv-lak-v-gl.pdf?'.filemtime($pb_root.'downloads/elakor-edv-lak-v-gl.pdf').'" target="_blank">';  // </a> 2.9.2. Лак-В - Глянцевый эпоксидный лак (водоразбавляемый)
 $pl[56]='<l2 id="62" rel="nofollow">'; // </l2> Антистатический полиуретановый наливной пол АСТ-6
-$pl[57]='<l2 id="59" onclick="'.$gtagmtr.'">';  // </l2> 2.4.2. Эпоксидный наливной пол Классик АСТ-6
-$pl[58]='<l2 id="58" onclick="'.$gtagmtr.'">';  // </l2> 2.4.1. Эпоксидный наливной пол Промышленный
-//$pl[58]='<a href="https://teohim.ru/downloads/epoksid-nalivnoj-pol-promyshlennyj.pdf?'.filemtime($pb_root.'downloads/epoksid-nalivnoj-pol-promyshlennyj.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.4.1. Эпоксидный наливной пол Промышленный
-// $pl[59]='<l2 id="64" onclick="'.$gtagmtr.'">';  // </l2> Эпоксидный наливной пол Г1 (группа горючести Г1)
-$pl[60]='<a href="https://teohim.ru/downloads/epoksid-nalivnoj-pol-dekor.pdf?'.filemtime($pb_root.'downloads/epoksid-nalivnoj-pol-dekor.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.4.5. Эпоксидный наливной пол ДЕКОР
-$pl[61]='<l2 id="65" onclick="'.$gtagmtr.'">';  // </l2> Наливной пол Белый (чистый белый цвет)
-$pl[62]='<a href="https://teohim.ru/downloads/ed-naliv-pol-sk-prof.pdf?'.filemtime($pb_root.'downloads/ed-naliv-pol-sk-prof.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.4.7. Эпоксидный наливной пол СК ПРОФ
-$pl[63]='<l2 id="66" onclick="'.$gtagmtr.'">';  // </l2> Прозрачный наливной пол (для 3D полов)
-$pl[64]='<l2 id="53" onclick="'.$gtagmtr.'">';  // </l2> Смола АРТ – прозрачная смола для заливки
-$pl[65]='<l2 id="67" onclick="'.$gtagmtr.'">';  // </l2> Антистатический наливной пол (токопроводящий) АСТ-7
-$pl[66]='<l2 id="36" onclick="'.$gtagmtr.'">';  // </l2> 3.2. АСТ Пропитка
-$pl[67]='<a href="https://teohim.ru/downloads/ast-sk-prof-pol.pdf?'.filemtime($pb_root.'downloads/ast-sk-prof-pol.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 3.6. Элакор-ЭД АСТ Наливной пол СК ПРОФ АСТ-7
-$pl[68]='<a href="https://teohim.ru/downloads/elakor-ed-in-sostav.pdf?'.filemtime($pb_root.'downloads/elakor-ed-in-sostav.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.7.5. Элакор-ЭД Инъекционный состав
+$pl[57]='<l2 id="59">';  // </l2> 2.4.2. Эпоксидный наливной пол Классик
+$pl[58]='<l2 id="58">';  // </l2> 2.4.1. Эпоксидный наливной пол Промышленный
+//$pl[58]='<a href="https://teohim.ru/downloads/epoksid-nalivnoj-pol-promyshlennyj.pdf?'.filemtime($pb_root.'downloads/epoksid-nalivnoj-pol-promyshlennyj.pdf').'" target="_blank">';  // </a> 2.4.1. Эпоксидный наливной пол Промышленный
+// $pl[59]='<l2 id="64">';  // </l2> Эпоксидный наливной пол Г1 (группа горючести Г1)
+
+$pl[60]='<l2 id="74">';  // </l2> 2.4.5. Эпоксидный наливной пол ДЕКОР
+$pl[61]='<l2 id="65">';  // </l2> Наливной пол Белый (чистый белый цвет)
+$pl[62]='<l2 id="100">';  // </l2> 2.4.7. Эпоксидный наливной пол СК ПРОФ
+$pl[63]='<l2 id="66">';  // </l2> Прозрачный наливной пол (для 3D полов)
+$pl[64]='<l2 id="53">';  // </l2> Смола АРТ – прозрачная смола для заливки
+$pl[65]='<l2 id="67">';  // </l2> Антистатический наливной пол (токопроводящий) АСТ-7
+$pl[66]='<l2 id="36">';  // </l2> 3.2. АСТ Пропитка
+$pl[67]='<l2 id="57">';  // </l2> 3.6. Элакор-ЭД АСТ Наливной пол СК ПРОФ АСТ-7
+$pl[68]='<a href="https://teohim.ru/downloads/elakor-ed-in-sostav.pdf?'.filemtime($pb_root.'downloads/elakor-ed-in-sostav.pdf').'" target="_blank">';  // </a> 2.7.5. Элакор-ЭД Инъекционный состав
 $pl[69]='<l2 id="67" rel="nofollow">';  // </l2> Антистатический наливной пол (токопроводящий) АСТ-6
-$pl[70]='<l2 id="59" onclick="'.$gtagmtr.'">';  // </l2> 2.4.3. Эпоксидный наливной пол Классик АСТ-7
-$pl[71]='<l2 id="18" onclick="'.$gtagmtr.'">';  // </l2> Шпатлёвка-2К - эпоксидная шпатлевка
-$pl[72]='<l2 id="17" onclick="'.$gtagmtr.'">';  // </l2> Шпатлёвка-2К БП - эпоксидная шпатлевка
-$pl[73]='<l2 id="30" onclick="'.$gtagmtr.'">';  // </l2> 2.5.3. Ремонтный эпоксидный состав (ровнитель для пола)
-//$pl[73]='<a onclick="'.$gtagmtr.'" href="/downloads/remontnyi-epoksidnyi-sostav.pdf?'.filemtime($pb_root.'downloads/remontnyi-epoksidnyi-sostav.pdf').'" target="_blank">';  // </a> 2.5.3. Ремонтный эпоксидный состав (ровнитель для пола)
-$pl[75]='<l2 id="19" onclick="'.$gtagmtr.'">';  // </l2> Эпоксидный компаунд тиксотропный
-$pl[76]='<l2 id="33" onclick="'.$gtagmtr.'">';  // </l2> 2.7.2. Анкеровочный состав
-//$pl[76]='<a href="https://teohim.ru/downloads/elakor-ed-ankerovochnyi-sostav.pdf?'.filemtime($pb_root.'downloads/elakor-ed-ankerovochnyi-sostav.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.7.2. Анкеровочный состав
-$pl[79]='<l2 id="20" onclick="'.$gtagmtr.'">';  // </l2> 1.1.1. Грунт-П - порозаполняющий грунт полиуретановый
+//$pl[70]='<l2 id="59">';  // </l2> 2.4.3. Эпоксидный наливной пол Классик АСТ-7
+$pl[71]='<l2 id="18">';  // </l2> Шпатлёвка-2К - эпоксидная шпатлевка
+$pl[72]='<l2 id="17">';  // </l2> Шпатлёвка-2К БП - эпоксидная шпатлевка
+$pl[73]='<l2 id="30">';  // </l2> 2.5.3. Ремонтный эпоксидный состав (ровнитель для пола)
+//$pl[73]='<a href="https://teohim.ru/downloads/remontnyi-epoksidnyi-sostav.pdf?'.filemtime($pb_root.'downloads/remontnyi-epoksidnyi-sostav.pdf').'" target="_blank">';  // </a> 2.5.3. Ремонтный эпоксидный состав (ровнитель для пола)
+$pl[75]='<l2 id="19">';  // </l2> Эпоксидный компаунд тиксотропный
+$pl[76]='<l2 id="33">';  // </l2> 2.7.2. Анкеровочный состав
+//$pl[76]='<a href="https://teohim.ru/downloads/elakor-ed-ankerovochnyi-sostav.pdf?'.filemtime($pb_root.'downloads/elakor-ed-ankerovochnyi-sostav.pdf').'" target="_blank">';  // </a> 2.7.2. Анкеровочный состав
+$pl[79]='<l2 id="20">';  // </l2> 1.1.1. Грунт-П - порозаполняющий грунт полиуретановый
 
-//$pl[79]='<a href="https://teohim.ru/downloads/elakor-pu-grunt-p.pdf?'.filemtime($pb_root.'downloads/elakor-pu-grunt-p.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.1. Грунт-П - порозаполняющий грунт полиуретановый
+//$pl[79]='<a href="https://teohim.ru/downloads/elakor-pu-grunt-p.pdf?'.filemtime($pb_root.'downloads/elakor-pu-grunt-p.pdf').'" target="_blank">';  // </a> 1.1.1. Грунт-П - порозаполняющий грунт полиуретановый
 
-$pl[81]='<l2 id="21" onclick="'.$gtagmtr.'">';  // </l2> Грунт-25 - полиуретановая грунтовка
-$pl[83]='<l2 id="22" onclick="'.$gtagmtr.'">';  // </l2> Грунт-2К/50 - грунтовка глубокого проникновения
-$pl[85]='<l2 id="23" onclick="'.$gtagmtr.'">';  // </l2> Грунт-2К/40 - максимально глубокая грунтовка
-$pl[90]='<a href="https://teohim.ru/downloads/epoxide-emal2k80.pdf?'.filemtime($pb_root.'downloads/epoxide-emal2k80.pdf').'" rel="nofollow" target="_blank">';  // </a> 3.7.1.Эмаль 2К-80 АСТ-6
+$pl[81]='<l2 id="21">';  // </l2> Грунт-25 - полиуретановая грунтовка
+$pl[83]='<l2 id="22">';  // </l2> Грунт-2К/50 - грунтовка глубокого проникновения
+$pl[85]='<l2 id="23">';  // </l2> Грунт-2К/40 - максимально глубокая грунтовка
+$pl[90]='<l2 id="110">';  // </l2> 3.7.1.Эмаль 2К-80 АСТ-6
 $pl[91]='<l2 id="55" rel="nofollow">';  // </l2> // 3.8.1. %Антистатическая краска% - Люкс АСТ-6 (светостойкая)
-$pl[92]='<a href="https://teohim.ru/downloads/ast-sk-prof-pol.pdf?'.filemtime($pb_root.'downloads/ast-sk-prof-pol.pdf').'" rel="nofollow" target="_blank">';  // </a> 3.6.1. Элакор-ЭД АСТ Наливной пол СК ПРОФ АСТ-6
-$pl[93]='<l2 id="25" onclick="'.$gtagmtr.'">';  // </l2> Лак для камня, кирпича
-// $pl[95]='<l2 id="26" onclick="'.$gtagmtr.'">';  // </l2> 1.3.2. Лак Полуматовый , блеск 25-30% (однокомпонентный)
-// $pl[97]='<l2 id="27" onclick="'.$gtagmtr.'">';  // </l2> 1.3.3. Лак Матовый , блеск 9-11% (однокомпонентный)
-$pl[97]='<l2 id="51" onclick="'.$gtagmtr.'">';  // </l2> 1.3.3. Лак 2К Матовый двухкомпонентный
-$pl[101]='<l2 id="28" onclick="'.$gtagmtr.'">';  // </l2> Лак Универсальный – однокомпонентный
-$pl[105]='<l2 id="76" onclick="'.$gtagmtr.'">';  // </l2> 1.1.8. Силер - влагоудерживающая пропитка для бетона, топпинга
-$pl[106]='<l2 id="75" onclick="'.$gtagmtr.'">';  // </l2> 1.1.9. Силер-Б - силер без запаха
+$pl[92]='<l2 id="57">';  // </l2> 3.6.1. Элакор-ЭД АСТ Наливной пол СК ПРОФ АСТ-6
+$pl[93]='<l2 id="25">';  // </l2> Лак для камня, кирпича
+// $pl[95]='<l2 id="26">';  // </l2> 1.3.2. Лак Полуматовый , блеск 25-30% (однокомпонентный)
+// $pl[97]='<l2 id="27">';  // </l2> 1.3.3. Лак Матовый , блеск 9-11% (однокомпонентный)
+$pl[97]='<l2 id="51">';  // </l2> 1.3.3. Лак 2К Матовый двухкомпонентный
+$pl[101]='<l2 id="28">';  // </l2> Лак Универсальный – однокомпонентный
+$pl[105]='<l2 id="76">';  // </l2> 1.1.8. Силер - влагоудерживающая пропитка для бетона, топпинга
+$pl[106]='<l2 id="75">';  // </l2> 1.1.9. Силер-Б - силер без запаха
 
-$pl[111]='<l2 id="31" onclick="'.$gtagmtr.'">';  // </l2> Колор-Паста для полиуретанов
-$pl[115]='<l2 id="32" onclick="'.$gtagmtr.'">';  // </l2> Тонер для цветных лаков
-$pl[119]='<l2 id="34" onclick="'.$gtagmtr.'">';  // </l2> Элакор-ДТ - тиксотропная и матирующая добавка
-// $pl[121]='<l2 id="35" onclick="'.$gtagmtr.'">';  // </l2> Элакор-ДА (антистатическая добавка)
+$pl[111]='<l2 id="31">';  // </l2> Колор-Паста для полиуретанов
+$pl[115]='<l2 id="32">';  // </l2> Тонер для цветных лаков
+$pl[119]='<l2 id="34">';  // </l2> Элакор-ДТ - тиксотропная и матирующая добавка
+// $pl[121]='<l2 id="35">';  // </l2> Элакор-ДА (антистатическая добавка)
 
-$pl[123]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-t1-ast7.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t1-ast7.pdf').'" target="_blank">';  // </a> 1.5.5. Антистатический Полиуретан-цементный пол Т1 АСТ-7, 3-7мм
-$pl[124]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-t4.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t4.pdf').'" target="_blank">';  // </a> 1.5.4. Полиуретан-цементный пол Т4
-$pl[125]='<l2 id="86" onclick="'.$gtagmtr.'">';  // </l2> 1.5.1. Полиуретан-цементный пол Т1
-$pl[126]='<l2 id="87" onclick="'.$gtagmtr.'">';  // </l2> 1.5.2. Полиуретан-цементный пол Т2
-$pl[127]='<l2 id="88" onclick="'.$gtagmtr.'">';  // </l2> 1.5.3. Полиуретан-цементный пол Т3
-$pl[128]='<l2 id="90" onclick="'.$gtagmtr.'">';  // </l2> 1.5.8. Полиуретан-цементная краска
-$pl[129]='<l2 id="89" onclick="'.$gtagmtr.'">';  // </l2> 1.5.7. Полиуретан-цементный грунт
-//$pl[125]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-t1.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t1.pdf').'" target="_blank">';  // </a> 1.5.1. Полиуретан-цементный пол Т1
-//$pl[126]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-t2.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t2.pdf').'" target="_blank">';  // </a> 1.5.2. Полиуретан-цементный пол Т2
-//$pl[127]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-t3.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t3.pdf').'" target="_blank">';  // </a> 1.5.3. Полиуретан-цементный пол Т3
-//$pl[128]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-kraska.pdf?'.filemtime($pb_root.'downloads/elakor-pz-kraska.pdf').'" target="_blank">';  // </a> 1.5.8. Полиуретан-цементная краска
-//$pl[129]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pz-grunt.pdf?'.filemtime($pb_root.'downloads/elakor-pz-grunt.pdf').'" target="_blank">';  // </a> 1.5.7. Полиуретан-цементный грунт
+$pl[122]='<l2 id="121">';  // </l2> 1.5.4. Безыскровый Полиуретан-цементный пол Т1/Б, 3-7мм
+$pl[123]='<l2 id="80">';  // </l2> 1.5.5. Антистатический Полиуретан-цементный пол Т1 АСТ-7, 3-7мм
+$pl[124]='<a href="https://teohim.ru/downloads/elakor-pz-t4.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t4.pdf').'" target="_blank">';  // </a> 1.5.4. Полиуретан-цементный пол Т4
+$pl[125]='<l2 id="86">';  // </l2> 1.5.1. Полиуретан-цементный пол Т1
+$pl[126]='<l2 id="87">';  // </l2> 1.5.2. Полиуретан-цементный пол Т2
+$pl[127]='<l2 id="88">';  // </l2> 1.5.3. Полиуретан-цементный пол Т3
+$pl[128]='<l2 id="90">';  // </l2> 1.5.8. Полиуретан-цементная краска
+$pl[129]='<l2 id="89">';  // </l2> 1.5.7. Полиуретан-цементный грунт
+//$pl[125]='<a href="https://teohim.ru/downloads/elakor-pz-t1.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t1.pdf').'" target="_blank">';  // </a> 1.5.1. Полиуретан-цементный пол Т1
+//$pl[126]='<a href="https://teohim.ru/downloads/elakor-pz-t2.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t2.pdf').'" target="_blank">';  // </a> 1.5.2. Полиуретан-цементный пол Т2
+//$pl[127]='<a href="https://teohim.ru/downloads/elakor-pz-t3.pdf?'.filemtime($pb_root.'downloads/elakor-pz-t3.pdf').'" target="_blank">';  // </a> 1.5.3. Полиуретан-цементный пол Т3
+//$pl[128]='<a href="https://teohim.ru/downloads/elakor-pz-kraska.pdf?'.filemtime($pb_root.'downloads/elakor-pz-kraska.pdf').'" target="_blank">';  // </a> 1.5.8. Полиуретан-цементная краска
+//$pl[129]='<a href="https://teohim.ru/downloads/elakor-pz-grunt.pdf?'.filemtime($pb_root.'downloads/elakor-pz-grunt.pdf').'" target="_blank">';  // </a> 1.5.7. Полиуретан-цементный грунт
 
-$pl[131]='<l2 id="37" onclick="'.$gtagmtr.'">';  // </l2> Люкс Грунт - двухкомпонентный грунт
-$pl[134]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-emal-elast.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-elast.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.3.1. Люкс Эмаль Эластичная (светостойкая)
-$pl[135]='<l2 id="38" onclick="'.$gtagmtr.'">';  // </l2> Люкс Эмаль - двухкомпонентная краска
-$pl[136]='<l2 id="45" onclick="'.$gtagmtr.'">';  // </l2> 4.2.2. Люкс Эмаль - двухкомпонентная краска полуматовая
-//$pl[136]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pu-ljuks-emal-polumat.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-polumat.pdf').'" target="_blank">';  // </a> 4.2.2. Люкс Эмаль Полуматовая светостойкая 
-$pl[137]='<l2 id="46" onclick="'.$gtagmtr.'">';  // </l2> 4.2.3. Люкс Эмаль - двухкомпонентная краска Матовая
-//$pl[137]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pu-luks-emal-svetostoikaya-matovaya.pdf?'.filemtime($pb_root.'downloads/elakor-pu-luks-emal-svetostoikaya-matovaya.pdf').'" target="_blank">';  // </a> 4.2.3. Люкс Эмаль Светостойкая Матовая
+$pl[131]='<l2 id="37">';  // </l2> Люкс Грунт - двухкомпонентный грунт
+$pl[134]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-emal-elast.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-elast.pdf').'" target="_blank">';  // </a> 4.3.1. Люкс Эмаль Эластичная (светостойкая)
+$pl[135]='<l2 id="38">';  // </l2> Люкс Эмаль - двухкомпонентная краска
+$pl[136]='<l2 id="45">';  // </l2> 4.2.2. Люкс Эмаль - двухкомпонентная краска полуматовая
+//$pl[136]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-emal-polumat.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-polumat.pdf').'" target="_blank">';  // </a> 4.2.2. Люкс Эмаль Полуматовая светостойкая 
+$pl[137]='<l2 id="46">';  // </l2> 4.2.3. Люкс Эмаль - двухкомпонентная краска Матовая
+//$pl[137]='<a href="https://teohim.ru/downloads/elakor-pu-luks-emal-svetostoikaya-matovaya.pdf?'.filemtime($pb_root.'downloads/elakor-pu-luks-emal-svetostoikaya-matovaya.pdf').'" target="_blank">';  // </a> 4.2.3. Люкс Эмаль Светостойкая Матовая
 
-$pl[139]='<l2 id="39" onclick="'.$gtagmtr.'">';  // </l2> Люкс Лак-Р Глянцевый , блеск 93-98% (с растворителем)
-// $pl[141]='<l2 id="40" onclick="'.$gtagmtr.'">';  // </l2> Люкс Лак-Р ПолуГлянцевый , блеск 35-40% (с растворителем)
-$pl[143]='<l2 id="41" onclick="'.$gtagmtr.'">';  // </l2> Люкс Лак-Р ПолуМатовый , блеск 20-25% (с растворителем)
-$pl[145]='<l2 id="42" onclick="'.$gtagmtr.'">';  // </l2> Люкс Лак-Р Матовый , блеск 7-9% (с растворителем)
-$pl[147]='<l2 id="43" onclick="'.$gtagmtr.'">';  // </l2> Люкс Лак-Р Глубоко Матовый , блеск 2-4% (с растворителем)
-$pl[153]='<l2 id="44" onclick="'.$gtagmtr.'">';  // </l2> Люкс Лак-В Матовый , блеск 7-10% (водный)
+$pl[139]='<l2 id="39">';  // </l2> Люкс Лак-Р Глянцевый , блеск 93-98% (с растворителем)
+// $pl[141]='<l2 id="40">';  // </l2> Люкс Лак-Р ПолуГлянцевый , блеск 35-40% (с растворителем)
+$pl[143]='<l2 id="41">';  // </l2> Люкс Лак-Р ПолуМатовый , блеск 20-25% (с растворителем)
+$pl[145]='<l2 id="42">';  // </l2> Люкс Лак-Р Матовый , блеск 7-9% (с растворителем)
+$pl[147]='<l2 id="43">';  // </l2> Люкс Лак-Р Глубоко Матовый , блеск 2-4% (с растворителем)
+$pl[153]='<l2 id="44">';  // </l2> Люкс Лак-В Матовый , блеск 7-10% (водный)
 // $pl[155]='<l1 id="1" style="color:#f00000">'; // </l1>
-$pl[154]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-lak-v-polumat.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-lak-v-polumat.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.6.3. Люкс Лак-В Полуматовый (водный)
-$pl[157]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-lak-r-elast-gl.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-lak-r-elast-gl.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.9.1. Люкс Лак-Р Эластичный Глянцевый
-$pl[158]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-lak-r-elast-mat.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-lak-r-elast-mat.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.9.4. Люкс Лак-Р Эластичный Матовый
+$pl[154]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-lak-v-polumat.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-lak-v-polumat.pdf').'" target="_blank">';  // </a> 4.6.3. Люкс Лак-В Полуматовый (водный)
+$pl[157]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-lak-r-elast-gl.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-lak-r-elast-gl.pdf').'" target="_blank">';  // </a> 4.9.1. Люкс Лак-Р Эластичный Глянцевый
+$pl[158]='<a href="https://teohim.ru/downloads/elakor-pu-ljuks-lak-r-elast-mat.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-lak-r-elast-mat.pdf').'" target="_blank">';  // </a> 4.9.4. Люкс Лак-Р Эластичный Матовый
 
-$pl[161]='<l2 id="91" onclick="'.$gtagmtr.'">';  // </l2> Грунт для Металла - грунтовка по металлу
-$pl[163]='<l2 id="94" onclick="'.$gtagmtr.'">';  // </l2> 5.4. ЭД Грунт-Цинк - цинковый грунт эпоксидный
-//$pl[163]='<a onclick="'.$gtagmtr.'" href="/downloads/grunt-zinc.pdf?'.filemtime($pb_root.'downloads/grunt-zinc.pdf').'" target="_blank">';  // </a> 5.4.Элакор-ЭД Грунт-Цинк – цинковый грунт
+$pl[161]='<l2 id="91">';  // </l2> Грунт для Металла - грунтовка по металлу
+$pl[163]='<l2 id="94">';  // </l2> 5.4. ЭД Грунт-Цинк - цинковый грунт эпоксидный
+//$pl[163]='<a href="https://teohim.ru/downloads/grunt-zinc.pdf?'.filemtime($pb_root.'downloads/grunt-zinc.pdf').'" target="_blank">';  // </a> 5.4.Элакор-ЭД Грунт-Цинк – цинковый грунт
 
-$pl[164]='<l2 id="99" onclick="'.$gtagmtr.'">';  // </l2> 5.2. Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль
-//$pl[164]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-ed-grunt-ak3-emal.pdf?'.filemtime($pb_root.'downloads/elakor-ed-grunt-ak3-emal.pdf').'" target="_blank">';  // </a> 5.2. Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль
-$pl[165]='<l2 id="92" onclick="'.$gtagmtr.'">';  // </l2> Эмаль для Металла - краска для металла
+$pl[164]='<l2 id="99">';  // </l2> 5.2. Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль
+//$pl[164]='<a href="https://teohim.ru/downloads/elakor-ed-grunt-ak3-emal.pdf?'.filemtime($pb_root.'downloads/elakor-ed-grunt-ak3-emal.pdf').'" target="_blank">';  // </a> 5.2. Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль
+$pl[165]='<l2 id="92">';  // </l2> Эмаль для Металла - краска для металла
 
-$pl[166]='<l2 id="95" onclick="'.$gtagmtr.'">';  // </l2> 5.7. Люкс Эмаль-Т - светостойкая краска для металла
-//$pl[166]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pu-luks-emal-t.pdf?'.filemtime($pb_root.'downloads/elakor-pu-luks-emal-t.pdf').'" target="_blank">';  // </a> 5.7. Люкс Эмаль-Т - светостойкая краска для металла
-$pl[168]='<a href="https://teohim.ru/downloads/elakor-pu-grunt-zinc.pdf?'.filemtime($pb_root.'downloads/elakor-pu-grunt-zinc.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 5.5. Элакор-ПУ %Цинковый грунт
-$pl[169]='<l2 id="93" onclick="'.$gtagmtr.'">';  // </l2> Лак для Металла - антикоррозионный лак
+$pl[166]='<l2 id="95">';  // </l2> 5.7. Люкс Эмаль-Т - светостойкая краска для металла
+//$pl[166]='<a href="https://teohim.ru/downloads/elakor-pu-luks-emal-t.pdf?'.filemtime($pb_root.'downloads/elakor-pu-luks-emal-t.pdf').'" target="_blank">';  // </a> 5.7. Люкс Эмаль-Т - светостойкая краска для металла
+$pl[168]='<a href="https://teohim.ru/downloads/elakor-pu-grunt-zinc.pdf?'.filemtime($pb_root.'downloads/elakor-pu-grunt-zinc.pdf').'" target="_blank">';  // </a> 5.5. Элакор-ПУ %Цинковый грунт
+$pl[169]='<l2 id="93">';  // </l2> Лак для Металла - антикоррозионный лак
 
-$pl[181]='<l2 id="96" onclick="'.$gtagmtr.'">';  // </l2> Паркетный лак (полиуретановый, особо износостойкий)
-$pl[185]='<l2 id="97" onclick="'.$gtagmtr.'">';  // </l2> «Люкс» лак для дерева (глянцевый, светостойкий)
-$pl[189]='<l2 id="47" onclick="'.$gtagmtr.'">';  // </l2> Лак Акриловый для дерева
-$pl[193]='<l2 id="98" onclick="'.$gtagmtr.'">';  // </l2> Краска для дерева (полиуретановая эмаль для дерева)
-$pl[195]='<a onclick="'.$gtagmtr.'" href="/downloads/lyuks-ema-dlya-dereva.pdf?'.filemtime($pb_root.'downloads/lyuks-ema-dlya-dereva.pdf').'" target="_blank">';  // </a>6.5. Люкс Эмаль для дерева (полиуретановая, УФ-стойкая)
+$pl[181]='<l2 id="96">';  // </l2> Паркетный лак (полиуретановый, особо износостойкий)
+$pl[185]='<l2 id="97">';  // </l2> «Люкс» лак для дерева (глянцевый, светостойкий)
+$pl[189]='<l2 id="47">';  // </l2> Лак Акриловый для дерева
+$pl[193]='<l2 id="98">';  // </l2> Краска для дерева (полиуретановая эмаль для дерева)
+$pl[195]='<a href="https://teohim.ru/downloads/lyuks-ema-dlya-dereva.pdf?'.filemtime($pb_root.'downloads/lyuks-ema-dlya-dereva.pdf').'" target="_blank">';  // </a>6.5. Люкс Эмаль для дерева (полиуретановая, УФ-стойкая)
 
-$pl[201]='<l2 id="48" onclick="'.$gtagmtr.'">';  // </l2> «Эко» Грунт
-$pl[205]='<l2 id="49" onclick="'.$gtagmtr.'">';  // </l2> «Эко» Эмаль-60
-$pl[206]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pu-eko-emal-metal.pdf?'.filemtime($pb_root.'downloads/elakor-pu-eko-emal-metal.pdf').'" target="_blank">';  // </a> 7.3. «Эко» Эмаль для Металла
-$pl[209]='<l2 id="50" onclick="'.$gtagmtr.'">';  // </l2> «Эко» Лак-60
+$pl[201]='<l2 id="48">';  // </l2> «Эко» Грунт
+$pl[205]='<l2 id="49">';  // </l2> «Эко» Эмаль-60
+$pl[206]='<a href="https://teohim.ru/downloads/elakor-pu-eko-emal-metal.pdf?'.filemtime($pb_root.'downloads/elakor-pu-eko-emal-metal.pdf').'" target="_blank">';  // </a> 7.3. «Эко» Эмаль для Металла
+$pl[209]='<l2 id="50">';  // </l2> «Эко» Лак-60
 
-$pl[221]='<l2 id="47" onclick="'.$gtagmtr.'">';  // </l2> 7.3. Лак Акриловый для дерева; 9.1. Элакор-МБ2 Акриловый лак  (концентрат)
-$pl[223]='<l2 id="52" onclick="'.$gtagmtr.'">';  // </l2> Элакор-МБ2 Акриловая краска (концентрат)
-$pl[227]='<l2 id="77" onclick="'.$gtagmtr.'">';  // </l2> Элакор-МБ1 Флюат – флюатирующий состав (концентрат)
-$pl[231]='<l2 id="78" onclick="'.$gtagmtr.'">';  // </l2> Элакор-МБ3 - очистка бетона и металла (концентрат)
-$pl[235]='<l2 id="79" onclick="'.$gtagmtr.'">';  // </l2> Элакор-МБ4 Гидрофобизатор для бетона
+$pl[221]='<l2 id="47">';  // </l2> 7.3. Лак Акриловый для дерева; 9.1. Элакор-МБ2 Акриловый лак  (концентрат)
+$pl[223]='<l2 id="52">';  // </l2> Элакор-МБ2 Акриловая краска (концентрат)
+$pl[227]='<l2 id="77">';  // </l2> Элакор-МБ1 Флюат – флюатирующий состав (концентрат)
+$pl[231]='<l2 id="78">';  // </l2> Элакор-МБ3 - очистка бетона и металла (концентрат)
+$pl[235]='<l2 id="79">';  // </l2> Элакор-МБ4 Гидрофобизатор для бетона
 
-$pl[241]='<l2 id="81" onclick="'.$gtagmtr.'">';  // </l2> Добавка для бетона Эластобетон-А2 (коцентрат, 1,5%/цемент)
-$pl[243]='<l2 id="82" onclick="'.$gtagmtr.'">';  // </l2> Добавка для бетона Эластобетон-А1 (3% на цемент)
-$pl[247]='<l2 id="83" onclick="'.$gtagmtr.'">';  // </l2> Добавка для бетона Эластобетон-Б (20кг на 100кг цемента)
-$pl[251]='<l2 id="84" onclick="'.$gtagmtr.'">';  // </l2> Добавка для бетона Эластобетон-В (25кг на 100кг цемента)
-$pl[257]='<l2 id="85" onclick="'.$gtagmtr.'">';  // </l2> Бетоноконтакт
+$pl[241]='<l2 id="81">';  // </l2> Добавка для бетона Эластобетон-А2 (коцентрат, 1,5%/цемент)
+$pl[243]='<l2 id="82">';  // </l2> Добавка для бетона Эластобетон-А1 (3% на цемент)
+$pl[247]='<l2 id="83">';  // </l2> Добавка для бетона Эластобетон-Б (20кг на 100кг цемента)
+$pl[251]='<l2 id="84">';  // </l2> Добавка для бетона Эластобетон-В (25кг на 100кг цемента)
+$pl[257]='<l2 id="85">';  // </l2> Бетоноконтакт
 
-$pl[261]='<l2 id="54" onclick="'.$gtagmtr.'">';  // </l2> 1.7.5. Клей для резиновых матов
-//$pl[261]='<a onclick="'.$gtagmtr.'" href="/downloads/elakor-pu-kley-2k.pdf?'.filemtime($pb_root.'downloads/elakor-pu-kley-2k.pdf').'" target="_blank">';  // </a> 1.7.5. Клей для резиновых матов
-$pl[262]='<a href="https://teohim.ru/downloads/kley-gazon.pdf?'.filemtime($pb_root.'downloads/kley-gazon.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.7.6. Клей для искусственной травы, газона
+$pl[261]='<l2 id="54">';  // </l2> 1.7.5. Клей для резиновых матов
+$pl[262]='<l2 id="56">';  // </l2> 1.7.6. Клей для искусственной травы, газона
+//$pl[261]='<a href="https://teohim.ru/downloads/elakor-pu-kley-2k.pdf?'.filemtime($pb_root.'downloads/elakor-pu-kley-2k.pdf').'" target="_blank">';  // </a> 1.7.5. Клей для резиновых матов
+//$pl[262]='<a href="https://teohim.ru/downloads/kley-gazon.pdf?'.filemtime($pb_root.'downloads/kley-gazon.pdf').'" target="_blank">';  // </a> 1.7.6. Клей для искусственной травы, газона
 
 $pl2=false; for ($i=0; $i<=350; $i++) { $pl2[]=''; }
-$pl2[79]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-p.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-p.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.1. Грунт-П - порозаполняющий грунт полиуретановый 
-$pl2[11]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.2. ПУ-Грунт
-$pl2[17]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-emal-60.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-emal-60.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.2.1. Эмаль-60 - полиуретановая краска для бетона
-$pl2[20]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-emal-60-polumat.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-emal-60-polumat.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.2.2. Эмаль-60 Полуматовая
-$pl2[22]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-emal-60-gl.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-emal-60-gl.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.2.3. Эмаль-60 Глянцевая
-$pl2[136]='<a onclick="'.$gtagmtr.'" href="/downloads/elakorpol/elakor-pu-ljuks-emal-polumat.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-emal-polumat.pdf').'" target="_blank">';  // </a> 4.2.2. Люкс Эмаль Полуматовая светостойкая 
-$pl2[143]='<a href="https://teohim.ru/instructions/lyuks_laki-r.pdf?'.filemtime($pb_root.'instructions/lyuks_laki-r.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.5.3. Люкс Лак-Р ПолуМатовый ИНСТРУКЦИЯ
-$pl2[145]='<a href="https://teohim.ru/instructions/lyuks_laki-r.pdf?'.filemtime($pb_root.'instructions/lyuks_laki-r.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.5.4. Люкс Лак-Р Матовый ИНСТРУКЦИЯ
+$pl2[79]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-p.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-p.pdf').'" target="_blank">';  // </a> 1.1.1. Грунт-П - порозаполняющий грунт полиуретановый 
+$pl2[11]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt.pdf').'" target="_blank">';  // </a> 1.1.2. ПУ-Грунт
+$pl2[17]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-emal-60.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-emal-60.pdf').'" target="_blank">';  // </a> 1.2.1. Эмаль-60 - полиуретановая краска для бетона
+$pl2[20]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-emal-60-polumat.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-emal-60-polumat.pdf').'" target="_blank">';  // </a> 1.2.2. Эмаль-60 Полуматовая
+$pl2[22]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-emal-60-gl.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-emal-60-gl.pdf').'" target="_blank">';  // </a> 1.2.3. Эмаль-60 Глянцевая
+$pl2[136]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-emal-polumat.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-emal-polumat.pdf').'" target="_blank">';  // </a> 4.2.2. Люкс Эмаль Полуматовая светостойкая 
+$pl2[143]='<a href="https://teohim.ru/instructions/lyuks_laki-r.pdf?'.filemtime($pb_root.'instructions/lyuks_laki-r.pdf').'" target="_blank">';  // </a> 4.5.3. Люкс Лак-Р ПолуМатовый ИНСТРУКЦИЯ
+$pl2[145]='<a href="https://teohim.ru/instructions/lyuks_laki-r.pdf?'.filemtime($pb_root.'instructions/lyuks_laki-r.pdf').'" target="_blank">';  // </a> 4.5.4. Люкс Лак-Р Матовый ИНСТРУКЦИЯ
 
-$pl2[26]='<a href="https://teohim.ru/downloads/elakorpol/poliuretan-nalivnoj-pol-napolnennyi.pdf?'.filemtime($pb_root.'downloads/elakorpol/poliuretan-nalivnoj-pol-napolnennyi.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.4.3. Полиуретановый наливной пол Наполненный
-$pl2[35]='<a href="https://teohim.ru/downloads/elakorpol/poliuretan-nalivnoj-pol-promyshlennyj.pdf?'.filemtime($pb_root.'downloads/elakorpol/poliuretan-nalivnoj-pol-promyshlennyj.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.4.2. Полиуретановый наливной пол Промышленный  
-$pl2[32]='<a href="https://teohim.ru/downloads/elakorpol/poliuretan-nalivnoj-pol-br.pdf?'.filemtime($pb_root.'downloads/elakorpol/poliuretan-nalivnoj-pol-br.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.4.4. Наливной пол БР (без растворителя)
+$pl2[26]='<a href="https://teohim.ru/downloads/elakorpol/poliuretan-nalivnoj-pol-napolnennyi.pdf?'.filemtime($pb_root.'downloads/elakorpol/poliuretan-nalivnoj-pol-napolnennyi.pdf').'" target="_blank">';  // </a> 1.4.3. Полиуретановый наливной пол Наполненный
+$pl2[35]='<a href="https://teohim.ru/downloads/elakorpol/poliuretan-nalivnoj-pol-promyshlennyj.pdf?'.filemtime($pb_root.'downloads/elakorpol/poliuretan-nalivnoj-pol-promyshlennyj.pdf').'" target="_blank">';  // </a> 1.4.2. Полиуретановый наливной пол Промышленный  
+$pl2[32]='<a href="https://teohim.ru/downloads/elakorpol/poliuretan-nalivnoj-pol-br.pdf?'.filemtime($pb_root.'downloads/elakorpol/poliuretan-nalivnoj-pol-br.pdf').'" target="_blank">';  // </a> 1.4.4. Наливной пол БР (без растворителя)
 
-$pl2[42]='<a href="https://teohim.ru/downloads/elakorpol/elakor-ed-grunt-2k-pr.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-ed-grunt-2k-pr.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.1.1. Грунт-2К/ПР - грунт порозаполняющий (с растворителем)
-$pl2[40]='<a href="https://teohim.ru/downloads/elakorpol/elakor-ed-2k100p.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-ed-2k100p.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.1.2. Грунт-2К/100П - эпоксидный грунт порозаполняющий
-$pl2[58]='<a href="https://teohim.ru/downloads/elakorpol/epoksid-nalivnoj-pol-promyshlennyj.pdf?'.filemtime($pb_root.'downloads/elakorpol/epoksid-nalivnoj-pol-promyshlennyj.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.4.1. Эпоксидный наливной пол Промышленный
-$pl2[60]='<a href="https://teohim.ru/downloads/elakorpol/epoksid-nalivnoj-pol-dekor.pdf?'.filemtime($pb_root.'downloads/elakorpol/epoksid-nalivnoj-pol-dekor.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.4.5. Эпоксидный наливной пол ДЕКОР
+$pl2[42]='<a href="https://teohim.ru/downloads/elakorpol/elakor-ed-grunt-2k-pr.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-ed-grunt-2k-pr.pdf').'" target="_blank">';  // </a> 2.1.1. Грунт-2К/ПР - грунт порозаполняющий (с растворителем)
+$pl2[40]='<a href="https://teohim.ru/downloads/elakorpol/elakor-ed-2k100p.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-ed-2k100p.pdf').'" target="_blank">';  // </a> 2.1.2. Грунт-2К/100П - эпоксидный грунт порозаполняющий
+$pl2[58]='<a href="https://teohim.ru/downloads/elakorpol/epoksid-nalivnoj-pol-promyshlennyj.pdf?'.filemtime($pb_root.'downloads/elakorpol/epoksid-nalivnoj-pol-promyshlennyj.pdf').'" target="_blank">';  // </a> 2.4.1. Эпоксидный наливной пол Промышленный
+$pl2[60]='<a href="https://teohim.ru/downloads/elakorpol/epoksid-nalivnoj-pol-dekor.pdf?'.filemtime($pb_root.'downloads/elakorpol/epoksid-nalivnoj-pol-dekor.pdf').'" target="_blank">';  // </a> 2.4.5. Эпоксидный наливной пол ДЕКОР
 
-$pl2[45]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-grunt-v.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-edv-grunt-v.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.1. Грунт-В - водный эпоксидный грунт 
-$pl2[46]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-lak-v.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-edv-lak-v.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.3. Лак-В-В - матовый эпоксидный лак (водоразбавляемый)
-// $pl2[47]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-nalivnoy-pol-v.pdf" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.5. Наливной пол-В - водный эпоксидный наливной пол
-$pl2[48]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-emal-v.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-edv-emal-v.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.4. Эмаль-В – водоразбавляемая эпоксидная краска 
-$pl2[51]='<a href="https://teohim.ru/downloads/elakorpol/epoxide-emal2k80.pdf'.filemtime($pb_root.'downloads/elakorpol/epoxide-emal2k80.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> Эмаль 2К-80
-$pl2[54]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-lak-v-gl.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-edv-lak-v-gl.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.9.2. Лак-В - Глянцевый эпоксидный лак (водоразбавляемый)
-$pl2[62]='<a href="https://teohim.ru/downloads/elakorpol/ed-naliv-pol-sk-prof.pdf?'.filemtime($pb_root.'downloads/elakorpol/ed-naliv-pol-sk-prof.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.4.7. Эпоксидный наливной пол СК ПРОФ
-$pl2[66]='<a href="https://teohim.ru/downloads/elakorpol/ast-propitka.pdf?'.filemtime($pb_root.'downloads/elakorpol/ast-propitka.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> АСТ Пропитка
-$pl2[67]='<a href="https://teohim.ru/downloads/elakorpol/ast-sk-prof-pol.pdf?'.filemtime($pb_root.'downloads/elakorpol/ast-sk-prof-pol.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 3.8. Элакор-ЭД АСТ Наливной пол СК ПРОФ
-$pl2[73]='<a href="https://teohim.ru/downloads/elakorpol/remontnyi-epoksidnyi-sostav.pdf" onclick="'.$gtagmtr.'" target="_blank">';  // </a> Ремонтный эпоксидный состав (ровнитель для пола)
-$pl2[125]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-t1.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-t1.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.5.1. Полиуретан-цементный пол Т1
-$pl2[126]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-t2.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-t2.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.5.2. Полиуретан-цементный пол Т2
-$pl2[127]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-t3.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-t3.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.5.3. Полиуретан-цементный пол Т3
-$pl2[129]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-grunt.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-grunt.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.5.7. Полиуретан-цементный грунт
-$pl2[128]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-kraska.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-kraska.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.5.8. Полиуретан-цементная краска
-$pl2[261]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-kley-2k.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-kley-2k.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.7.5. Клей для резиновых матов
-$pl2[76]='<a href="https://teohim.ru/downloads/elakorpol/elakor-ed-ankerovochnyi-sostav.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-ed-ankerovochnyi-sostav.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 2.7.2. Анкеровочный состав
-$pl2[163]='<a href="https://teohim.ru/downloads/elakorpol/grunt-zinc.pdf?'.filemtime($pb_root.'downloads/elakorpol/grunt-zinc.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 5.3.Элакор-ЭД Грунт-Цинк – цинковый грунт
-$pl2[168]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-zinc.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-zinc.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 5.5.Элакор-ПУ Цинковый грунт
-$pl2[131]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-grunt.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-grunt.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.1. Люкс Грунт - двухкомпонентный грунт
-$pl2[135]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-emal.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-emal.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.2.1. юкс Эмаль - двухкомпонентная краска
-$pl2[164]='<a href="https://teohim.ru/downloads/elakorpol/elakor-ed-grunt-ak3-emal.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-ed-grunt-ak3-emal.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 5.2. Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль
-$pl2[166]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-luks-emal-t.pdf?'.filemtime($pb_root.'downloads/elakor-pu-luks-emal-t.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 5.5. Люкс Эмаль-Т - светостойкая краска для металла
-$pl2[206]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-eko-emal-metal.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-eko-emal-metal.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 7.3. «Эко» Эмаль для Металла
-$pl2[257]='<a href="https://teohim.ru/downloads/elakorpol/betonokontakt.pdf?'.filemtime($pb_root.'downloads/elakorpol/betonokontakt.pdf').'" onclick="'.$gtagmtr.'" target="_blank">'; // </a> 9.7. Бетоноконтакт
+$pl2[45]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-grunt-v.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-edv-grunt-v.pdf').'" target="_blank">';  // </a> 2.9.1. Грунт-В - водный эпоксидный грунт 
+$pl2[46]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-lak-v.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-edv-lak-v.pdf').'" target="_blank">';  // </a> 2.9.3. Лак-В-В - матовый эпоксидный лак (водоразбавляемый)
+// $pl2[47]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-nalivnoy-pol-v.pdf" target="_blank">';  // </a> 2.9.5. Наливной пол-В - водный эпоксидный наливной пол
+$pl2[48]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-emal-v.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-edv-emal-v.pdf').'" target="_blank">';  // </a> 2.9.4. Эмаль-В – водоразбавляемая эпоксидная краска 
+$pl2[51]='<a href="https://teohim.ru/downloads/elakorpol/epoxide-emal2k80.pdf'.filemtime($pb_root.'downloads/elakorpol/epoxide-emal2k80.pdf').'" target="_blank">';  // </a> Эмаль 2К-80
+$pl2[54]='<a href="https://teohim.ru/downloads/elakorpol/elakor-edv-lak-v-gl.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-edv-lak-v-gl.pdf').'" target="_blank">';  // </a> 2.9.2. Лак-В - Глянцевый эпоксидный лак (водоразбавляемый)
+$pl2[62]='<a href="https://teohim.ru/downloads/elakorpol/ed-naliv-pol-sk-prof.pdf?'.filemtime($pb_root.'downloads/elakorpol/ed-naliv-pol-sk-prof.pdf').'" target="_blank">';  // </a> 2.4.7. Эпоксидный наливной пол СК ПРОФ
+$pl2[66]='<a href="https://teohim.ru/downloads/elakorpol/ast-propitka.pdf?'.filemtime($pb_root.'downloads/elakorpol/ast-propitka.pdf').'" target="_blank">';  // </a> АСТ Пропитка
+$pl2[67]='<a href="https://teohim.ru/downloads/elakorpol/ast-sk-prof-pol.pdf?'.filemtime($pb_root.'downloads/elakorpol/ast-sk-prof-pol.pdf').'" target="_blank">';  // </a> 3.8. Элакор-ЭД АСТ Наливной пол СК ПРОФ
+$pl2[73]='<a href="https://teohim.ru/downloads/elakorpol/remontnyi-epoksidnyi-sostav.pdf" target="_blank">';  // </a> Ремонтный эпоксидный состав (ровнитель для пола)
+$pl2[125]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-t1.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-t1.pdf').'" target="_blank">';  // </a> 1.5.1. Полиуретан-цементный пол Т1
+$pl2[126]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-t2.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-t2.pdf').'" target="_blank">';  // </a> 1.5.2. Полиуретан-цементный пол Т2
+$pl2[127]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-t3.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-t3.pdf').'" target="_blank">';  // </a> 1.5.3. Полиуретан-цементный пол Т3
+$pl2[129]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-grunt.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-grunt.pdf').'" target="_blank">';  // </a> 1.5.7. Полиуретан-цементный грунт
+$pl2[128]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pz-kraska.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pz-kraska.pdf').'" target="_blank">';  // </a> 1.5.8. Полиуретан-цементная краска
+$pl2[261]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-kley-2k.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-kley-2k.pdf').'" target="_blank">';  // </a> 1.7.5. Клей для резиновых матов
+$pl2[76]='<a href="https://teohim.ru/downloads/elakorpol/elakor-ed-ankerovochnyi-sostav.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-ed-ankerovochnyi-sostav.pdf').'" target="_blank">';  // </a> 2.7.2. Анкеровочный состав
+$pl2[163]='<a href="https://teohim.ru/downloads/elakorpol/grunt-zinc.pdf?'.filemtime($pb_root.'downloads/elakorpol/grunt-zinc.pdf').'" target="_blank">';  // </a> 5.3.Элакор-ЭД Грунт-Цинк – цинковый грунт
+$pl2[168]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-zinc.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-zinc.pdf').'" target="_blank">';  // </a> 5.5.Элакор-ПУ Цинковый грунт
+$pl2[131]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-grunt.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-grunt.pdf').'" target="_blank">';  // </a> 4.1. Люкс Грунт - двухкомпонентный грунт
+$pl2[135]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-emal.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-emal.pdf').'" target="_blank">';  // </a> 4.2.1. юкс Эмаль - двухкомпонентная краска
+$pl2[164]='<a href="https://teohim.ru/downloads/elakorpol/elakor-ed-grunt-ak3-emal.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-ed-grunt-ak3-emal.pdf').'" target="_blank">';  // </a> 5.2. Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль
+$pl2[166]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-luks-emal-t.pdf?'.filemtime($pb_root.'downloads/elakor-pu-luks-emal-t.pdf').'" target="_blank">';  // </a> 5.5. Люкс Эмаль-Т - светостойкая краска для металла
+$pl2[206]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-eko-emal-metal.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-eko-emal-metal.pdf').'" target="_blank">';  // </a> 7.3. «Эко» Эмаль для Металла
+$pl2[257]='<a href="https://teohim.ru/downloads/elakorpol/betonokontakt.pdf?'.filemtime($pb_root.'downloads/elakorpol/betonokontakt.pdf').'" target="_blank">'; // </a> 9.7. Бетоноконтакт
 
-$pl2[13]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-2k100.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-2k100.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.7. ПУ Грунт-2К/100 - полиуретановый грунт без растворителя
-$pl2[81]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-25.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-25.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.5. Грунт-25 - полиуретановая грунтовка (ремонтная)
-$pl2[83]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-2k-50.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-2k-50.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.3. Грунт-2К/50 - грунтовка глубокого проникновения
-$pl2[85]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-2k-40.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-2k-40.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.4. Грунт-2К/40 - максимально глубокая грунтовка 
-$pl2[105]='<a href="https://teohim.ru/downloads/elakorpol/sealer.pdf?'.filemtime($pb_root.'downloads/elakorpol/sealer.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 1.1.8. Силер - влагоудерживающая пропитка бетона, топпинга.
-$pl2[137]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-emal.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-emal.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.2.3. Люкс Эмаль Матовая 
-$pl2[154]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-lak-v-polumat.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-lak-v-polumat.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.6.3. Люкс Лак-В Полуматовый (водный)
-$pl2[157]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-lak-r-elast-gl.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-lak-r-elast-gl.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';  // </a> 4.9.1. Люкс Лак-Р Эластичный Глянцевый
+$pl2[13]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-2k100.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-2k100.pdf').'" target="_blank">';  // </a> 1.1.7. ПУ Грунт-2К/100 - полиуретановый грунт без растворителя
+$pl2[81]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-25.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-25.pdf').'" target="_blank">';  // </a> 1.1.5. Грунт-25 - полиуретановая грунтовка (ремонтная)
+$pl2[83]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-2k-50.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-2k-50.pdf').'" target="_blank">';  // </a> 1.1.3. Грунт-2К/50 - грунтовка глубокого проникновения
+$pl2[85]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-grunt-2k-40.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-grunt-2k-40.pdf').'" target="_blank">';  // </a> 1.1.4. Грунт-2К/40 - максимально глубокая грунтовка 
+$pl2[105]='<a href="https://teohim.ru/downloads/elakorpol/sealer.pdf?'.filemtime($pb_root.'downloads/elakorpol/sealer.pdf').'" target="_blank">';  // </a> 1.1.8. Силер - влагоудерживающая пропитка бетона, топпинга.
+$pl2[137]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-emal.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-emal.pdf').'" target="_blank">';  // </a> 4.2.3. Люкс Эмаль Матовая 
+$pl2[154]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-lak-v-polumat.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-lak-v-polumat.pdf').'" target="_blank">';  // </a> 4.6.3. Люкс Лак-В Полуматовый (водный)
+$pl2[157]='<a href="https://teohim.ru/downloads/elakorpol/elakor-pu-ljuks-lak-r-elast-gl.pdf?'.filemtime($pb_root.'downloads/elakorpol/elakor-pu-ljuks-lak-r-elast-gl.pdf').'" target="_blank">';  // </a> 4.9.1. Люкс Лак-Р Эластичный Глянцевый
 
 // МАТЕРИАЛЫ
 //if ($pb_page==5001) $txt=@file_get_contents($pb_root.'sys/materials_');
@@ -338,83 +342,89 @@ $plf[220]=''; // 220 Правила ЭКСПЛУАТАЦИИ - Эпоксидн�
 /* ***************************************************************************************************  */
 /* Ссылки - ПЛАШКИ на Расчёты (калькуляторы покрытий */
 
-$gtagcvr="gtag('event', 'click', {'event_category': 'button-covers'});";
+$gtagcvr='';
 
-$plc[]='<l2 id="201" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    11 12
-$plc[]='<l2 id="202" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    13 14
-$plc[]=''; $plc[]=''; $plc[]='<l2 id="203" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    15 16 17
+$plc[]='<l2 id="201" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    11 12
+$plc[]='<l2 id="202" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    13 14
+$plc[]=''; $plc[]=''; $plc[]='<l2 id="203" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    15 16 17
 $plc[]=''; $plc[]=''; $plc[]='';    //     18 19 20
 
-$plc[]=''; $plc[]=''; $plc[]='<l2 id="204" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    21 22 23
-$plc[]=''; $plc[]='<l2 id="205" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    24 25
-$plc[]=''; $plc[]='<l2 id="32" class="blk_cover_calc" title="Цветной лак для дерева и бетона" onclick="'.$gtagcvr.'">';    // </l2>    26 27
-$plc[]=''; $plc[]='<l1 id="1" class="atemp blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l1>    28 29
+$plc[]=''; $plc[]=''; $plc[]='<l2 id="204" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    21 22 23
+$plc[]=''; $plc[]='<l2 id="205" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    24 25
+$plc[]=''; $plc[]='<l2 id="32" class="blk_cover_calc" title="Цветной лак для дерева и бетона">';    // </l2>    26 27
+$plc[]=''; $plc[]='<l1 id="1" class="atemp blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l1>    28 29
 $plc[]='';    //    30
 
-$plc[]='<l2 id="211" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    31 32
-$plc[]='<l2 id="212" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    33 34
-$plc[]='<l2 id="213" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    35 36
-$plc[]='<l2 id="232" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    37 38
-$plc[]='<l2 id="231" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    39
-$plc[]='<l2 id="233" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    40
+$plc[]='<l2 id="211" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    31 32
+$plc[]='<l2 id="212" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    33 34
+$plc[]='<l2 id="213" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    35 36
+$plc[]='<l2 id="232" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    37 38
+$plc[]='<l2 id="231" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    39
+$plc[]='<l2 id="233" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    40
 $plc[]=''; $plc[]='';
-$plc[]='<l2 id="230" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    43
+$plc[]='<l2 id="230" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    43
 $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';    //    41 42 43 44 45 46 47 48 49 50
 
-$plc[]='<l2 id="221" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    51
-$plc[]='<l2 id="229" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    52
-$plc[]='<l2 id="222" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    53
-$plc[]='<l2 id="228" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    54
-$plc[]='<l2 id="225" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    55 56
-$plc[]='<l2 id="144" class="blk_cover_calc" title="Наливные полы с чипсами, блестками, флоками" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    57 58
+$plc[]='<l2 id="221" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    51
+$plc[]='<l2 id="229" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    52
+$plc[]='<l2 id="222" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    53
+$plc[]='<l2 id="228" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    54
+$plc[]='<l2 id="225" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    55 56
+$plc[]='<l2 id="144" class="blk_cover_calc" title="Наливные полы с чипсами, блестками, флоками">'; $plc[]='';    // </l2>    57 58
 $plc[]='<l1 id="53" class="blk_cover_calc" title="Полы 3d">'; $plc[]='';    // </l1>    59 60
-$plc[]='<l2 id="145" class="blk_cover_calc" title="Прозрачное наливное покрытие (с декоративными элементами)" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    61 62
-$plc[]='<l2 id="226" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    63
-$plc[]='<l2 id="241" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    64
-$plc[]='<l2 id="227" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    65
-$plc[]='<l2 id="242" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    66
-$plc[]='<l2 id="243" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    67
-$plc[]='<l2 id="244" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    68
-$plc[]='<l2 id="245" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    69
-$plc[]='<l2 id="246" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    70
+$plc[]='<l2 id="145" class="blk_cover_calc" title="Прозрачное наливное покрытие (с декоративными элементами)">'; $plc[]='';    // </l2>    61 62
+$plc[]='<l2 id="226" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    63
+$plc[]='<l2 id="241" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    64
+$plc[]='<l2 id="227" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    65
+$plc[]='<l2 id="242" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    66
+$plc[]='<l2 id="243" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    67
+$plc[]='<l2 id="244" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    68
+$plc[]='<l2 id="245" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    69
+$plc[]='<l2 id="246" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    70
 
-$plc[]='<l2 id="223" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    71 72
-$plc[]='<l2 id="224" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    73
-$plc[]=''; $plc[]=''; $plc[]='';    //    74 75 76
-$plc[]=''; //'<l2 id="247" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    77
-$plc[]='<l2 id="248" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    78
+$plc[]='<l2 id="223" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    71 72
+$plc[]='<l2 id="224" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    73
+$plc[]='<l2 id="240" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    74
+$plc[]=''; $plc[]='';    //    75 76
+$plc[]=''; //'<l2 id="247" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    77
+$plc[]='<l2 id="248" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    78
 $plc[]=''; $plc[]='';    //    79 80
 
-$plc[]='<l2 id="214" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    81 82
-$plc[]='<l2 id="234" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    83 84
-$plc[]='<l2 id="235" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    85 86
-$plc[]='<l2 id="206" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    87 88
-$plc[]='<l2 id="236" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    89
+$plc[]='<l2 id="214" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    81 82
+$plc[]='<l2 id="234" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    83 84
+$plc[]='<l2 id="235" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    85 86
+$plc[]='<l2 id="206" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    87 88
+$plc[]='<l2 id="236" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    89
 $plc[]=''; $plc[]=''; $plc[]='';    //    90 91 92
-$plc[]='<l2 id="237" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    93 94
-$plc[]='<l2 id="238" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    95
+$plc[]='<l2 id="237" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">'; $plc[]='';    // </l2>    93 94
+$plc[]='<l2 id="238" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    95
 $plc[]='';   //    96
-$plc[]='<l2 id="239" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    //  </l2>  97
+$plc[]='<l2 id="239" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    //  </l2>  97
 $plc[]=''; $plc[]=''; $plc[]='';    //    98 99 100
 
-$plc[]='<l1 id="174" class="blk_cover_calc" title="Химическая очистка бетона, бетонного пола" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l1>    101 102
+$plc[]='<l1 id="174" class="blk_cover_calc" title="Химическая очистка бетона, бетонного пола">'; $plc[]='';    // </l1>    101 102
 $plc[]=''; $plc[]='';    // </l1>    103 104
-$plc[]='<l1 id="171" class="blk_cover_calc" title="Фрезерование бетона" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l1>    105 106
-$plc[]='<l1 id="173" class="blk_cover_calc" title="Шлифование бетона" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l1>    107 108
-$plc[]='<l1 id="175" class="blk_cover_calc" title="Заделка швов, герметизация швов полов" onclick="'.$gtagcvr.'">';    // </l1>    109
+$plc[]='<l1 id="171" class="blk_cover_calc" title="Фрезерование бетона">'; $plc[]='';    // </l1>    105 106
+$plc[]='<l1 id="173" class="blk_cover_calc" title="Шлифование бетона">'; $plc[]='';    // </l1>    107 108
+$plc[]='<l1 id="175" class="blk_cover_calc" title="Заделка швов, герметизация швов полов">';    // </l1>    109
 $plc[]=''; $plc[]=''; $plc[]='';    //    110 111 112
 
-$plc[]='<l2 id="179" class="blk_cover_calc" title="Инструкция колеровки полиуретановой эмали" onclick="'.$gtagcvr.'">'; $plc[]='';    // </l2>    113 114
-$plc[]='<l1 id="111" class="blk_cover_calc" title="Нанесение разметки пола" onclick="'.$gtagcvr.'">';    // </l1>    115
+$plc[]='<l2 id="179" class="blk_cover_calc" title="Инструкция колеровки полиуретановой эмали">'; $plc[]='';    // </l2>    113 114
+$plc[]='<l1 id="111" class="blk_cover_calc" title="Нанесение разметки пола">';    // </l1>    115
 $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';    //    116 117 118 119 120 121 122
-$plc[]='<l2 id="255" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>    123
+$plc[]='<l2 id="255" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>    123
 $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';    //    124 125 126 127 128 129 130
 $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';     //    131 132 133 134 135 136 137 138 139 140 141 142
-$plc[]='<l2 id="251" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ" onclick="'.$gtagcvr.'">';    // </l2>  143
+$plc[]='<l2 id="251" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';    // </l2>  143
 $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';     //    144 145 146 147 148 149 150 151 152 153 154
 $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';     //    155 156 157 158 159 160 161 162 163 164 165 166
-$plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';     //    167 168 169 170 171 172 173 174 175 176 177 178
-$plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';     //    179 180 181 182 183 184 185 186 187 188 189 190
+$plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';    //    167 168 169 170
+$plc[]='<l2 id="239" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';   // </l2>    171
+$plc[]='<l2 id="239" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';   // </l2>    172
+$plc[]='<l2 id="239" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';   // </l2>    173
+$plc[]='<l2 id="240" class="blk_cover_calc" title="Расчет количества и цены материалов, стоимости работ">';   // </l2>    174
+$plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';    //    175 176 177 178 179 180
+$plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';     //    181 182 183 184 185 186 187 188 189 190
 $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';  //    191 - 200
 $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';  //    201 - 210
 $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]=''; $plc[]='';  //    211 - 220
@@ -536,7 +546,8 @@ $pdwnl[41]='<'.'a href="/instructions/akrilovje-pokrytie.pdf?'.filemtime($pb_roo
 $pdwnl[43]='<'.'a href="/instructions/svetoskoikoe-kvartz-pokrytie.pdf?'.filemtime($pb_root.'instructions/svetoskoikoe-kvartz-pokrytie.pdf').'" class="tpdf" target="_blank" title="Светостойкое покрытие с кварцем (для трибун стадионов)';
 $pdwnl[45]='<'.'a href="/instructions/fakturnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/fakturnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Фактурное покрытие инструкция';
 
-$pdwnl[51]='<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный технология';
+$pdwnl[51]='<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Классик технология';
+$pdwnl[52]='<'.'a href="/instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-tech.pdf?'.filemtime($pb_root.'instructions/epoksidnyj-nalivnoj-pol-promyshlennyj-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Эпоксидный Промышленный технология';
 $pdwnl[53]='<'.'a href="/instructions/poliuretanovyj-nalivnoj-pol-classic-tech.pdf?'.filemtime($pb_root.'instructions/poliuretanovyj-nalivnoj-pol-classic-tech.pdf').'" class="tpdf" target="_blank" title="Наливной пол Полиуретановый технология';
 $pdwnl[54]='<'.'a href="/instructions/poliuretan-nalivnoj-pol-promyshlennyj-tech.pdf?'.filemtime($pb_root.'instructions/poliuretan-nalivnoj-pol-promyshlennyj-tech.pdf').'" class="tpdf" target="_blank" title="Промышленный Наливной пол Полиуретановый технология';
 $pdwnl[55]='<'.'a href="/instructions/beloe-pokrytie.pdf?'.filemtime($pb_root.'instructions/beloe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Белое наливное покрытие ТЕХНОЛОГИЯ';
@@ -576,6 +587,11 @@ $pdwnl[143]='<'.'a href="/instructions/elastobeton-a2.pdf?'.filemtime($pb_root.'
 $pdwnl[147]='<'.'a href="/instructions/elastobeton-b.pdf?'.filemtime($pb_root.'instructions/elastobeton-b.pdf').'" class="tpdf" target="_blank" title="Добавка для бетона «Эластобетон-Б» ТЕХНОЛОГИЯ';
 $pdwnl[150]='<'.'a href="/instructions/gelkout.pdf?'.filemtime($pb_root.'instructions/gelkout.pdf').'" class="tpdf" target="_blank" title="Заделка пор и раковин ТЕХНОЛОГИЯ';
 
+$pdwnl[171]='<'.'a href="/instructions/pz-pt1-nalivnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/pz-pt1-nalivnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Полиуретан цементное покрытие наливное Элакор-ПЦ Т1 - ТЕХНОЛОГИЯ';
+$pdwnl[172]='<'.'a href="/instructions/pz-pt2-nalivnoj-pol.pdf?'.filemtime($pb_root.'instructions/pz-pt2-nalivnoj-pol.pdf').'" class="tpdf" target="_blank" title="Полиуретан цементный пол наливной Элакор-ПЦ Т2 - ТЕХНОЛОГИЯ';
+$pdwnl[173]='<'.'a href="/instructions/pz-pt3-nalivnoj-sostav.pdf?'.filemtime($pb_root.'instructions/pz-pt3-nalivnoj-sostav.pdf').'" class="tpdf" target="_blank" title="Полиуретан цементный наливной состав Элакор-ПЦ Т3 - ТЕХНОЛОГИЯ';
+$pdwnl[174]='<'.'a href="/instructions/pz-pt1-ast-nalivnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/pz-pt1-ast-nalivnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Антистатическое Полиуретан цементное покрытие наливное Элакор-ПЦ Т1 - ТЕХНОЛОГИЯ';
+
 $pdwnl[181]='<'.'a href="/instructions/himicheskaja-ochistka-metalla.pdf?'.filemtime($pb_root.'instructions/himicheskaja-ochistka-metalla.pdf').'" class="tpdf" target="_blank" title="Химическая очистка металла (Элакор-МБ3) ТЕХНОЛОГИЯ';
 $pdwnl[183]='<'.'a href="/instructions/antikorrozionnoe-pokrytie.pdf?'.filemtime($pb_root.'instructions/antikorrozionnoe-pokrytie.pdf').'" class="tpdf" target="_blank" title="Антикоррозионное покрытие ТЕХНОЛОГИЯ';
 
@@ -584,7 +600,7 @@ $pdwnl[197]='<'.'a href="/instructions/antikorrozionnoe-pokrytie-metallicheskih-
 $pdwnl[213]='<'.'a href="/pub/instr/instr22.doc?'.filemtime($pb_root.'pub/instr/instr22.doc').'" class="tpdf" target="_blank" title="Скачать инструкцию';
 
 $pdwnl[219]='<'.'a href="/instructions/ekcpluataciya-poiliuretanovye-nalivnye-poly.pdf?'.filemtime($pb_root.'instructions/ekcpluataciya-poiliuretanovye-nalivnye-poly.pdf').'" class="tpdf" target="_blank" title="ЭКСПЛУАТАЦИЯ Полиуретановые наливные полы - инструкция';
-$pdwnl[220]='<'.'a href="/instructions/ekcpluataciya-epoksidnye-nalivnye-poly.pdf?'.filemtime($pb_root.'instructions/?'.filemtime($pb_root.'instructions/ekcpluataciya-poiliuretanovye-nalivnye-poly.pdf').'').'" class="tpdf" target="_blank" title="ЭКСПЛУАТАЦИЯ Эпоксидные наливные полы - инструкция';
+$pdwnl[220]='<'.'a href="/instructions/ekcpluataciya-epoksidnye-nalivnye-poly.pdf?'.filemtime($pb_root.'instructions/ekcpluataciya-epoksidnye-nalivnye-poly.pdf').'" class="tpdf" target="_blank" title="ЭКСПЛУАТАЦИЯ Эпоксидные наливные полы - инструкция';
 
 // $pdwnl[201]='<'.'a href="/pub/instr/instr21.doc" class="tdoc" title="';
 // $pdwnl[213]='<'.'a href="/pub/instr/instr22.doc" class="tdoc" title="';
@@ -617,7 +633,6 @@ $tblt23end='</tbody></table>';
 function fmtr1_html($n=0, $f='',$nm='',$nm2='', $id=0) {
 global $mtr, $pl; if($id<11) $id=$n;
 $out=''; $m=$mtr; $fs9='';
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
     $name = $nm;
@@ -629,7 +644,7 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
         $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
 //        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
         $name=str_replace('%','',$name); $name=str_replace('"',('\\'.'"'),$name);
-        $out.='<td></td></tr>'; //$out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $out.='<td></td></tr>'; //$out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
     }
 }
 return $out;
@@ -639,7 +654,6 @@ return $out;
 function fmtr1($n=0, $f='',$nm='',$nm2='', $id=0) {
 global $mtr, $pl; if($id<11) $id=$n;
 $out=''; $m=$mtr; $new=''; $fs9='';
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 /* if($n==21 || $n==30 || $n==31 || $n==38 || $n==40 || $n==45 || $n==46 || $n==47 || $n==48 || $n==50 || $n==52 || $n==60 || $n==64 || $n==73 || $n==128 || $n==129 || $n==164) $new='<div style="float:right;padding:2px;font:bold 12px arial;color:#f00000">new!</div>'; */
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
@@ -651,7 +665,7 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
         $out='<tr><td class="tmdl">'.$new.'<div style="float:left;padding-right:5px;min-width:30px;font-weight:normal;font-size:12px">'.$f.'</div> '.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
         $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
 //        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
-        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
     }
     if ($pl[$n]) {
         $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span>'.substr($out,$nm+1);
@@ -680,7 +694,7 @@ if ($n!=59 && $n!=121 && $mtr[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     $out='<div class="px5"></div><table class="tmtr"><tbody><tr><th>10-39кг</th><th>40-199кг</th><th>200-499кг</th><th>500-1тн</th><th>1-3тн</th><th>от 3тн</th></tr>';
   }
  }
-  $out.='<tr'.((($pb_page>2000 && $pb_page<3000) || ($pb_page>5005 && $pb_page<5009))?' style="height:28px;font-weight:bold"':'').'><td>'.$mtr[$n][3].'</td><td>'.$mtr[$n][4].'</td><td>'.$mtr[$n][5].'</td><td>'.$mtr[$n][6].'</td><td>'.$mtr[$n][7].'</td><td>'.$mtr[$n][8].'</td></tr></tbody></table>';
+  $out.='<tr'.((($pb_page>2000 && $pb_page<3000) || ($pb_page>5005 && $pb_page<5009) || ($pb_page>5021 && $pb_page<5025))?' style="height:28px;font-weight:bold"':'').'><td>'.$mtr[$n][3].'</td><td>'.$mtr[$n][4].'</td><td>'.$mtr[$n][5].'</td><td>'.$mtr[$n][6].'</td><td>'.$mtr[$n][7].'</td><td>'.$mtr[$n][8].'</td></tr></tbody></table>';
   if ($f==false) $out.='<p class="fs11 mt5">Цена с НДС, руб/'.($n==39?'шт':(($n==227||$n==105||$n==106)?'литр':'кг')).', в зависимости от количества.</p>';
   else { $f=''.$f; if (strlen($f)>10) $out.='<p class="fs11 mt0">'.$f.'</p>'; }
   $out.='<div class="px5"></div>';
@@ -692,13 +706,12 @@ return $out;
 function fmtr3($n=0, $nm='',$nm2='', $id=0) {
 global $mtr, $pl; if($id<11) $id=$n;
 $out=''; $m=$mtr;
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     $name = $nm ? $nm : $m[$n][1];
     if ($m[$n]!=false){
         $out='<tr><td class="tmdl">'.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).' <span>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
         $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
-        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" onclick="'.$gtagord.'f_b('.$n.',\''.$name.' '.($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" onclick="f_b('.$n.',\''.$name.' '.($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
     }
     if (!$pl[$n]) {
         $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span class="fs12">'.substr($out,$nm+1);
@@ -715,7 +728,6 @@ return $out;
 function fmtr4($n=0, $f='',$nm='',$nm2='', $id=0) {
 global $mtr, $pl; if($id<11) $id=$n;
 $m=$mtr; $new=''; $fs9='';
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 /* if($n==21 || $n==30 || $n==31 || $n==38 || $n==40 || $n==45 || $n==46 || $n==47 || $n==48 || $n==50 || $n==52 || $n==60 || $n==64 || $n==73 || $n==128 || $n==129 || $n==164) $new='<div style="float:right;padding:2px;font:bold 12px arial;color:#f00000">new!</div>'; */
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
@@ -724,7 +736,7 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if ($m[$n]!=false){
         $out1='<tr><td colspan="7" style="height:7px;border:none;background:linear-gradient(to bottom,#a8a8a8 20%,#c8c8c8 40%,#eeeeee 70%,#ffffff 90%);"></td></tr>';
         $out2='<tr><td class="tmdl" id="idtmdl_'.$n.'" colspan="6" style="cursor:pointer;padding-top:2px;line-height:15px">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.(($pl[$n]) ? ($pl[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
-        $name=str_replace('%','',$name); $out2.='<td rowspan="2"></td></tr>'; // $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out2.='<td rowspan="2"></td></tr>'; // $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="f_b('.$n.',\''.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
         $lnk=' onclick="if($.qS('."'#idtmdl_".$n." a'".'))window.location.href=$.qS('."'#idtmdl_".$n." a'".').href"';
         $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td>';
     }
@@ -745,7 +757,6 @@ return $out;
 function fmtr5($n=0, $f='',$nm='',$nm2='',$nm1='') {
 global $mtr, $pl;
 $out=''; $m=$mtr; $new='';
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
     $name = $nm ? $nm : $m[$n][1];
@@ -753,7 +764,7 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
         $out='<tr><td class="tmdl">'.$new.'<div style="float:left;min-width:35px;font-weight:normal;font-size:12px">'.$f.'</div> '.(($pl[$n]) ? ('<span class="c2" style="font-size:12px;font-weight:bold">'.$nm1.'</span> '.$pl[$n].$name.'</'.'a>') : $name).($n==52?' <span class="c50p">(АСТ-7, АСТ-6)</span>':'').' <div class="mt-5 lh18"><span class="c50p">'.($nm2 ? $nm2 : $m[$n][2]).'</span></div></td>';
         $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
 //        if ($n==52){ $nm2='- Люкс АСТ-7, АСТ-6 (светостойкая)'; }
-        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$nm1.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$nm1.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="f_b('.$n.',\''.$nm1.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$nm1.$name.'"></td></tr>';
     }
     if ($pl[$n]) {
         $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span>'.substr($out,$nm+1);
@@ -771,16 +782,15 @@ return $out;
 function fmtr6($n=0, $f='',$nm='',$nm2='',$nm1='') {
 global $mtr, $pl;
 $m=$mtr; $new='';
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
     $name = $nm ? $nm : $m[$n][1];
     if ($m[$n]!=false){
         $out1='<tr><td colspan="7" style="height:7px;border:none;background:linear-gradient(to bottom,#a8a8a8 20%,#c8c8c8 40%,#eeeeee 70%,#ffffff 90%);"></td></tr>';
         $out2='<tr><td class="tmdl" id="idtmdl_'.$n.'" colspan="6" style="cursor:pointer;padding-top:2px;line-height:15px">'.$new.'<div style="float:left;min-width:35px;font-weight:normal;font-size:12px">'.$f.'</div> '.(($pl[$n]) ? ('<span class="c2" style="font-size:12px;font-weight:bold">'.$nm1.'</span> '.$pl[$n].$name.'</'.'a>') : $name).($n==52?' <span class="c50p">(АСТ-7, АСТ-6)</span>':'').' <div style="margin:-1px 0 2px 0"><span class="c50p">'.($nm2 ? $nm2 : $m[$n][2]).'</span></div></td>';
-        $name=str_replace('%','',$name); $out2.='<td rowspan="2"></td></tr>'; // $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="'.$gtagord.'f_b('.$n.',\''.$nm1.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$nm1.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out2.='<td rowspan="2"></td></tr>'; // $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="f_b('.$n.',\''.$nm1.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$nm1.$name.'"></td></tr>';
         $lnk=' onclick="if($.qS('."'#idtmdl_".$n." a'".'))window.location.href=$.qS('."'#idtmdl_".$n." a'".').href"';
-        $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td>';
+        $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td></tr>';
     }
     if ($pl[$n]) {
         $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'<span>'.substr($out2,$nm+1);
@@ -815,9 +825,8 @@ return $out;
 
 // МАТЕРИАЛЫ. Вариант 7. Возвращает отформатированную строку с наименованием материала (основная часть + дополнение). Цены. &#128722 &#128465
 function fmtr7($n=0, $f='',$nm='',$nm2='',$nm1='') {
-global $mtrt, $pl;
+global $mtrt, $pl, $pb_page;
 $out=''; $m=$mtrt; $new=''; $fs9='';
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
     $name = $nm ? $nm : $m[$n][1];
@@ -835,7 +844,13 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
         if ($tara=='[0 ,,,,,,,,0,0,0,0]' || $tara=='[0,,,,,,,,0,0,0,0]') $tara='none';
         $name=str_replace('%','',$name); if ($nm2==' ') $nm2=''; $nm2 = $nm2 ? $nm2 : $m[$n][2]; if ($nm2==' ') $nm2='';
         if ($tara=='none' || $m[$n][16]=='0') { $out.='<td></td></tr>'; }
-        else { $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>'; }
+        else {
+          if (1==1 || $pb_page==226 || $pb_page==5001) {
+            $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="f_newRal('.$n.',\''.$nm1.$name.'\',\''.($nm2?$nm2:$m[$n][2]).'\')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
+          } else {
+            $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="ym(988617,\'reachGoal\',\'ClickOrd\');f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
+          }
+        }
     }
     if ($pl[$n]) {
         $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span>'.substr($out,$nm+1);
@@ -850,9 +865,8 @@ return $out;
 }
 // МАТЕРИАЛЫ. Вариант 8. Возвращает отформатированную строку с наименованием материала (основная часть + дополнение). Цены. &#128722
 function fmtr8($n=0, $f='',$nm='',$nm2='',$nm1='') {
-global $mtrt, $pl;
+global $mtrt, $pl, $pb_page;
 $out=''; $out1=''; $out2=''; $m=$mtrt; $new=''; $fs9='';
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 /* if($n==21 || $n==30 || $n==31 || $n==38 || $n==40 || $n==45 || $n==46 || $n==47 || $n==48 || $n==50 || $n==52 || $n==60 || $n==64 || $n==73 || $n==128 || $n==129 || $n==164) $new='<div style="float:right;padding:2px;font:bold 12px arial;color:#f00000">new!</div>'; */
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
@@ -871,9 +885,15 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
         if ($tara=='[0 ,,,,,,,,0,0,0,0]' || $tara=='[0,,,,,,,,0,0,0,0]') $tara='none';
         $name=str_replace('%','',$name); if ($nm2==' ') $nm2=''; $nm2 = $nm2 ? $nm2 : $m[$n][2]; if ($nm2==' ') $nm2='';
         if ($tara=='none' || $m[$n][16]=='0') { $out2.='<td rowspan="2"></td></tr>'; }
-        else { $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>'; }
+        else {
+          if (1==1 || $pb_page==226 || $pb_page==5001) {
+            $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial; color:#008000" onclick="f_newRal('.$n.',\''.$nm1.$name.'\',\''.($nm2?$nm2:$m[$n][2]).'\')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
+          } else {
+            $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial; color:#008000" onclick="ym(988617,\'reachGoal\',\'ClickOrd\');f_b_tara('.$n.',-1,\''.$nm1.$name.'\',\''.($nm2?$nm2:'').'\','.$tara.')" title="Купить '.$nm1.$name.'"><div>'.$n.'</div></td></tr>';
+          }
+        }
         $lnk=' onclick="if($.qS('."'#idtmdl_".$n." a'".'))window.location.href=$.qS('."'#idtmdl_".$n." a'".').href"';
-        $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td>';
+        $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td></tr>';
     }
     if ($pl[$n]) {
         $nm=strpos($out2,'%'); if ($nm>0) $out2=substr($out2,0,$nm).'<span>'.substr($out2,$nm+1);
@@ -982,7 +1002,7 @@ if ($n>9 && $pkr[$n]) {
       else $out.=$pdwnl[$n].'Скачать инструкцию - '.str_replace('%','',$pkr[$n][1]).'">Инструкция</'.'a>';
     } //else $out.='<div style="height:22px;"></div>';
     $out.=$tdt3;
-    $out.= ($plc[$n] && $n!=27 && $n!=57 && $n!=59 && $n!=61 && ($n<100 || $n==251 || $n==255)) ? ('<!--noindex-->'.$plc[$n].'ЦЕНА - расчет</'.'a><!--/noindex-->') : '';
+    $out.= ($plc[$n] && $n!=27 && $n!=57 && $n!=59 && $n!=61 && ($n<100 || $n==171 || $n==172 || $n==173 || $n==174 || $n==251 || $n==255)) ? ('<!--noindex-->'.$plc[$n].'ЦЕНА - расчет</'.'a><!--/noindex-->') : '';
     $out.=$tdt4;
   if ($pb_page==1018) {
     if ($plt[$n]/* && $n!=43 && $n!=71 && $n!=73 && $n!=87 && !$pdwnl[$n]*/) {
@@ -1073,7 +1093,6 @@ return $out;
 function fmtr1e($n=0, $f='',$nm='',$nm2='', $id=0) {
 global $mtr, $pl2; if($id<11) $id=$n;
 $out=''; $m=$mtr; $new=''; $fs9='';
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 /* if($n==21 || $n==30 || $n==31 || $n==38 || $n==40 || $n==45 || $n==46 || $n==47 || $n==48 || $n==50 || $n==52 || $n==60 || $n==64 || $n==73 || $n==128 || $n==129 || $n==164) $new='<div style="float:right;padding:2px;font:bold 12px arial;color:#f00000">new!</div>'; */
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
@@ -1083,7 +1102,7 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if ($m[$n]!=false){
         $out='<tr><td class="tmdl">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.(($pl2[$n]) ? ($pl2[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
         $out.='<td>'.$m[$n][3].'</td><td>'.$m[$n][4].'</td><td>'.$m[$n][5].'</td><td>'.$m[$n][6].'</td><td>'.$m[$n][7].'</td><td>'.$m[$n][8].'</td>';
-        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out.='<td></td></tr>'; // $out.='<td class="fbuy" style="font:bold 14px arial; color:#008000" onclick="f_b('.$n.',\''.$name."</span><br><span class=\'fwn fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
     }
     if ($pl2[$n]) {
         $nm=strpos($out,'%'); if ($nm>0) $out=substr($out,0,$nm).'<span>'.substr($out,$nm+1);
@@ -1101,7 +1120,6 @@ return $out;
 function fmtr4e($n=0, $f='',$nm='',$nm2='', $id=0) {
 global $mtr, $pl2; if($id<11) $id=$n;
 $m=$mtr; $new=''; $fs9='';
-$gtagord="gtag('event', 'click', {'event_category': 'button-order'});";
 /* if($n==21 || $n==30 || $n==31 || $n==38 || $n==40 || $n==45 || $n==46 || $n==47 || $n==48 || $n==50 || $n==52 || $n==60 || $n==64 || $n==73 || $n==128 || $n==129 || $n==164) $new='<div style="float:right;padding:2px;font:bold 12px arial;color:#f00000">new!</div>'; */
 if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if (!$f) $f=$m[$n][0]; // Номер пункта
@@ -1109,7 +1127,7 @@ if ($n!=59 && $n!=121 && $m[$n]!=false) { // 59 - Г1, 121 - Элакор-ДА
     if ($n==163){$fs9=' style="font-size:11px;"';}
     if ($m[$n]!=false){
         $out2='<tr><td class="tmdl" id="idtmdl_'.$n.'" colspan="6" style="cursor:pointer;padding-top:2px;line-height:15px" onclick="if($.qS('."'a'".',this))window.location.href=$.qS('."'a'".',this).href">'.$new.'<span style="font-weight:normal;font-size:12px">'.$f.'</span> '.(($pl2[$n]) ? ($pl2[$n].$name.'</'.'a>') : $name).' <span'.$fs9.'>'.($nm2 ? $nm2 : $m[$n][2]).'</span></td>';
-        $name=str_replace('%','',$name); $out2.='<td rowspan="2"></td></tr>'; // $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="'.$gtagord.'f_b('.$n.',\''.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
+        $name=str_replace('%','',$name); $out2.='<td rowspan="2"></td></tr>'; // $out2.='<td class="fbuy" rowspan="2" style="font:bold 14px arial" onclick="f_b('.$n.',\''.$name."</span><br><span class=\'fwb fs12\'>".($nm2 ? $nm2 : $m[$n][2]).'\')" title="Купить '.$name.'"></td></tr>';
         $lnk=' onclick="if($.qS('."'#idtmdl_".$n." a'".'))window.location.href=$.qS('."'#idtmdl_".$n." a'".').href"';
         $out2.='<tr><td'.$lnk.'>'.$m[$n][3].'</td><td'.$lnk.'>'.$m[$n][4].'</td><td'.$lnk.'>'.$m[$n][5].'</td><td'.$lnk.'>'.$m[$n][6].'</td><td'.$lnk.'>'.$m[$n][7].'</td><td'.$lnk.'>'.$m[$n][8].'</td>';
     }

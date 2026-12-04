@@ -1,5 +1,5 @@
 <h1 class="calcH1">Антистатическое покрытие</h1>
-<div class="dCalcH1">5.14.</div><div class="px5"></div>
+<div class="dCalcH1">6.14.</div><div class="px5"></div>
 
 <div style="float:left;">
 <p class="fwb fs13 c2">Антистатическое покрытие Электрорассеивающее Полиуретановое.</p>
@@ -12,6 +12,7 @@
 <a class="pdf1" href="/instructions/antistat-er-pu-pokr.pdf?<?php print filemtime($pb_root.'instructions/antistat-er-pu-pokr.pdf'); ?>" title="Электрорассеивающее Окрасочное покрытие Полиуретановое" target="_blank" rel="nofollow">Инструкция</a>
 <div class="px0"></div></div><!--/noindex-->
 <div class="px0"></div>
+<p><!--noindex--><l3 id="201" rel="nofollow">Сертифицировано</l3><!--/noindex--> для предприятий фармацевтической и пищевой промышленности.</p>
 {*text5_8*}
 <div class="px10"></div>
 
@@ -37,7 +38,7 @@ $sfs=array('Нанесение Эмали', 'Элакор-ПУ Люкс Эмал
 <p>Описание используемых материалов:</p>
 <ul>
 <li class="mt5">Элакор-ПУ Грунт-П – <l2 id="20">Полиуретановая порозаполняющая грунтовка</l2>, однокомпонентная влагоотверждаемая.</li>
-<li class="mt5">Элакор-ПУ Люкс Эмаль АСТ-7 - <?php print '<a href="https://teohim.ru/downloads/elakor-pu-ljuks-emal-ast-7.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-ast-7.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';?>Антистатическая краска</a>, электропроводящая, двухкомпонентная.</li>
+<li class="mt5">Элакор-ПУ Люкс Эмаль АСТ-7 - <?php print '<a href="https://teohim.ru/downloads/elakor-pu-ljuks-emal-ast-7.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-ast-7.pdf').'" target="_blank">';?>Антистатическая краска</a>, электропроводящая, двухкомпонентная.</li>
 </ul>
 <div class="px10b"></div>
 <div class="px5"></div>

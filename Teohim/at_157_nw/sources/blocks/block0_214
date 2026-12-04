@@ -1,10 +1,10 @@
 <h1>Полимерный МДИ</h1>
 <div class="px5"></div>
-<p class="fwb"><strong>Полиизоцианат WANNATE PM-200</strong>. Производитель: Wanhua Chemical, Китай.</p>
+<p class="fwb"><strong>Полиизоцианат DESMODUR 44V20L</strong>. Производитель: Covestro Polymers, Китай.</p>
 
 <div class="fleft">
 <p>Упаковка – металлические бочки по 250кг.</p>
-<p class="fwb"><strong>Цена полиизоцианата WANNATE PM-200</strong> на: <span id="datePrice">&nbsp;</span>.</p>
+<p class="fwb"><strong>Цена полиизоцианата DESMODUR 44V20L</strong> на: <span id="datePrice">&nbsp;</span>.</p>
 </div>
 {*text5_30*}
 <div class="px5"></div>
@@ -16,25 +16,25 @@
    </tr>
    <tr>
       <td class="tdl"><span>от 1 бочки (250кг)</span></td>
-      <td><span>375 руб.</span></td>
-      <td>93 750 руб.</td>
+      <td><span>270 руб.</span></td>
+      <td>67 500 руб.</td>
    </tr>
    <tr>
       <td class="tdl"><span>от 5 бочек (1250кг)</span></td>
-      <td><span>370 руб.</span></td>
-      <td>92 500 руб.</td>
+      <td><span>265 руб.</span></td>
+      <td>66 250 руб.</td>
    </tr>
    <tr>
       <td class="tdl"><span>от 10 бочек (2500кг)</span></td>
-      <td><span>365 руб.</span></td>
-      <td>91 250 руб.</td>
+      <td><span>260 руб.</span></td>
+      <td>65 000 руб.</td>
    </tr>
 </table>
 <p class="ml10 mt5 fs11">Цена указана с учетом НДС и тары.</p>
 <p class="fwb">Внешний вид бочек, этикетки, номер партии (Lot №).</p>
 <div class="px10"></div>
 
-<img class="pb_ismall" src="/img/mdi23-1.jpg" onclick="$.zoomImg(this,'/img/mdi23-1.jpg',200,25,1280,960,'Полимерный МДИ этикетка',-25,1,0,1);" title="Полимерный МДИ этикетка" alt="Полимерный МДИ этикетка" />
+<img class="pb_ismall" src="/img/mdi25-1s.jpg" onclick="$.zoomImg(this,'/img/mdi25-1.jpg',200,25,960,1280,'Полимерный МДИ этикетка',-25,1,0,1);" title="Полимерный МДИ этикетка" alt="Полимерный МДИ этикетка" />
 <img class="pb_ismall" src="/img/mdi23-2.jpg" onclick="$.zoomImg(this,'/img/mdi23-2.jpg',200,25,1600,1200,'Полимерный МДИ бочки',-25,1,0,1);" title="Полимерный МДИ бочки" alt="Полимерный МДИ бочки" />
 <img class="pb_ismall" src="/img/mdi23-3_s.jpg" onclick="$.zoomImg(this,'/img/mdi23-3.jpg',200,25,960,1280,'Полимерный МДИ партия',-25,1,0,1);" title="Полимерный МДИ партия" alt="Полимерный МДИ партия" style="margin:0;" />
 <div class="px10"></div>
@@ -60,11 +60,11 @@
 Транспортировка, использование, хранение, утилизация – по установленным законодательством РФ нормативам.</p>
 <p>При поставке предоставляются все необходимые документы и сертификаты.</p>
 
-<div id="dateDoc">16окт24</div>
+<div id="dateDoc">03июн25</div>
 
 
 <div class="pb_hidden">
-  <img src="/img/mdi1.jpg" alt="">
-  <img src="/img/mdi2.jpg" alt="">
-  <img src="/img/mdi3.jpg" alt="">
+  <img src="/img/mdi25-1.jpg" alt="">
+  <img src="/img/mdi23-2.jpg" alt="">
+  <img src="/img/mdi23-3.jpg" alt="">
 </div>

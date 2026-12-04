@@ -1,37 +1,47 @@
 <h1>Пищевой грунт</h1>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=201;
+fmtr_micro($ndx_mtr); ?>
+</div>
+
+<?php 
+fmtr_links(array(1107), array('Все %полиуретановые грунты%'));
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[201][0] ?></span> Элакор-ПУ Грунт «Эко» – Пищевой грунт цена</p>
-<?php print fmtr2(201); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(201,'<?php print str_replace('%','',$mtr[201][1]); ?>')">Купить Пищевой грунт</div>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_15*}
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "Пищевой грунт");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>Металлическая тара:<br>10, 20кг
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>1кг – цена <?php print fc50(201,1,150); ?>р.</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Пищевой Грунт', 'Пищевой Грунт', 876, 876);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/eko-grunt_s.jpg" style="width:80px;height:80px;" onclick="$.zoomImg(this,'/img/bottles/eko-grunt.jpg',200,25,800,1000,'Пищевой Грун',-25);" title="Пищевой Грун" alt="Пищевой Грун"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
-{*text5_4*}
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
 <div class="px10b"></div>
-<div class="px2"></div>
-<p class="fwb fs13 tar">Все <l1 id="107">полиуретановые грунты</l1></p>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Пищевой грунт');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
+{*text5_4*}
 <div class="px12"></div>
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -251,6 +261,7 @@
 
 <div id="dateDoc">21сен23</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/eko-grunt.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Пищевой Грунт', 'Пищевой Грунт');
+?>

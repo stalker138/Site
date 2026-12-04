@@ -199,7 +199,7 @@
 </div>
 <div class="px5"></div>
 <p class="fleft fs11">Количество материалов округлено до тарного места.</p>
-<div class="fright mt7"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ рассчитанные материалы&nbsp;&nbsp;" onclick="gtag('event', 'click', {'event_category': 'button-order'}); f_post(5);" style="height:25px; font-weight:bold; font-size:13px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
+<div class="fright mt7"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ рассчитанные материалы&nbsp;&nbsp;" onclick="f_post(5);" style="height:25px; font-weight:bold; font-size:13px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
 <div class="px15"></div>
 
 <div id=<?php print '"table1'.$cvi.'"'; ?> style="box-shadow:4px 4px 7px 0 #999999;">
@@ -248,5 +248,5 @@
 <!--noindex--><p><span>Более точный расчёт стоимости работ предоставляется после осмотра объекта</span>.</p>
 <p style="margin-top:3px">Транспортные и командировочные расходы НЕ включены.</p><!--/noindex-->
 </div>
-<div id=<?php print '"table2p'.$cvi.'"'; ?> style="display:none;float:right;margin-top:-30px;"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ работы «под ключ»&nbsp;&nbsp;" onclick="gtag('event', 'click', {'event_category': 'button-order'}); f_post(6);" style="height:25px; font-weight:bold; font-size:13px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
+<div id=<?php print '"table2p'.$cvi.'"'; ?> style="display:none;float:right;margin-top:-30px;"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ работы «под ключ»&nbsp;&nbsp;" onclick="f_post(6);" style="height:25px; font-weight:bold; font-size:13px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
 <div class="px5"></div>

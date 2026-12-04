@@ -8,6 +8,8 @@
 <p>Глубина пропитки бетона 2-3мм, шероховатость около 0,5мм.<br>
 Шероховатость поверхности можно менять (зависит от фракции кварца).<br>
 Внешний вид – шлифованный лакированный бетон - <l1 id="313" class="tmpaph" rel="nofollow">как выглядит - ФОТО</l1>.</p>
+<div class="px0"></div>
+<p><!--noindex--><l3 id="201" rel="nofollow">Сертифицировано</l3><!--/noindex--> для предприятий фармацевтической и пищевой промышленности.</p>
 <div class="px10b"></div><div class="px10"></div>
 
 <?php
@@ -38,6 +40,6 @@ $snp=array('Нанесение<br>антискользящего слоя', 'Э�
 
 <p>Описание применяемых материалов.</p>
 <ul>
-<li class="mt5">Элакор-ПУ Грунт-П - <a class="" href="https://teohim.ru/downloads/elakor-pu-grunt-p.pdf?<?php echo filemtime($pb_root.'downloads/elakor-pu-grunt-p.pdf'); ?>" onclick="gtag('event', 'click', {'event_category': 'button-materials'});" target="_blank">порозаполняющий грунт полиуретановый</a> - однокомпонентный влагоотверждаемый.</li>
+<li class="mt5">Элакор-ПУ Грунт-П - <a class="" href="https://teohim.ru/downloads/elakor-pu-grunt-p.pdf?<?php echo filemtime($pb_root.'downloads/elakor-pu-grunt-p.pdf'); ?>" target="_blank">порозаполняющий грунт полиуретановый</a> - однокомпонентный влагоотверждаемый.</li>
 <li class="mt5">Элакор-ПУ Лак-60 – <l2 id="5">полиуретановый лак для бетона</l2> - однокомпонентный.</li>
 </ul>

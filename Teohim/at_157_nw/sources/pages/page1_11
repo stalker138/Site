@@ -7,6 +7,7 @@
 .phtd1 { cursor:pointer; text-align:center; background:#eeeeee url(/img/css/i.png) center no-repeat; } .phtd1 { background-size:16px 16px; }
 .phtd1:hover { background-color:#ffcc6c; }
 .prtd1 { text-align:right; }
+.tsrt .tdl div { float:left; width:35px; }
 @media screen and (max-width:570px) { .divh3 span, .divh4 .span { visibility:hidden; } }
 @media screen and (max-width:630px) { .px10n { display:block; } .divh3 { font-size:13px; } }
 @media screen and (max-width:499px) { #id_oc_all { margin-top:-5px; } }

@@ -60,7 +60,7 @@
 
 <?php if ($np) { ?>
 
-<?php if ($pb_page==2221 || $pb_page==5004) { ?>
+<?php if ($pb_page==2221 || $pb_page==2229 || $pb_page==5004) { ?>
 </tbody></table>
 <div id="dscr2">
 <table class="table2"><tbody>
@@ -106,8 +106,44 @@
 <?php } else { ?>
 
 <?php if ($sh) { ?><table class="table2"><tbody><?php } ?>
+<?php if ($pb_page==2222 || $pb_page==2228) { ?>
 <tr>
-<td class="tdleft" id="id_td_gk" style="max-width:155px;" <?php if (count($snp)==3) { if($pb_page==2223 || $pb_page==2231 || $pb_page==2232) print 'rowspan="'.(($pb_page==2231)?'3':'3').'"'; else print 'rowspan="2"'; } ?>><div><?php print $snp[0]; ?></div></td>
+<td class="tdleft" id="id_td_gk" style="max-width:155px;" rowspan="3"><div><?php print $snp[0]; ?></div></td>
+<td class="tdmat"><?php print $snp[1] ?></td>
+<td class="o_tr50" id="o_rnp">0,00</td>
+<td class="o_tr" id="o_cnp">0,00</td>
+<td class="o_t" id="o_knp" style="width:70px;">0,00</td>
+<td class="o_t" id="o_mnp" style="width:55px;">0,00</td>
+<td style="width:100px" class="o_t100" id="o_snp">0,00</td>
+</tr>
+<tr id="id_tr_2222k">
+<td class="tdmat" id="o_nnk"><?php print 'Кварц окатанный 0,1-0,4мм'; ?></td>
+<td class="o_tr50" id="o_rnk">0,00</td>
+<td class="o_tr" id="o_cnk">0,00</td>
+<td class="o_t" id="o_knk" style="width:70px;">0,00</td>
+<td class="o_t" id="o_mnk" style="width:55px;">0,00</td>
+<td class="o_t100" id="o_snk" style="width:100px">0,00</td>
+</tr>
+<tr id="id_tr_2222k2">
+<td class="tdmat" id="o_nnk2"><?php print 'Кварц окатанный 0,3-0,6мм'; ?></td>
+<td class="o_tr50" id="o_rnk2">0,00</td>
+<td class="o_tr" id="o_cnk2">0,00</td>
+<td class="o_t" id="o_knk2" style="width:70px;">0,00</td>
+<td class="o_t" id="o_mnk2" style="width:55px;">0,00</td>
+<td class="o_t100" id="o_snk2" style="width:100px">0,00</td>
+</tr>
+<tr id="id_tr_2222z">
+<td class="tdleft" style="max-width:155px"><div>Запаковка</div></td>
+<td class="tdmat"><?php print 'Элакор-ПУ Налив.пол Промышленный'; ?></td>
+<td class="o_tr50" id="o_rnpz"></td>
+<td class="o_tr" id="o_cnpz"></td>
+<td class="o_t" id="o_knpz" style="width:70px;"></td>
+<td class="o_t" id="o_mnpz" style="width:55px;"></td>
+<td class="o_t100" id="o_snpz" style="width:100px"></td>
+</tr>
+<?php } else { ?>
+<tr>
+<td class="tdleft" id="id_td_gk" style="max-width:155px;" <?php if (count($snp)==3) { if($pb_page==2223 || $pb_page==2230 || $pb_page==2231 || $pb_page==2232) print 'rowspan="'.(($pb_page==2231)?'4':'3').'"'; else print 'rowspan="'.(($pb_page==2231)?'3':'2').'"'; } ?>><div><?php print $snp[0]; ?></div></td>
 <td class="tdmat"><?php print $snp[1] ?></td>
 <td class="o_tr50" id="o_rnp">0,40</td>
 <td class="o_tr" id="o_cnp">196,00</td>
@@ -123,7 +159,16 @@
 <td class="o_t" id="o_mgk" style="width:55px;">144,00</td>
 <td style="width:100px" class="o_t100" id="o_sgk">144000,00</td>
 </tr>
-<?php } if (count($snp)==3 && ($pb_page==2231 || $pb_page==2232)) { ?>
+<?php } if (count($snp)==3 && ($pb_page==2230 || $pb_page==2231 || $pb_page==2232)) {
+if ($pb_page==2231) { ?><tr id="id_tr_2231">
+<td class="tdmat">Разбавитель К</td>
+<td class="o_tr50" id="o_rgk">0,04</td>
+<td class="o_tr" id="o_cgk">100,00</td>
+<td class="o_t" id="o_kgk" style="width:70px;">800,00</td>
+<td class="o_t" id="o_mgk" style="width:55px;">144,00</td>
+<td style="width:100px" class="o_t100" id="o_sgk">144000,00</td>
+</tr>
+<?php } ?>
 <tr id="id_tr_gk2" class="bg3">
 <td class="tdmat"><?php print 'Кварц окатанный 0,1-0,4мм'; ?></td>
 <td class="o_tr50" id="o_rsk">0,6</td>
@@ -142,9 +187,10 @@
 <td class="o_t100" id="o_snk" style="width:100px">15000,00</td>
 </tr>
 <?php } ?>
+<?php } ?>
 <?php if ($sh /* && $pb_page!=2234 */ && $pb_page!=2206 && $pb_page!=2235 && $pb_page!=2238) { ?></tbody></table><?php } ?>
 
-<?php } /* if ($pb_page==2221 || $pb_page==5004) */ ?>
+<?php } /* if ($pb_page==2221 || $pb_page==2229 || $pb_page==5004) */ ?>
 
 <?php }
 if ($ml) { ?>
@@ -247,7 +293,7 @@ if ($ml) { ?>
 </div>
 <div class="px5"></div>
 <!--<p class="fleft fs11">Количество материалов округлено до тарного места.</p>-->
-<div class="fright mt7"><input type="button" value="&nbsp;&nbsp;КУПИТЬ рассчитанные Материалы&nbsp;&nbsp;" onclick="gtag('event', 'click', {'event_category': 'button-order'}); f_post(5);" style="cursor:pointer; height:25px; font-weight:bold; font-size:13px; letter-spacing:1px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
+<div class="fright mt7"><input type="button" value="&nbsp;&nbsp;КУПИТЬ рассчитанные Материалы&nbsp;&nbsp;" onclick="f_post(5);" style="cursor:pointer; height:25px; font-weight:bold; font-size:13px; letter-spacing:1px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
 <div class="px15"></div>
 
 <div id="table1" style="display:none;box-shadow:4px 4px 7px 0 #999999;">
@@ -293,8 +339,8 @@ if ($ml) { ?>
 </tbody>
 </table></div>
 <div class="px5"></div>
-<!--noindex--><p><span>Более точный расчёт стоимости работ предоставляется после осмотра объекта</span>.</p>
-<p style="margin-top:3px">Транспортные и командировочные расходы НЕ включены.</p><!--/noindex-->
+<div id="table2p" style="float:right;margin-top:10px;"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ Работы + Материалы&nbsp;&nbsp;" onclick="f_post(6);" style="cursor:pointer; height:25px; font-weight:bold; font-size:13px; letter-spacing:1px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
+<!--noindex--><div class="fleft"><p><span>Более точный расчёт стоимости работ предоставляется после осмотра объекта</span>.</p>
+<p style="margin-top:3px">Транспортные и командировочные расходы НЕ включены.</p></div><!--/noindex-->
 </div>
-<div id="table2p" style="float:right;margin-top:-30px;"><input type="button" value="&nbsp;&nbsp;ЗАКАЗАТЬ Работы + Материалы&nbsp;&nbsp;" onclick="gtag('event', 'click', {'event_category': 'button-order'}); f_post(6);" style="cursor:pointer; height:25px; font-weight:bold; font-size:13px; letter-spacing:1px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
 <div class="px5"></div>

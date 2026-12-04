@@ -5,8 +5,8 @@
 <div class="px0"></div>
 
 <div class="fleft">
-<p><span>Телефон 1:</span> <a class="consult" href="tel:+79162250224" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">8-916-225-02-24</a> - <span>Контактное лицо:</span> Кондратьев Олег</p>
-<p><span>Телефон 2:</span> <a class="consult" href="tel:+79167784933" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">8-916-778-49-33</a> - <span>Контактное лицо:</span> Юрий Пинясов</p>
+<p><span>Телефон 1:</span> <a class="consult" href="tel:+79162250224">8-916-225-02-24</a> - <span>Контактное лицо:</span> Кондратьев Олег</p>
+<p><span>Телефон 2:</span> <a class="consult" href="tel:+79167784933">8-916-778-49-33</a> - <span>Контактное лицо:</span> Юрий Пинясов</p>
 </div>
 <p class="fright">&nbsp;<br><span>Время работы:</span> будни с 9<sup>00</sup> до 17<sup>00</sup></p>
 

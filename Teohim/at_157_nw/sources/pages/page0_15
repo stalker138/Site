@@ -1,4 +1,4 @@
-{*text0_35*}
+<?php if ($pb_page==226 || $pb_page==5001) { ?>{*text0_36*}<?php } else { ?>{*text0_36*}<?php } ?>
   <div class="px10b noprint"></div></section></div>
   <div class="dsfooter"><?php if ($pb_page_index>2 || ($pb_page>200 && $pb_page<220 && $pb_page!=202) || ($pb_page_index==1 && $pb_page!=1023) || ($pb_page_index==2 && ($pb_page<2201 || $pb_page>2300))) {
 if (1==2 && $pb_page!=1001 && $pb_page!=1002 && $pb_page!=1003 && $pb_page!=1004 && $pb_page!=1014 && $pb_page!=1015 && $pb_page!=1021 && ($pb_page<3151 || $pb_page>3350)) { ?><a class="aprint" href="javascript:void(f_print())">Версия для печати</a><?php } } ?></div>
@@ -7,7 +7,7 @@ if (1==2 && $pb_page!=1001 && $pb_page!=1002 && $pb_page!=1003 && $pb_page!=1004
     <div id="dh_main">
       <div id="dh_teohim"></div>
       <div id="dh_slogan">Российский производитель <span class="upper fwn">промышленных полов</span><div id="dh_year"><div class="px3"></div>с 1996г</div></div>
-      <div id="dh_tel" style="letter-spacing:1px;"><div class="callback mr5" style="float:right;margin-top:-1px; font-family:tahoma;font-weight:normal;font-size:15px;">обратный звонок</div>Москва: <a class="consult" href="tel:+74952212252" style="font-family:arial;font-size:14px;color:#ffffff;letter-spacing:0;" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">+7 495 221 22 52</a> &nbsp; &nbsp; Россия: <a class="consult" href="tel:88001005010" style="font-family:arial;font-size:14px;color:#ffffff;letter-spacing:0;" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">8 800 100 50 10</a> </div>
+      <div id="dh_tel" style="letter-spacing:1px;"><div class="callback mr5" style="float:right;margin-top:-1px; font-family:tahoma;font-weight:normal;font-size:15px;">обратный звонок</div>Москва: <a class="consult" href="tel:+74952212252" style="font-family:arial;font-size:14px;color:#ffffff;letter-spacing:0;">+7 495 221 22 52</a> &nbsp; &nbsp; Россия: <a class="consult" href="tel:88001005010" style="font-family:arial;font-size:14px;color:#ffffff;letter-spacing:0;">8 800 100 50 10</a> </div>
       <l0 id="210" id="dh_pred" style="width:360px;top:37px;letter-spacing:1px;font-size:14px;"><span style="letter-spacing:1px;">Представительства</span> в России, за рубежом</l0>
     </div>
     <div id="dh_menu">
@@ -36,9 +36,8 @@ if (1==2 && $pb_page!=1001 && $pb_page!=1002 && $pb_page!=1003 && $pb_page!=1004
 <div id="dfooter"><footer>
   <div id="dc_footer">
     <l1 id="1" id="df_teohim"></l1>
-    <div id="df_tels">Многоканальный тел. в Москве:<div class="px0"></div><span><a class="consult" href="tel:+74952212252" style="color:#ffffff" 
- onclick="gtag('event', 'click', {'event_category': 'button-phone'});">+7 495 221 2252</a></span>
-      <div id="pxf1"></div>Звонок по России бесплатный:<div class="px0"></div><span style="font-size:24px"><a class="consult" href="tel:88001005010" style="color:#ffffff" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">8 800 100 50 10</a></span>
+    <div id="df_tels">Многоканальный тел. в Москве:<div class="px0"></div><span><a class="consult" href="tel:+74952212252" style="color:#ffffff">+7 495 221 2252</a></span>
+      <div id="pxf1"></div>Звонок по России бесплатный:<div class="px0"></div><span style="font-size:24px"><a class="consult" href="tel:88001005010" style="color:#ffffff">8 800 100 50 10</a></span>
       <div class="px0"></div>пн-пт<div class="fright" style="margin:0 8px 0 0">9:00-18:00</div>
     </div>
     <div id="df_address">ООО «ТэоХим», 107023, г. Москва, ул. Суворовская д.10, оф.15.</div>
@@ -58,8 +57,8 @@ if (1==2 && $pb_page!=1001 && $pb_page!=1002 && $pb_page!=1003 && $pb_page!=1004
       <li><l1 id="152">Добавки для бетона</l1></li>
     </ul>
     <!--noindex-->
-<!--div id="df_pred"><span>Ищем представителей в городах:</span><br>Астрахань, Курган, Пермь.<br>Звоните <a class="consult" href="tel:88001005010" style="color:#ffffff" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">8-800-100-50-10</a>, Дмитрий.</div-->
-    <l1 id="31" id="df_copyright">© ООО «ТэоХим» 2003-2024<br>ВСЕ ПРАВА ЗАЩИЩЕНЫ</l1>
+<!--div id="df_pred"><span>Ищем представителей в городах:</span><br>Астрахань, Курган, Пермь.<br>Звоните <a class="consult" href="tel:88001005010" style="color:#ffffff">8-800-100-50-10</a>, Дмитрий.</div-->
+    <l1 id="31" id="df_copyright">© ООО «ТэоХим» 2003-2025<br>ВСЕ ПРАВА ЗАЩИЩЕНЫ</l1>
     <!--/noindex-->
     <div id="df_menu">
       <l0 id="201"<?php if ($pb_page==201) print $st_current; ?>>О компании</l0>
@@ -73,6 +72,7 @@ if (1==2 && $pb_page!=1001 && $pb_page!=1002 && $pb_page!=1003 && $pb_page!=1004
       <l0 id="210">Представительства</l0>
       <l0 id="202"<?php if ($pb_page>201 && $pb_page<207) print $st_current; ?>>Контакты</l0>
     </div>
-    <?php if($pb_page==1001) { ?><a id="df_designed" href="https://www.glazov.me/" target="_blank">Дизайн сайта: www.glazov.me</a><?php } ?>
+    <l0 id="230" id="df_privpol">Политика конфиденциальности</l0>
+    <?php if($pb_page==1001) { ?><a id="df_designed" href="https://www.glazov.me/" style="top:125px;right:20px" target="_blank">Дизайн сайта: www.glazov.me</a><?php } ?>
   </div>
 </footer></div>

@@ -1,25 +1,47 @@
 <h1>Колеровочная паста</h1>
 <div class="px5"></div>
-<p><strong>Колеровочная паста</strong> - пигментная паста для окрашивания растворных и безрастворных полиуретановых материалов.</p>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=111;
+fmtr_micro($ndx_mtr); ?>
+<p itemprop="description"><strong>Колеровочная паста</strong> - пигментная паста для окрашивания растворных и безрастворных полиуретановых материалов.</p>
+</div>
 <div class="px10b"></div>
+<div class="px10"></div>
 
-<div class="dmtrl">
-<p><span class="fwn"><?php print $mtr[111][0] ?></span> <strong>Колеровочная паста цена</strong> (базовая)</p>
-<?php print fmtr2(111); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(111,'<?php print str_replace('%','',$mtr[111][1]); ?>')">Купить Колеровочную Пасту</div>
-<div class="px0"></div>
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="px15"></div>
- {*text5_4*}
- <div class="px0"></div>
-</div>
-<div class="px5"></div>
+<div class="matf2 mat_single">
+<div class="mat_m_hidden">&nbsp;</div>
+<?php 
+//fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Колеровочная паста', 'Колеровочная паста', 766, 714);
+?>
 
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 <p><strong>Цена колеровочной пасты</strong> зависит от цвета - необходимо уточнять по телефону.</p>
+</div>
+
 <div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Колеровочную Пасту');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
+{*text5_4*}
+<div class="px12"></div>
 
 <p><strong>Колеровочные пасты</strong> Элакор одновременно выполняют функции пигментной пасты, то есть, при добавлении в полиуретановый лак, обеспечивают как определенный цвет, так и укрывистость.</p>
 <p><strong>Пигментные пасты</strong> Элакор применяются для окрашивания полиуретановых лаков.<br>
@@ -51,3 +73,9 @@
 <p><span>Гарантийный срок хранения</span> при t от –35 °С до +25 °С в полипропиленовой таре - 8 мес, в металлической таре - 12 мес.</p>
 
 <div id="dateDoc">13сен23</div>
+
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Колеровочная паста', 'Колеровочная паста');
+?>
+

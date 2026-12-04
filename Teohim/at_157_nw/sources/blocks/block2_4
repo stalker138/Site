@@ -1,40 +1,48 @@
 <h1>Краска для асфальта</h1>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=19;
+fmtr_micro($ndx_mtr); ?>
+</div>
+
+<?php 
+fmtr_links(array(1108), array('Все %полиуретановые краски и эмали%'));
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
- <p class="mt0 fwb"><span class="fwn"><?php print $mtr[19][0] ?></span> Элакор-ПУ Эмаль-2К - <strong>краска для асфальта - цена</strong></p>
- <?php print fmtr2(19); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(19,'<?php print str_replace('%','',$mtr[19][1]); ?>')">Купить краску для асфальта</div>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_5*}
-<div class="px0"></div>
-<p class="fwb fs13 tal">Все <l1 id="108">полиуретановые краски и эмали</l1></p>
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, '', 'краска для асфальта');
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px10n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:170px">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fwb" colspan="2">Фасовка:<div class="px5"></div></td></tr>
-<tr><td>Компонент «А»</td><td>20кг</td></tr>
-<tr><td>Компонент «Б»</td><td>4кг</td></tr>
-<tr><td class="fwb">Итого комплект</td><td class="fwb">24кг</td></tr>
-<tr><td colspan="2"><div class="px5"></div><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="2">1 + 0,2 = 1,2кг – цена <?php print fc50(19,1.2,150); ?>р.</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Краска для асфальта', 'Краска для асфальта', 842, 842);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/kraska-asfalta_s.jpg" style="width:105px;height:105px;" onclick="$.zoomImg(this,'/img/bottles/kraska-asfalta.jpg',200,25,800,800,'Краска для асфальта',-25);" title="Краска для асфальта" alt="Краска для асфальта"/>
-<div class="plus01"></div>
 </div>
-<div class="px10"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить краску для асфальта');
+fmtr_descr($ndx_mtr, ' - краска для асфальта');
+?>
+</div>
 {*text5_4*}
-<div class="px5"></div>
-</div>
-<div class="px10"></div>
-{*text4_11*}
 <div class="px12"></div>
+
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -42,8 +50,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/kraska-asfalta.pdf?'.filemtime($pb_root.'downloads/kraska-asfalta.pdf').'" title="Элакор-ПУ Эмаль-2К - краска для асфальта. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
 <p><strong>Краска для асфальта</strong> Элакор-ПУ Эмаль-2К – цветная двухкомпонентная полиуретановая эмаль.</p>
 
 <p>В результате полимеризации образует прочную и эластичную пленку, обладающую хорошими физико-механическими свойствами и высокой химстойкостью.</p>
@@ -104,12 +110,7 @@
 <p><span>Внимание!</span> Если Вы используете не полный комплект, сначала тщательно перемешайте компонент «А», и только потом отлейте нужное количество. Для дозировки компонентов обязательно используйте весы.</p>
 
 <p class="fwb">Соотношение компонентов по массе указано на этикетке компонента «А».</p>
-<ul>
-<li>Для перемешивания использовать миксер для красок с частотой вращения 400-500 об/мин.</li>
-<li>Перемешать компонент «А» в течение 2-3 минут до однородного состояния.</li>
-<li>Не прерывая перемешивания постепенно влить компонент «Б».</li>
-<li>Тщательно перемешать до однородного состояния в течение 3-4 минут.</li>
-</ul>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-500об/мин. Перемешать компонент «А» в течение 2-3 мин. до однородного состояния. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.</p>
 
 <p><span>Готовый состав сразу вылить и распределить по поверхности.</span><br>
 Время работы с наливным полом на поверхности – не более 30мин</p>
@@ -253,11 +254,14 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">08сен23</div>
+<div id="dateDoc">17фев25</div>
 
 <div class="pb_hidden">
  <img src="/img/kraska_dlja_asfalta.jpg" title="" alt=""/>
  <img src="/img/kraska_po_asfaltu.jpg" title="" alt=""/>
  <img src="/img/jemal_dlja_asfalta.jpg" title="" alt=""/>
- <img src="/img/bottles/kraska-asfalta.jpg" alt="">
 </div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Краска для асфальта', 'Краска для асфальта');
+?>
+

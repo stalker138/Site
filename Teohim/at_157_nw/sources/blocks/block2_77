@@ -1,37 +1,51 @@
 <h1>Флюаты</h1>
 <div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=227;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" itemprop="description">
 <p class="fwb"><strong>Флюаты</strong> – флюатирующий состав для защиты бетонных поверхностей и других кальцийсодержащих минералов.</p>
+</div>
+</div>
+
+<?php 
+//fmtr_links();
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[227][0] ?></span> Элакор-МБ1 <strong>Флюат – цена</strong> КОНЦЕНТРАТ</p>
-<?php print fmtr2(227); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(227,'<?php print str_replace('%','',$mtr[227][1]); ?>')">Купить Флюат</div>
-<div class="px5"></div>
-<p>Гарантийный срок хранения в таре производителя – 3 года.</p>
-<p class="mt0">Хранить и транспортировать<br>при температуре от -50°С до +40°С.</p>
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "", "КОНЦЕНТРАТ");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>П/п канистры:<br>10, 30л.
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>1л – цена <?php print fc50(227,1,150); ?>р.</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Флюат', 'Флюат', 883, 883);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/fljuat_s.jpg" style="width:80px;height:80px;" onclick="$.zoomImg(this,'/img/bottles/fljuat.jpg',200,25,800,1000,'Флюат',-25);" title="Флюат" alt="Флюат"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Флюат');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
 {*text5_4*}
-<div class="px3"></div>
-</div>
 <div class="px12"></div>
+
+
 {*text4_12*}
 <div class="px7"></div>
 
@@ -131,6 +145,7 @@
 </div>
 <div id="dateDoc">21сен23</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/fljuat.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Флюат', 'Флюат');
+?>

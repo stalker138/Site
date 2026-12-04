@@ -1,23 +1,48 @@
 <h1>Тиксотропная добавка</h1>
-<div class="px15"></div>
-
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[119][0] ?></span> Элакор-ДТ - <strong>тиксотропная добавка - цена</strong>.</p>
-<?php print fmtr2(119); ?>
 <div class="px5"></div>
- <div id="idsal" style="float:left" onclick="f_b(119,'<?php print str_replace('%','',$mtr[119][1]); ?>')">Купить тиксотропную добавку</div>
-<div class="px5"></div>
-{*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –30°С до +25°С</p>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=119;
+fmtr_micro($ndx_mtr); ?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
+
+<?php 
+//fmtr_links();
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
-{*text5_4*}
-<div class="px10"></div>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "тиксотропная добавка");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+<div class="matf2 mat_single">
+<div class="mat_m_hidden">&nbsp;</div>
+<?php 
+//fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ДТ тиксотропная добавка', 'Элакор-ДТ тиксотропная добавка', 703, 703);
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
 <div class="px10b"></div>
-<div class="px5"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить тиксотропную добавкуу');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
+{*text5_4*}
+<div class="px12"></div>
+
 <p><span>Вводится в <l1 id="109">полиуретановые лаки</l1>, <l1 id="108">полиуретановые эмали</l1> и краски «Элакор-ПУ»</span>, в том числе, в «Элакор-ПУ Люкс».<br>
 Может вводиться в другие полиуретановые лаки, полиуретановые эмали и краски на основе органических растворителей.</p>
 <div class="px5"></div>

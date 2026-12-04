@@ -58,47 +58,50 @@
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
 <p class="fwb fi c3 ls1">Полиуретановые наливные полы</p>
 <div class="px5"></div>
-<?php print $tbl1.fcvr3(53).fcvr3(54).fcvr3(73).fcvr3(40).fcvr3(93).$tbl2; ?>
+<?php print $tbl1.fcvr3(53).fcvr3(54).fcvr3(73).$tbl2; /* .fcvr3(40) */?>
 <p class="mt0 fwb fi c3 ls1">Эпоксидные наливные полы</p>
 <div class="px5"></div>
-<?php print $tbl1.fcvr3(51).fcvr3(52).fcvr3(71).fcvr3(55).$tbl2; ?>
+<?php print $tbl1.fcvr3(51).fcvr3(52).fcvr3(55).$tbl2; /* .fcvr3(71) */ ?>
 </div>
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 4. Покрытия с Кварцем <span>(шероховатые и фактурные)</span></h3>
+<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 4. Полиуретан - Цементные полы.</h3>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
-<?php print $tbl1.fcvr3(39).fcvr3(37).fcvr3(43).$tbl2; ?>
+<?php print $tbl1.fcvr3(97,'4.1.'); /* .fcvr3(93,'6.2.').fcvr3(95,'6.3.'); */
+print fcvr3(74,'4.5.','Антистатический Полиуретан-цементный пол','(без лент)').$tbl2;
+?>
 </div>
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 5. АНТИСТАТИЧЕСКИЕ полы</h3>
+<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 5. НАПОЛНЕННЫЕ полимерные полы <span>(с кварцем)</span></h3>
+<div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
+<?php print $tbl1.fcvr3(39,'5.1.').fcvr3(37,'5.2.').fcvr3(43,'5.3.').fcvr3(93).$tbl2; ?>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. АНТИСТАТИЧЕСКИЕ полы</h3>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
 <p class="fwb fi c3 ls1">НАЛИВНЫЕ полы Антистатические</p>
 <div class="px5"></div>
 <?php print $tbl1;
-print fcvr3(63,'','','(с лентами)');
-print fcvr3(64,'','','(с лентами)');
-print fcvr3(65,'','','(без лент)');
-print fcvr3(66,'','','(без лент)');
+print fcvr3(63,'6.1.','','(с лентами)');
+print fcvr3(64,'6.2.','','(с лентами)');
+print fcvr3(65,'6.3.','','(без лент)');
+print fcvr3(66,'6.4.','','(без лент)');
+//print fcvr3(74,'4.5.','Антистатический Полиуретан-цементный пол','(без лент)');
 print $tbl2; ?>
 <div class="px0"></div>
 <p class="mt0 fwb fi c3 ls1">ОКРАСОЧНЫЕ покрытия Антистатические</p>
 <div class="px5"></div>
 <?php print $tbl1;
-print fcvr3(67,'','','(с лентами)');
-print fcvr3(68,'','','(с лентами)');
-print fcvr3(69,'','','(без лент)');
-print fcvr3(70,'','','(без лент)');
+print fcvr3(67,'6.11','','(с лентами)');
+print fcvr3(68,'6.12','','(с лентами)');
+print fcvr3(69,'6.13','','(без лент)');
+print fcvr3(70,'6.14','','(без лент)');
 print $tbl2; ?>
-</div>
-<div class="px0b"></div>
-
-<div class="div_mc">
-<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. Полиуретан - Цементные полы.</h3>
-<div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
-<?php print $tbl1.fcvr3(97).$tbl2; /* .fcvr3(93,'6.2.').fcvr3(95,'6.3.')*/?>
 </div>
 <div class="px0b"></div>
 
@@ -125,50 +128,54 @@ print $tbl2; ?>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
 <p class="fwb fi c3 ls1">Полиуретановые наливные полы</p>
 <div class="px5"></div>
-<?php print $tblt23.ftbl23(53).ftbl23(54).ftbl23(73).ftbl23(40).fcvr3(93).$tblt23end; ?>
+<?php print $tblt23.ftbl23(53).ftbl23(54).ftbl23(73).fcvr3(93).$tblt23end; /* .ftbl23(40) */ ?>
 <div class="px10"></div>
 <p class="mt0 fwb fi c3 ls1">Эпоксидные наливные полы</p>
 <div class="px5"></div>
-<?php print $tblt23.ftbl23(51).ftbl23(52).ftbl23(71).ftbl23(55).$tblt23end; ?>
+<?php print $tblt23.ftbl23(51).ftbl23(52).ftbl23(55).$tblt23end; /* .ftbl23(71) */ ?>
 </div>
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 4. НАПОЛНЕННЫЕ полимерные покрытия.</h3>
+<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 4. Полиуретан - Цементные полы.</h3>
 <div class="px0"></div><p class="divh3span d3span">Цена с НДС</p><div class="px0"></div>
-<?php print $tblt23.ftbl23(39).ftbl23(37).$tblt23end; ?>
+<?php print $tblt23.ftbl23(97,'4.1.'); /* .ftbl23(93,'6.2.').ftbl23(95,'6.3.'); */
+print ftbl23(74,'4.5.','%Антистатический Полиуретан-цементный пол%').$tblt23end;
+?>
 </div>
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 5. АНТИСТАТИЧЕСКИЕ полы</h3>
+<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 5. НАПОЛНЕННЫЕ полимерные полы <span>(с кварцем)</span>.</h3>
+<div class="px0"></div><p class="divh3span d3span">Цена с НДС</p><div class="px0"></div>
+<?php print $tblt23.ftbl23(39,'5.1.').ftbl23(37,'5.2.').ftbl23(43,'5.3.').$tblt23end; ?>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. АНТИСТАТИЧЕСКИЕ полы</h3>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
 <p class="fwb fi c3 ls1">НАЛИВНЫЕ полы Антистатические</p>
 <div class="px5"></div>
 <?php print $tblt23;
-print ftbl23(63);
-print ftbl23(64);
-print ftbl23(65);
-print ftbl23(66);
+print ftbl23(63,'6.1.');
+print ftbl23(64,'6.2.');
+print ftbl23(65,'6.3.');
+print ftbl23(66,'6.4.');
+//print ftbl23(74,'4.5.','Антистатический Полиуретан-цементный пол');
 print $tblt23end; ?>
 <div class="px10"></div>
 <p class="mt0 fwb fi c3 ls1">ОКРАСОЧНЫЕ покрытия Антистатические</p>
 <div class="px5"></div>
 <?php print $tblt23;
-print ftbl23(67);
-print ftbl23(68);
-print ftbl23(69);
-print ftbl23(70);
+print ftbl23(67,'6.11.');
+print ftbl23(68,'6.12.');
+print ftbl23(69,'6.13.');
+print ftbl23(70,'6.14.');
 print $tblt23end; ?>
 </div>
 <div class="px0b"></div>
 
-<div class="div_mc">
-<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. Полиуретан - Цементные полы.</h3>
-<div class="px0"></div><p class="divh3span d3span">Цена с НДС</p><div class="px0"></div>
-<?php /* print $tblt23.ftbl23(97).$tblt23end; */ ?>
-</div>
-<div class="px0b"></div>
 </div>
 <div class="px0"></div>
 <div class="dpleft23">Если Вы не уверены в выборе, есть вопросы по технологии:</div>

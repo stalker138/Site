@@ -12,5 +12,5 @@ for ($i=1; $i<=351; $i++) {
         if ($a[16]=='0' || $tara=='[0 ,,,,,,,,0,0,0,0]' || $tara=='[0,,,,,,,,0,0,0,0]') $tara='none';
         print '<span id="idTara'.$i.'">'.$tara.'</span></div>';
     }
-} $tht='<tr id="trt0th" class="trt_none"><th class="fwb" style="width:80px;min-width:80px">Фасовка</th><th style="width:100px;min-width:100px">Кол-во, кг</th><th style="width:70px;min-width:70px">Цена за кг</th><th style="width:96px;min-width:96px">Стоимость</th></tr>'.'<tr id="trt1th" class="trt_none" style="height:10px"><td colspan="4"></td></tr>';
+} $tht='<tr id="trt0th" class="trt_none"><th class="fwb" style="width:80px;min-width:80px">Фасовка</th><th style="width:112px;min-width:112px">Кол-во, кг</th><th style="width:65px;min-width:65px">Цена за кг</th><th style="width:85px;min-width:85px">Стоимость</th></tr>'.'<tr id="trt1th" class="trt_none" style="height:10px"><td colspan="4"></td></tr>';
 ?></div>

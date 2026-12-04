@@ -7,13 +7,19 @@
 <?php /* Большие экраны (от 1000px) */ ?>
 {*tpl16*}
 {*text5_31*}
-<p>- Элакор-ПУ Люкс Эмаль АСТ</p>
-<p>- Элакор-ПУ Люкс Эмаль Глянцевая</p>
-<p>- Элакор-ПУ Люкс Эмаль Полуматовая</p>
-<p>- Элакор-ПУ Люкс Эмаль Матовая</p>
-<p>- Элакор-ПУ Люкс Эмаль Эластичная</p>
-<p>- Элакор-ПУ Люкс Эмаль-Т</p>
-<p>- Элакор-ПУ Люкс Эмаль для дерева</p>
+<img class="pb_ismall" src="/img/qr/qr3-5.png" style="width:250px;height:auto" onclick="$.zoomImg(this,'/img/qr/qr3-5.png',200,25,1024,737,'Элакор-ПУ Люкс Эмаль',-25,1,0,1);" title="Элакор-ПУ Люкс Эмаль" alt="Элакор-ПУ Люкс Эмаль"/>
+{*text5_33*}
+<div class="fleft mr20">
+<?php
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-luks-emal-ast.pdf?'.filemtime($pb_root.'instructions/elakor-pu-luks-emal-ast.pdf').'" target="_blank"><span class="fs16">Люкс Эмаль АСТ</span></a></p>';
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-luks-emal-glyanc.pdf?'.filemtime($pb_root.'instructions/elakor-pu-luks-emal-glyanc.pdf').'" target="_blank"><span class="fs16">Люкс Эмаль Глянцевая</span></a></p>';
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-luks-emal-polumat.pdf?'.filemtime($pb_root.'instructions/elakor-pu-luks-emal-polumat.pdf').'" target="_blank"><span class="fs16">Люкс Эмаль Полуматовая</span></a></p>';
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-luks-emal-mat.pdf?'.filemtime($pb_root.'instructions/elakor-pu-luks-emal-mat.pdf').'" target="_blank"><span class="fs16">Люкс Эмаль Матовая</span></a></p>';
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-luks-emal-elast.pdf?'.filemtime($pb_root.'instructions/elakor-pu-luks-emal-elast.pdf').'" target="_blank"><span class="fs16">Люкс Эмаль Эластичная</span></a></p>';
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-luks-emal-t.pdf?'.filemtime($pb_root.'instructions/elakor-pu-luks-emal-t.pdf').'" target="_blank"><span class="fs16">Люкс Эмаль-Т</span></a></p>';
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-luks-emal-dlya-dereva.pdf?'.filemtime($pb_root.'instructions/elakor-pu-luks-emal-dlya-dereva.pdf').'" target="_blank"><span class="fs16">Люкс Эмаль для дерева</span></a></p>';
+?>
+</div>
 <div class="px10"></div>
 {*tpl17*}
 {*tpl18*}{*tpl19*}{*tpl20*}</body></html>{*tpl21*}

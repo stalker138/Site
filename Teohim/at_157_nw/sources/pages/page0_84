@@ -189,6 +189,7 @@ if ($id==0) { ?>
   <div class="pb_checked_false" id="p02"><div class="pb_ch3"></div><span class="pb_chs3">Пропитка Эпоксидная</span></div>
   <div class="pb_checked_false" id="p37"><div class="pb_ch3"></div><span class="pb_chs3">Пропитка Эпоксидная Водная</span></div>
   <div class="pb_checked_false" id="p03"><div class="pb_ch3"></div><span class="pb_chs3">Пропитка Флюат </span></div>
+  <div class="pb_checked_false" id="p41"><div class="pb_ch3"></div><span class="pb_chs3">Пропитка Силер </span></div>
   <div class="px5"></div>
   <div class="pb_checked_false" id="p04"><div class="pb_ch3"></div><span class="pb_chs3">Покрытие Полиуретановое</span></div>
   <div class="pb_checked_false" id="p05"><div class="pb_ch3"></div><span class="pb_chs3">Покрытие Эпоксидное</span></div>
@@ -206,6 +207,8 @@ if ($id==0) { ?>
   <div class="pb_checked_false" id="p12"><div class="pb_ch3"></div><span class="pb_chs3">Наливной пол Промышленный Эпоксидный</span></div>
   <div class="pb_checked_false" id="p27"><div class="pb_ch3"></div><span class="pb_chs3">Наливной пол Антистатический Полиуретановый</span></div>
   <div class="pb_checked_false" id="p13"><div class="pb_ch3"></div><span class="pb_chs3">Наливной пол Антистатический Эпоксидный</span></div>
+  <div class="pb_checked_false" id="p39"><div class="pb_ch3"></div><span class="pb_chs3">Наливной пол ПУ Эластичный</span></div>
+  <div class="pb_checked_false" id="p40"><div class="pb_ch3"></div><span class="pb_chs3">Наливной пол ПУ Резиновый</span></div>
   <div class="px5"></div>
   <div class="pb_checked_false" id="p29"><div class="pb_ch3"></div><span class="pb_chs3">Полиуретан-цементное покрытие</span></div>
   <div class="pb_checked_false" id="p14"><div class="pb_ch3"></div><span class="pb_chs3">Антискольжение</span></div>

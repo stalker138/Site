@@ -1,44 +1,44 @@
 <h1>Полиуретановый грунт двухкомпонентный</h1>
 <div class="px5"></div>
-
-<p class="fwb"><span class="fs13">Элакор-ПУ Грунт-2К/100</span> – полиуретановый грунт двухкомпонентный, без растворителей, без запаха, сухой остаток – 100%.</p>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=13;
+fmtr_micro($ndx_mtr); ?>
+<p itemprop="description" class="fleft tal" style="max-width:520px"><span class="fs13">Элакор-ПУ Грунт-2К/100</span> – полиуретановый грунт двухкомпонентный, <span class="fwn nw">без растворителей, без запаха,</span> сухой остаток – 100%.</p>
+</div>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb fs13"><span class="fwn"><?php print $mtr[13][0] ?></span> Полиуретановый двухкомпонентный грунт цена</p>
-<?php print fmtr2(13); ?>
-<div class="px10"></div>
-<div id="idsal" style="float:none" onclick="f_b(13,'<?php print str_replace('%','',$mtr[13][1]); ?>')">Купить Полиуретановый грунт двухкомпонентный</div>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_5*}
+<div class="matflex">
+
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", $descr = "<br>Полиуретановый двухкомпонентный грунт");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:200px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>18кг</td><td>+ 12кг</td><td>= <span>30кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr class="c50p"><td>Под заказ</td><td>(+18р/кг) :</td></tr>
-<tr class="c50p"><td>9кг</td><td>+ 6кг</td><td>= <span>15кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">0,45 + 0,3 = 0,75кг - цена <?php print fc50(13,0.75,150); ?>р</td></tr>
-</tbody></table>
+
+<div class="matf2" style="width:350px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановый грунт двухкомпонентный', 'Полиуретановый грунт двухкомпонентный', 954, 803);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:140px;height:110px" src="/img/bottles/poliuretanovyj-grunt-dvuhkomponentnyj_s.jpg" onclick="$.zoomImg(this,'/img/bottles/poliuretanovyj-grunt-dvuhkomponentnyj.jpg',200,25,800,650,'Полиуретановый грунт двухкомпонентный',-25);" title="Полиуретановый грунт двухкомпонентный" alt="Полиуретановый грунт двухкомпонентный"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полиуретановый грунт двухкомпонентный');
+fmtr_descr($ndx_mtr, ' - полиуретановый грунт без растворителя');
+?>
+</div>
 {*text5_4*}
-<div class="px7"></div>
-</div>
-<div class="px5"></div>
-{*text4_11*}
 <div class="px12"></div>
 
 {*text4_12*}
@@ -47,7 +47,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/elakor-pu-grunt-2k100.pdf?'.filemtime($pb_root.'downloads/elakor-pu-grunt-2k100.pdf').'" title="ПУ Грунт-2К/100 - полиуретановый грунт без растворителя. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
  <p class="fwb">Двухкомпонентный полиуретановый грунт (грунтовка) предназначен для нанесения на поверхности:</p>
  <ul>
  <li>бетонные и пескобетонные полы, мозаичный бетон, бетонная плитка;</li>
@@ -86,9 +85,10 @@
  <div class="px5"></div>
 
  <p class="fwb">2. Подготовка двухкомпонентного грунта к работе.</p>
- <p>Соотношение компонентов по массе: А:Б = 15:10.<br>
-При перемешивании компонента А постепенно влить компонент Б, перемешать до однородного состояния по всему объему материала (2-3мин). Перемешивать миксером для красок, частота вращения - 400-600об/мин.</p>
-<p><span>Внимание!</span> Если Вы смешиваете Грунт НЕ целым комплектом, сначала тщательно перемешайте компонент А, только потом отлейте требуемое количество.</p>
+<p>Компоненты грунта в комплекте - дозированы, дополнительное взвешивание не требуется.</p>
+<p>Соотношение компонентов указано на этикетке компонента «А».</p>
+<p><span class="cf00">Внимание!</span> Если Вы смешиваете Грунт НЕ целым комплектом, сначала тщательно перемешайте компонент А, только потом отлейте требуемое количество. Для дозировки компонентов «А» и «Б» обязательно использовать весы.</p>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.</p>
  <div class="px5"></div>
 
  <p class="fwb">3. Нанесение.</p>
@@ -257,13 +257,7 @@
 
 <div id="mtr_body_4">
 <!--noindex-->
-<ul>
- <li><l3 id="201" class="fwb" rel="nofollow">Свидетельство о государственной регистрации, Таможенный союз</l3> (гигиенический сертификат)</li>
- <li class="mt10"><l3 id="202" class="fwb" rel="nofollow">Сертификат соответствия (пожарной безопасности)</l3></li>
- <li class="mt10"><l3 id="204" class="fwb" rel="nofollow">Сертификат соответствия</l3></li>
- <li class="mt10"><l3 id="206" class="fwb" rel="nofollow">Заключение на применение в детских и лечебно-профилактических учреждениях</l3></li>
- <li class="mt10"><l3 id="207" class="fwb" rel="nofollow">Заключение НИКИМТ «Дезактивируемость и радстойкость»</l3>. Разрешение на применение на объектах Росатома.</li>
-</ul>
+<?php fmtr_srt($a_srt_pu_2k); ?>
 <div class="px5"></div>
 <!--/noindex-->
 </div>
@@ -271,9 +265,7 @@
 </div>
 
 <div class="px10b"></div>
-<div class="px10"></div>
-<div id="dateDoc">25окт23</div>
-
-<div class="pb_hidden">
- <img src="/img/bottles/poliuretanovyj-grunt-dvuhkomponentnyj.jpg" alt="">
-</div>
+<div id="dateDoc">17фев25</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Полиуретановый грунт двухкомпонентный', 'Полиуретановый грунт двухкомпонентный');
+?>

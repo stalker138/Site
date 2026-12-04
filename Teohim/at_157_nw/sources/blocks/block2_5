@@ -1,36 +1,47 @@
 <h1>Полиуретановый лак для бетона</h1>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=23;
+fmtr_micro($ndx_mtr); ?>
+
+</div>
+
+<?php 
+fmtr_links($a_lnk_pu_lak, array('Все %полиуретановые лаки%', 'Все %лаки для бетона%'));
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[23][0] ?></span> Лак-60 - <strong>полиуретановый лак для бетона цена</strong></p>
-<?php print fmtr2(23); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(23,'<?php print str_replace('%','',$mtr[23][1]); ?>')">Купить полиуретановый лак</div>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_15*}
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "полиуретановый лак для бетона");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px10n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>Металлическая тара:<br>10, 20кг
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>1кг – цена <?php print fc50(23,1,150); ?>р.</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановый лак', 'Полиуретановый лак', 876, 876);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/poliuretanovyi-lak_s.jpg" style="width:82px;height:82px;" onclick="$.zoomImg(this,'/img/bottles/poliuretanovyi-lak.jpg',200,25,800,1000,'Полиуретановый лак',-25);" title="Полиуретановый лак" alt="Полиуретановый лак"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить полиуретановый лак');
+fmtr_descr($ndx_mtr, ' - полиуретановый лак для бетона');
+?>
+</div>
 {*text5_4*}
-<div class="px5"></div>
-<p class="fwb fs13 tar">Все <l1 id="109">полиуретановые лаки</l1><br>
-Все <l1 id="106">лаки для бетона</l1></p>
-</div>
-<div class="px15"></div>
+<div class="px12"></div>
 
 {*text4_12*}
 <div class="px7"></div>
@@ -38,7 +49,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/poliuretanovyi-lak.pdf?'.filemtime($pb_root.'downloads/poliuretanovyi-lak.pdf').'" title="Лак-60 - полиуретановый лак для бетона. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p><strong>Полиуретановый лак для бетона</strong> – Элакор-ПУ Лак-60 – однокомпонентный химстойкий лак , отверждаемый влагой воздуха.</p>
 <p class="tal">В результате полимеризации полиуретановый лак для бетона образует твердо-эластичный полимер с высокими защитными свойствами, стойкостью к механическим и химическим нагрузкам. Имеет увеличенный сухой остаток - 60%, за счет этого образует более толстую плёнку за один слой нанесения.</p>
@@ -224,13 +234,7 @@
 
 <div id="mtr_body_4">
 <!--noindex-->
-<ul>
- <li><l3 id="201" class="fwb" rel="nofollow">Свидетельство о государственной регистрации, Таможенный союз</l3> (гигиенический сертификат)</li>
- <li class="mt10"><l3 id="202" class="fwb" rel="nofollow">Сертификат соответствия (пожарной безопасности)</l3></li>
- <li class="mt10"><l3 id="204" class="fwb" rel="nofollow">Сертификат соответствия</l3></li>
- <li class="mt10"><l3 id="206" class="fwb" rel="nofollow">Заключение на применение в детских и лечебно-профилактических учреждениях</l3></li>
- <li class="mt10"><l3 id="207" class="fwb" rel="nofollow">Заключение НИКИМТ «Дезактивируемость и радстойкость»</l3>. Разрешение на применение на объектах Росатома.</li>
-</ul>
+<?php fmtr_srt($a_srt_pu); ?>
 <div class="px5"></div>
 <!--/noindex-->
 </div>
@@ -242,6 +246,6 @@
 
 <div id="dateDoc">08сен23</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/poliuretanovyi-lak.jpg" alt="">
-</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Полиуретановый лак', 'Полиуретановый лак');
+?>

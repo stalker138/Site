@@ -1,5 +1,5 @@
 <h1 class="calcH1">Антистатическое покрытие для пола</h1>
-<div class="dCalcH1">5.13.</div><div class="px5"></div>
+<div class="dCalcH1">6.13.</div><div class="px5"></div>
 
 <div style="float:left;">
 <p class="fwb fs13 c2">Антистатическое покрытие для пола Рассеивающее Эпоксидное</p>
@@ -12,6 +12,7 @@
 <a class="pdf1" href="/instructions/antistat-er-ed-pokr.pdf" title="Электрорассеивающее Окрасочное покрытие Эпоксидное" target="_blank" rel="nofollow">Инструкция</a>
 <div class="px0"></div></div><!--/noindex-->
 <div class="px0"></div>
+<p><!--noindex--><l3 id="221" rel="nofollow">Сертифицировано</l3><!--/noindex--> для лечебно-профилактических учреждений, предприятий фармацевтической и пищевой промышленности.</p>
 {*text5_8*}
 <div class="px10"></div>
 
@@ -40,7 +41,7 @@ $sfs=array('Нанесение Эмали', 'Элакор-ЭД Эмаль АСТ
 
 <p>Описание применяемых материалов.</p>
 <ul>
-<li class="mt5">Элакор-ЭД Эмаль АСТ-7 - <?php print '<a href="https://teohim.ru/downloads/epoxide-emal2k80.pdf?'.filemtime($pb_root.'downloads/epoxide-emal2k80.pdf').'" onclick="'.$gtagmtr.'" target="_blank">';?>Антистатическая Эмаль</a>, двухкомпонентная, электропроводящая.</li>
+<li class="mt5">Элакор-ЭД Эмаль АСТ-7 - <?php print '<a href="https://teohim.ru/downloads/epoxide-emal2k80.pdf?'.filemtime($pb_root.'downloads/epoxide-emal2k80.pdf').'" target="_blank">';?>Антистатическая Эмаль</a>, двухкомпонентная, электропроводящая.</li>
 </ul>
 <div class="px10b"></div>
 <p><l1 id="102" class="fwb">Эпоксидные полы Элакор</l1> – полный перечень</p>

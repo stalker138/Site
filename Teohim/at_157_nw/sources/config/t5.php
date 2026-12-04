@@ -35,7 +35,7 @@
 *number*6
 *options*		1000000000
 *file*			text5_6
-*name*			более 28 лет
+*name*			более 29 лет
 *end*6
 
 *number*7
@@ -93,9 +93,9 @@
 *end*15
 
 *number*16
-*options*		0000000000
+*options*		1000000000
 *file*			text5_16
-*name*			empty16
+*name*			JS function - клик на телефоне с вызовом ym(988617,'reachGoal','ClickContact')
 *end*16
 
 *number*17
@@ -173,7 +173,7 @@
 *number*29
 *options*		1000000000
 *file*			text5_29
-*name*			95.26.132.91
+*name*			95.26.249.61
 *end*29
 
 *number*30
@@ -185,7 +185,7 @@
 *number*31
 *options*		1000000000
 *file*			text5_31
-*name*			QR ОБЩИЙ БЛОК
+*name*			QR ОБЩИЙ БЛОК - до картинки
 *end*31
 
 *number*32
@@ -195,9 +195,9 @@
 *end*32
 
 *number*33
-*options*		0000000000
+*options*		1000000000
 *file*			text5_33
-*name*			empty33
+*name*			QR общий блок - после картинки - Перейдите в этот материал:
 *end*33
 
 *number*34

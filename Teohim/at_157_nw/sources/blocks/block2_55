@@ -1,49 +1,63 @@
 <h1>Антистатическая краска</h1>
 <div class="px10"></div>
-
-<p class="fleft"><span>Полиуретановая Люкс Антистатическая краска Элакор-ПУ</span><br>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=52;
+$ndx_mtr2=91;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:500px" itemprop="description">
+<p><span>Полиуретановая Люкс Антистатическая краска Элакор-ПУ</span><br>
 Цветной электропроводящий полиуретановый двухкомпонентный состав.</p>
-<p class="fright"><l1 id="5" class="fwb">все Антистатические полы</l1></p>
-<div class="px0"></div>
-<p class="fs11">Полиуретановая Люкс Антистатическая краска Элакор-ПУ  может применяться во всех помещениях</span><br>
-с антистатическими требованиями к полам согласно пунктам 5.11-5.14 «СП 29.13330.2011. Полы.».</p>
-<div class="px10b"></div><div class="px10"></div>
+</div>
+</div>
 
-<div class="dmtrl">
-<p class="mt0 fwb">Люкс Антистатическая краска АСТ-6, АСТ-7 цена.</p>
-<p><span class="fwn"><?php print $mtr[52][0] ?></span> Модификация: АСТ-7</p>
-<?php print fmtr2(52); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(52,'<?php print str_replace('%','',('Люкс Антистатическая краска</span> (светостойкая)<br>Модификация: <span>АСТ-7')); ?>')">Купить Антистатическую краску АСТ-7</div>
+<?php 
+fmtr_links(array(1005), array('%все Антистатические полы%',''));
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
-<p><span class="fwn"><?php print $mtr[91][0] ?></span> Модификация: АСТ-6</p>
-<?php print fmtr2(91); ?>
+<p class="fs11 mt0">Полиуретановая Люкс Антистатическая краска Элакор-ПУ  может применяться во всех помещениях<br>
+с антистатическими требованиями к полам согласно пунктам 5.11-5.14 «СП 29.13330.2011. Полы.».</p>
+<div class="px10b"></div>
+<div class="px10"></div>
+
+<div class="matflex">
+<div class="matf1">
+<p class="mt0 fwb">Люкс Антистатическая краска АСТ-6, АСТ-7 цена.</p>
 <div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(91,'<?php print str_replace('%','',('Люкс Антистатическая краска</span> (светостойкая)<br>Модификация: <span>АСТ-6')); ?>')">Купить Антистатическую краску АСТ-6</div>
-<div class="px5"></div>
-{*text4_9*}
-{*text4_4*}
+<?php 
+fmtr_name($ndx_mtr, "Модификация: АСТ-7", "", "", 1);
+print fmtr2($ndx_mtr); 
+fmtr_ord_link($ndx_mtr, 'Купить Антистатическую краску АСТ-7',' Люкс</span> (светостойкая)<br>Модификация: <span>АСТ-7');
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="margin-left:10px;width:200px">
-<table class="tfas" style="padding:5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка:</td></tr>
-<tr><td class="tal" style="white-space:nowrap">Комп «А»</td><td class="tal" style="white-space:nowrap">+ Комп «Б»</td><td class="tal" style="white-space:nowrap">= <span>Комплект</span></td></tr>
-<tr><td class="tac">7,5кг</td><td class="tac">1,5кг</td><td class="tal">= <span>9кг</span></td></tr>
-<tr><td class="tac">15кг</td><td class="tac">3кг</td><td class="tal">= <span>18кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">0,75+0,15 = 0,9кг - цена <?php print fc50(52,0.9,150); ?>р</td></tr>
-</tbody></table>
+<div class="matf2" style="width:330px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Краска Люкс Антистатическая', 'Краска Люкс Антистатическая', 847, 808);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/pu_emal_2k_lux_ast7_s.jpg" style="width:99px;height:99px;" onclick="$.zoomImg(this,'/img/bottles/pu_emal_2k_lux_ast7.jpg',200,25,1600,1600,'Краска Люкс Антистатическая',-25);" title="Краска Люкс Антистатическая" alt="Краска Люкс Антистатическая"/>
-<div class="plus01"></div>
 </div>
-<div class="px0"></div>
+<div class="px15"></div>
+
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr2, "Модификация: АСТ-6", "", "", 1);
+print fmtr2($ndx_mtr2); 
+fmtr_ord_link($ndx_mtr2,'Купить Антистатическую краску АСТ-6',' Люкс</span> (светостойкая)<br>Модификация: <span>АСТ-6');
+fmtr_guar($ndx_mtr2);
+?>
+</div>
+<div class="matf2" style="align-items:flex-end;">
 {*text5_4*}
-<div class="px3"></div>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr2);
+?>
 </div>
 <div class="px12"></div>
 
@@ -53,9 +67,7 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/elakor-pu-ljuks-emal-ast-7.pdf?'.filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-ast-7.pdf').'" title="юкс Антистатическая краска. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
+<?php fmtr_descr1($ndx_mtr); ?>
 <div style="margin-right:150px; text-align:left">
 <p>Электрическая проводимость Антистатической краски Элакор-ПУ обеспечена за счет использования в составе <span>углеродных одностенных нанотрубок</span> TUBALL™, российского производства (ООО «ОКСиАл.ру», г.Новосибирск).</p>
 </div>
@@ -113,9 +125,8 @@
 <p class="fwb">Соотношение компонентов указано на этикетке компонента «А».</p>
 
 <p>Обратите внимание, что соотношение компонентов указано по массе (а не по объему).<br>
-- Перемешать компонент «А» в течение 1-2 минуты до однородного состояния.<br>
-- Не прерывая перемешивания постепенно влить компонент «Б». Тщательно перемешать до в течение около 3 минут.<br>
-- Следить, чтобы перемешивался весь объем материала, в т.ч. у дна и стенок тары.<br>
+Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.</p>
+<p>- Следить, чтобы перемешивался весь объем материала, в т.ч. у дна и стенок тары.<br>
 - Плотно закрыть тару и ОБЯЗАТЕЛЬНО дать отстояться в течение 20-25 мин (если t-ра выше +22°С – отстаивать 15-20мин). Повторно легко перемешать. Использовать смешанную Краску в течение 40 минут после отстоя.</p>
 
 <p><span>Способ нанесения.</span><br>
@@ -278,7 +289,9 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">26дек24</div><div class="px0"></div>
+<div id="dateDoc">17фев25</div><div class="px0"></div>
 
-<div class="pb_hidden">
-</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Краска Люкс Антистатическая', 'Краска Люкс Антистатическая');
+?>
+

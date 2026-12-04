@@ -11,6 +11,8 @@
 <?php if (1==2) { ?><!--noindex--><l2 id="162" class="blk_cover_tech" style="position:relative;float:right;left:auto;right:auto;top:5px;bottom:auto;">Технология</l2><!--/noindex--><?php } ?>
 <div class="px0"></div>
 </div>
+<div class="px0"></div>
+<p><!--noindex--><l3 id="201" rel="nofollow">Сертифицировано</l3><!--/noindex--> для предприятий фармацевтической и пищевой промышленности.</p>
 <div class="px10b"></div><div class="px10"></div>
 
 <?php

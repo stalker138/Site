@@ -1,19 +1,20 @@
 <h1>Сертификат пожарной безопасности «Элакор ПЦ»</h1>
 <div class="px5"></div>
-<a class="pdf2" href="/pub/sert/07/phz-elakor-pz_.pdf" target="_blank" title="">Скачать</a>
+<a class="pdf2" href="/pub/sert/07/phz-elakor-pz-2030.pdf" target="_blank" title="">Скачать</a>
 <a href="#text" class="fright mt10">Текстовый вариант</a>
 <div class="px0"></div>
 <p>Наливные полиуретан-цементные покрытия полов «Элакор-ПЦ» соответствуют <span>классу пожарной опасности – КМ2</span>.</p>
 <div class="px5"></div>
 
 <div class="otzitem">
-<img src="/img/srt/phz-elakor-pz_.jpg" alt="Сертификат пожарной безопасности «Элакор-ПЦ»"/>
+<img src="/img/srt/phz-elakor-pz-2030.jpg" alt="Сертификат пожарной безопасности «Элакор-ПЦ»"/>
 </div>
 <div class="px10"></div>
 
 <div class="h18i" id="text">Текстовый вариант</div>
 <div class="px10"></div>
 
+<?php if (1==2) { ?>
 <p class="tac">Система добровольной сертификации систем менеджмента, персонала, производства, продукции, работ и услуг "ПСК СОЮЗ" РОСС RU.31529.04ИЖС0</p>
 <p class="fright fwb">№ <span class="fs14 c1">000983</span></p>
 <div class="px10"></div>
@@ -52,3 +53,4 @@
 <p class="fleft fwb">Руководитель (заместитель руководителя)<br>органа по сертификации<br><br>Эксперт (эксперты)</p>
 <p class="fright fwb">&nbsp;<br>Кондратьева М.В.<br><br>Пичурин А.А.</p>
 <div class="px10b"></div>
+<?php } ?>

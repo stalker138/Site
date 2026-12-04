@@ -7,7 +7,7 @@
 <p class="fright mt5 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th7.fmtr7(125).fmtr7(126).fmtr7(127).fmtr7(124).fmtr7(128).fmtr7(129);
+print $th7.fmtr7(125).fmtr7(126).fmtr7(127).fmtr7(122).fmtr7(123).fmtr7(128).fmtr7(129);
 ?></tbody></table>
 <div class="px5"></div>
 </div>
@@ -15,7 +15,7 @@ print $th7.fmtr7(125).fmtr7(126).fmtr7(127).fmtr7(124).fmtr7(128).fmtr7(129);
 <p class="fright mt5 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr"><tbody><?php
-print $thp8.fmtr4(125).fmtr8(126).fmtr8(127).fmtr8(124).fmtr8(128).fmtr8(129);
+print $thp8.fmtr4(125).fmtr8(126).fmtr8(127).fmtr8(122).fmtr8(123).fmtr8(128).fmtr8(129);
 ?></tbody></table>
 <div class="px5"></div>
 </div>
@@ -52,4 +52,4 @@ print $thp8.fmtr4(125).fmtr8(126).fmtr8(127).fmtr8(124).fmtr8(128).fmtr8(129);
 <li>Объекты химической промышленности.</li>
 <li>Холодильники, морозильные камеры.</li>
 </ul>
-<div id="dateDoc">10авг24</div>
+<div id="dateDoc">15янв25</div>

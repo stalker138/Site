@@ -1,41 +1,50 @@
 <h1>Бетоноконтакт</h1>
 <div class="px5"></div>
-
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=257;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:550px" itemprop="description">
 <p><span><strong>Бетоноконтакт</strong> Элакор-МБ5 (<strong>бетон контакт</strong>)</span> – адгезионная и гидроизолирующая грунтовка (грунт) для подготовки поверхностей перед нанесением бетонных, цементных, известково-цементных, гипсовых, гипсово-известковых и т.п. покрытий.</p>
+</div>
+</div>
+
+<?php 
+fmtr_links(array(4777));
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[257][0] ?></span> Элакор-МБ5 <strong><l4 id="777">Бетоноконтакт цена</l4></strong></p>
-<?php print fmtr2(257,'Цена руб/кг с учетом НДС и тары.'); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(257,'<?php print str_replace('%','',$mtr[257][1]); ?>')">Купить бетоноконтакт</div>
-<div class="px5"></div>
-{*text4_6*}
-{*text4_16*}
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>П/п тара:<br>10кг, 40кг.
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>1кг – цена <?php print fc50(257,1,150); ?>р.</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Бетоноконтакт', 'Бетоноконтакт', 936, 936);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/betonokontakt_s.jpg" style="width:80px;height:80px;" onclick="$.zoomImg(this,'/img/bottles/betonokontakt.jpg',200,25,800,950,'Бетоноконтакт',-25);" title="Бетоноконтакт" alt="Бетоноконтакт"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
-{*text5_4*}
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
 <div class="px10b"></div>
-<div class="px5"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить бетоноконтакт');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
+{*text5_4*}
+<div class="px10b"></div>
 
-<?php print '<a class="pdf1 mt7" href="https://teohim.ru/downloads/betonokontakt.pdf?'.filemtime($pb_root.'downloads/betonokontakt.pdf').'" title="Бетоноконтакт техническое описание" target="_blank" style="float:right">Описание</a>'; ?>
 <p class="fwb"><strong>Бетоноконтакт</strong> применяется перед проведением следующих работ:</p>
 <ul>
 <li><l1 id="4">устройство бетонных полов</l1> (стяжек) на основе портландцементов;</li>
@@ -100,6 +109,7 @@
 
 <div id="dateDoc">21сен23</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/betonokontakt.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Бетоноконтакт', 'Бетоноконтакт');
+?>

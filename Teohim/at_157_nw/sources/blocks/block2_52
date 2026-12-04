@@ -1,43 +1,55 @@
 <h1>Акриловая краска</h1>
 <div class="px5"></div>
-
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=223;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" itemprop="description">
 <p><strong>Акриловая краска</strong> для бетона, кирпича, камня; дерева, фанеры, ЦСП, ДСП и т.п.</p>
+</div>
+</div>
+
+<?php 
+//fmtr_links();
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[223][0] ?></span> Элакор-МБ2 Акриловая краска цена КОНЦЕНТРАТ.</p>
-<?php print fmtr2(223); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(223,'<?php print str_replace('%','',$mtr[223][1]); ?>')">Купить акриловую краску</div>
-<div class="px5"></div>
-{*text4_6*}
-{*text4_16*}
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "", "КОНЦЕНТРАТ");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fwb">Фасовка:</td></tr>
-<tr><td><div class="px5"></div>П/п тара:<br>10кг, 40кг
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>1кг – цена <?php print fc50(223,1,150); ?>р.</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Акриловая краска', 'Акриловая краска', 912, 912);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/akrilovaja-kraska_s.jpg" style="width:80px;height:80px;" onclick="$.zoomImg(this,'/img/bottles/akrilovaja-kraska.jpg',200,25,800,1000,'Акриловая краска',-25);" title="Акриловая краска" alt="Акриловая краска"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
-{*text5_4*}
-<div class="px5"></div>
-</div>
-<div class="px2"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 <p><span>Поставляется в виде Концентрата.</span> Перед применением разводится водой.</p>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить акриловую краску');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
+{*text5_4*}
 <div class="px12"></div>
 
 {*text4_12*}
 <div class="px7"></div>
+
+
 
 <div id="mtr_body">
 
@@ -91,6 +103,7 @@
 
 <div id="dateDoc">21сен23</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/akrilovaja-kraska.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Акриловая краска', 'Акриловая краска');
+?>

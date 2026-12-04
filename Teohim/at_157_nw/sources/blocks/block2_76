@@ -1,46 +1,54 @@
 <h1>Силер для бетона</h1>
-<p class="fwb"><strong>Силер</strong> – полимерная влагоудерживающая пропитка для бетона, бетонных полов, топпинга.</p>
-<p class="mt3">Другие названия: кюринг топпинга, пропитка кюринг для бетона, мембранообразующая пропитка, пропитка – мембранообразователь.</p>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=105;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" itemprop="description">
+<p class="tal"><strong>Силер</strong> – полимерная влагоудерживающая пропитка для бетона, бетонных полов, топпинга.</p>
+<p class="mt3 tal">Другие названия: кюринг топпинга, пропитка кюринг для бетона, мембранообразующая пропитка, <span class="fwn nw">пропитка – мембранообразователь.</span></p>
+</div>
+</div>
 <div class="px10b"></div>
 <div class="px10"></div>
+<div class="matflex">
 
-<div class="dmtrl">
- <p class="mt0 fwb"><span class="fwn"><?php print $mtr[105][0] ?></span> Элакор-ПУ <span>Силер цена</span></p>
- <?php print fmtr2(105); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(105,'<?php print str_replace('%','',$mtr[105][1]); ?>')">Купить Силер</div>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_15*}
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px10n"></div>
-<div class="dmtrr">
-<div class="dfas">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td class="fs11 fwb">Фасовка:</td></tr>
-<tr><td class="fs11"><div class="px5"></div>Металлическая тара:<br>10, 20, 50, 200л
-<div class="px5"></div>
-<span>Образец-пробник:</span><br>1л – цена <?php print fc50(105,1,150); ?>р.</td></tr>
-</tbody></table>
+
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Силер', 'Силер', 875, 875);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/sealer_s.jpg" style="width:83px;height:83px;" onclick="$.zoomImg(this,'/img/bottles/sealer.jpg',200,25,800,1000,'Силер',-25);" title="Силер" alt="Силер"/>
-<div class="plus01"></div>
 </div>
-<div class="px10"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Силер');
+fmtr_descr($ndx_mtr, ' - влагоудерживающая пропитка бетона, топпинга');
+?>
+</div>
 {*text5_4*}
-<div class="px0"></div>
-</div>
-<div class="px10"></div>
-<div class="px10n"></div>
+<div class="px12"></div>
+
 {*text4_12*}
 <div class="px7"></div>
 
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/sealer.pdf?'.filemtime($pb_root.'downloads/sealer.pdf').'" style="margin-left:10px" title="Силер - влагоудерживающая пропитка бетона, топпинга. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
 <p class="tal"><span>Силер</span> Элакор-ПУ (кюринг) - прозрачная полимерная влагоудерживающая паропроницаемая <l1 id="167" class="fwb">пропитка для бетона</l1>; стяжек с упрочненным верхним слоем (топпинг); бетонных пескоцементных и полимерцементных поверхностей.</p>
 <p><span>Элакор - Силер для бетона надёжно обеспечивает основной показатель влагоудержания:<br>
 Удельная потеря влаги бетонной поверхностью (ASTM C309) - 4,5-5,0 г/100см<sup>2</sup></span>.<br>
@@ -129,14 +137,7 @@
 
 <div id="mtr_body_4">
 <!--noindex-->
-<ul>
- <li><l3 id="201" class="fwb" rel="nofollow">Свидетельство о государственной регистрации, Таможенный союз</l3> (гигиенический сертификат)</li>
- <li class="mt10"><l3 id="202" class="fwb" rel="nofollow">Сертификат соответствия (пожарной безопасности)</l3></li>
- <li class="mt10"><l3 id="204" class="fwb" rel="nofollow">Сертификат соответствия</l3></li>
- <li class="mt10"><l3 id="205" class="fwb" rel="nofollow">Письмо РОСТЕСТ</l3></li>
- <li class="mt10"><l3 id="206" class="fwb" rel="nofollow">Заключение на применение в детских и лечебно-профилактических учреждениях</l3></li>
- <li class="mt10"><l3 id="207" class="fwb" rel="nofollow">Заключение НИКИМТ «Дезактивируемость и радстойкость»</l3>. Разрешение на применение на объектах Росатома.</li>
-</ul>
+<?php fmtr_srt($a_srt_pu); ?>
 <div class="px5"></div>
 <!--/noindex-->
 </div>
@@ -146,8 +147,10 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">07фев24</div>
-
+<div id="dateDoc">02фев25</div>
 <div class="pb_hidden">
- <img src="/img/bottles/sealer.jpg" alt="">
+ <img src="/img/mtr/p105.webp" alt="">
 </div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Силер', 'Силер');
+?>

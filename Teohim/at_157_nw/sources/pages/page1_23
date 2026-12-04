@@ -43,7 +43,7 @@ function f_refresh() {
   var i, cpkr=pkr.length, p=$.id('i_so'); if (p) $.sLS('i_so',p.value); p=$.id('i_mb'); if (p) $.sLS('i_mb',p.value);
   if (v_tmp_interval) { clearInterval(v_tmp_interval); v_tmp_interval=null; }
   for (i=11; i<cpkr; i+=1) {
-    if (pkr[i]&&i!=95) {
+    if (pkr[i]&&i!=95&&i!=40&&i!=71) { console.log(i);
       $.id('m' + i).innerHTML = '';
       $.id('r' + i).innerHTML = '';
       $.id('mr' + i).innerHTML = '';
@@ -55,7 +55,7 @@ function f_refresh() {
   v_pi=1; v_tmp_interval=setInterval(f_iteration,30);
 } function f_iteration() {
   f_setVars053(); /* Вызов функции из text0_53 */
-  f_i_t(); v_pi+=1; if (v_pi>=a_mtr.length) { clearInterval(v_tmp_interval); v_tmp_interval=null; }
+  f_i_t(); v_pi+=1; console.log(v_pi); if (v_pi>=a_mtr.length) { clearInterval(v_tmp_interval); v_tmp_interval=null; }
 }
 
 <?php if (1==2) { ?>{*text0_52*}<?php } ?>

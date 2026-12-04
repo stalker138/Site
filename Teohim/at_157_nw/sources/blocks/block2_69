@@ -1,45 +1,57 @@
 <h1>Наливной резиновый пол</h1>
 <div class="px5"></div>
+
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=30;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:500px" itemprop="description">
 <p class="fleft fwb fs13"><strong>Резиновый наливной пол</strong> – цветной полиуретановый состав для<br>
 устройства спортивных и других высокоэластичных покрытий.</p>
-<p class="fright"><l2 id="61" class="fwb">Все полиуретановые наливные полы</l2></p>
+</div>
+</div>
+
+<?php 
+fmtr_links(array(2061), array('%Все полиуретановые наливные полы%'));
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
- <p class="mt0 fwb"><span class="fwn"><?php print $mtr[30][0] ?></span> Элакор-ПУ - Резиновый наливной пол ЦЕНА</p>
- <?php print fmtr2(30); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(30,'<?php print str_replace('%','',$mtr[30][1]); ?>')">Купить Резиновый наливной пол</div>
-<div class="px10"></div>
-<table style="color:#555555"><tbody><tr><th class="fs11 fwb" colspan="2">Стоимость за м2 за 1мм толщины покрытия:</th></tr>
-<tr><td class="fs11">- Наливное покрытие (кварц 50%) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[30][8])+4.5);?>р</td></tr>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Резиновый наливной пол', 'Резиновый наливной пол', 862, 801);
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+
+<table class="mat_repair" style="color:#555555"><tbody><tr><th class="fs11 fwb" colspan="2">Стоимость за м2 за 1мм толщины покрытия:</th></tr>
+<?php if (1==2) { ?><tr><td class="fs11">- Наливное покрытие (кварц 50%) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[30][8])+4.5);?>р</td></tr><?php } ?>
 <tr><td class="fs11">- Наливное покрытие (без кварца) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[30][8])*1.2);?>р</td></tr>
 </tbody></table>
-<div class="px3"></div>
-{*text4_2*}
-{*text4_5*}
 </div>
-<div class="px0n"></div>
-<div class="dmtrr" style="width:auto">
-<div class="dfas" style="width:200px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>16кг</td><td class="">+ 5кг</td><td>= <span>21кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">0,8 + 0,25 = 1,05кг - цена <?php print fc50(30,1.05,150); ?>р</td></tr>
-</tbody></table>
+
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Резиновый наливной пол');
+fmtr_descr($ndx_mtr, '');
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:95px; height:80px;" src="/img/bottles/elastichnyj-nalivnoj-pol3_s.jpg" onclick="$.zoomImg(this,'/img/bottles/elastichnyj-nalivnoj-pol3.jpg',200,25,800,800,'Эластичный наливной пол',-25);" title="Эластичный наливной пол" alt="Эластичный наливной пол"/>
-<div class="plus01"></div>
-</div>
-<div class="px5"></div>
 {*text5_4*}
-<div class="px5"></div>
-</div>
 <div class="px12"></div>
 
 {*text4_12*}
@@ -48,8 +60,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/rezinovyj-nalivnoj-pol.pdf?'.filemtime($pb_root.'downloads/rezinovyj-nalivnoj-pol.pdf').'" title="Элакор-ПУ Эластичный наливной пол. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
 <p><span>Резиновый наливной пол Элакор-ПУ</span> – полиуретановый двухкомпонентный наливной состав.<br>После полимеризации (твердения) образует высокопрочное эластичное покрытие.</p>
 <p class="mt5">Выбор цвета – по каталогу RAL. </p>
 <p><span>Назначение.</span><br>
@@ -91,10 +101,7 @@
 <p><span>Обратите внимание!</span> Если Вы используете не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов используйте весы.<br>
 <span>Соотношение компонентов указано на этикетке компонента «А».</span><br>
 Обратите внимание, что соотношение компонентов указано по весу.</p>
-<ul>
- <li>Перемешать компонент «А» в течение 2-3 минут до однородного состояния.</li>
- <li>Не прерывая перемешивания постепенно влить компонент «Б».<br>Тщательно перемешать до однородного состояния в течение 3-4 минут.</li>
-</ul>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.</p>
 <p><span>Готовый состав сразу вылить и распределить по поверхности.</span><br>
 Время работы с наливным полом на поверхности – не более 30мин</p>
 
@@ -190,8 +197,8 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">29ноя23</div>
+<div id="dateDoc">17фев25</div>
 
-<div class="pb_hidden">
- <img src="/img/labels/elastichnyj-nalivnoj-pol.jpg" alt="">
-</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Резиновый наливной пол', 'Резиновый наливной пол');
+?>

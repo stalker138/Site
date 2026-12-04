@@ -1,45 +1,48 @@
 <h1>Грунтовка глубокого проникновения</h1>
 <div class="px5"></div>
-<p><strong>Грунтовка глубокого проникновения</strong> – <span>Элакор-ПУ Грунт-2К/50</span> - двухкомпонентный полиуретановый грунт.<br>
-После твердения образует прочный твердо-эластичный полимер с высокой ударной вязкостью.</p>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=83;
+fmtr_micro($ndx_mtr); ?>
+<p itemprop="description" class="fleft tal" style="max-width:520px"><strong>Грунтовка глубокого проникновения</strong> – <span>Элакор-ПУ Грунт-2К/50</span> <span class="fwn nw">- двухкомпонентный полиуретановый грунт.</span><br>
+После твердения образует прочный твердо-эластичный полимер <span class="fwn nw">с высокой ударной вязкостью.</span></p>
+</div>
+<?php 
+fmtr_links(array(1107), array('Все %полиуретановые грунты% Элакор'));
+?>
 <div class="px10b"></div>
-<div class="px5"></div>
+<div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[83][0] ?></span> Грунт-2К/50 - <strong>грунтовка глубокого проникновения цена</strong></p>
-<?php print fmtr2(83); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(83,'<?php print str_replace('%','',$mtr[83][1]); ?>')">Купить грунтовку глубокого проникновения</div>
-<div class="px5"></div>
-{*text4_8*}
-{*text4_3*}
-<p class="fwb fs13">Все <l1 id="107">полиуретановые грунты</l1> Элакор</p>
-<div class="px0"></div>
+<div class="matflex">
+
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", $descr = "<br>грунтовка глубокого проникновения");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px10n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:200px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>9кг</td><td>+ 10кг</td><td>= <span>19кг</span></td></tr>
-<tr><td>18кг</td><td>+ 20кг</td><td>= <span>38кг</span></td></tr>
-<tr><td>45кг</td><td>+ 50кг</td><td>= <span>95кг</td></tr>
-<tr><td>180кг</td><td>+ 200кг</td><td>= <span>380кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">0,45 + 0,5 = 0,95кг - цена <?php print fc50(83,0.95,150); ?>р</td></tr>
-<tr><td colspan="3">0,9 + 1,0 = 1,9кг - цена <?php print (fc50(83,0.95,150)*2-200); ?>р</td></tr>
-</tbody></table>
+
+<div class="matf2" style="width:350px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Грунтовка глубокого проникновения', 'Грунтовка глубокого проникновения', 968, 746);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:145px;height:116px" src="/img/bottles/poliuretanovyj-grunt-2k-50_s.jpg" onclick="$.zoomImg(this,'/img/bottles/poliuretanovyj-grunt-2k-50.jpg',200,25,800,600,'Грунтовка глубокого проникновения',-25);" title="Грунтовка глубокого проникновения" alt="Грунтовка глубокого проникновения"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить грунтовку глубокого проникновения');
+fmtr_descr($ndx_mtr, ' - грунтовка глубокого проникновения');
+?>
+</div>
 {*text5_4*}
-<div class="px5"></div>
-</div>
 <div class="px12"></div>
 
 {*text4_12*}
@@ -48,7 +51,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/elakor-pu-grunt-2k-50.pdf?'.filemtime($pb_root.'downloads/elakor-pu-grunt-2k-50.pdf').'" style="margin-left:10px" title="Элакор-ПУ Грунт-2К/50 - грунтовка глубокого проникновения. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p><span>Элакор-ПУ Грунт-2К/50 Грунтовка глубокого проникновения</span> специально разработана для эффективной пропитки бетона и других капиллярно-пористых материалов.</p>
 <p>Отличается крайней текучестью, очень высокой проникающей и вяжущей способностью, что обеспечивает глубокую пропитку и максимальное упрочнение капиллярно-пористых поверхностей. Эффективно проникает в плотные основания и основания с повышенной влажностью. Глубина пропитанного слоя для бетонов М200-М300 составляет 4-5мм, при использовании специальной технологии нанесения – до 10мм и более.</p>
@@ -235,13 +237,7 @@
 
 <div id="mtr_body_4">
 <!--noindex-->
-<ul>
- <li><l3 id="201" class="fwb" rel="nofollow">Свидетельство о государственной регистрации, Таможенный союз</l3> (гигиенический сертификат)</li>
- <li class="mt10"><l3 id="202" class="fwb" rel="nofollow">Сертификат соответствия (пожарной безопасности)</l3></li>
- <li class="mt10"><l3 id="204" class="fwb" rel="nofollow">Сертификат соответствия</l3></li>
- <li class="mt10"><l3 id="206" class="fwb" rel="nofollow">Заключение на применение в детских и лечебно-профилактических учреждениях</l3></li>
- <li class="mt10"><l3 id="207" class="fwb" rel="nofollow">Заключение НИКИМТ «Дезактивируемость и радстойкость»</l3>. Разрешение на применение на объектах Росатома.</li>
-</ul>
+<?php fmtr_srt($a_srt_pu); ?>
 <div class="px5"></div>
 <!--/noindex-->
 </div>
@@ -251,8 +247,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">03дек24</div>
-
-<div class="pb_hidden">
- <img src="/img/bottles/poliuretanovyj-grunt-2k-50.jpg" alt="">
-</div>
+<div id="dateDoc">02фев25</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Грунтовка глубокого проникновения', 'Грунтовка глубокого проникновения');
+?>

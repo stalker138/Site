@@ -63,9 +63,9 @@
 *end*10
 
 *number*11
-*options*		1000000000
+*options*		0000000000
 *file*			text0_11
-*name*			СКРИПТ google-analytics.com/ga.js
+*name*			empty11
 *end*11
 
 *number*12
@@ -141,15 +141,15 @@
 *end*23
 
 *number*24
-*options*		0000000000
+*options*		1000000000
 *file*			text0_24
-*name*			empty24
+*name*			Функции автоматизации формирования страницы материалов
 *end*24
 
 *number*25
-*options*		0000000000
+*options*		1000000000
 *file*			text0_25
-*name*			empty25
+*name*			Стили страницы материалов
 *end*25
 
 *number*26
@@ -213,9 +213,9 @@
 *end*35
 
 *number*36
-*options*		0000000000
+*options*		1000000000
 *file*			text0_36
-*name*			empty36
+*name*			КОРЗИНА - блок-ссылка с краткой информацией поверх контента. КОЛЕРОВКИ
 *end*36
 
 *number*37
@@ -365,7 +365,7 @@
 *number*61
 *options*		1000000000
 *file*			text0_61
-*name*			JS - Всплыващие подказки для прайс-листа
+*name*			JS - НАЦЕНКИ RAL + Всплыващие подказки для прайс-листа
 *end*61
 
 *number*62
@@ -375,9 +375,9 @@
 *end*62
 
 *number*63
-*options*		0000000000
+*options*		1000000000
 *file*			text0_63
-*name*			empty63
+*name*			Всплывающее окно Куки
 *end*63
 
 *number*64

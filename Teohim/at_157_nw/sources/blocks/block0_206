@@ -5,7 +5,7 @@
 <span>Для проезда на склад нужно заказать пропуск, звоните на склад!!!</span></p>
 <div class="px0"></div>
 
-<p><span>Телефон:</span> <a class="consult" href="tel:+79167163578" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">8-916-716-35-78</a></p>
+<p><span>Телефон:</span> <a class="consult" href="tel:+79167163578">8-916-716-35-78</a></p>
 <p class="fleft"><span>Контактное лицо:</span>  Евграфов Олег</p>
 <p class="fright"><span>Время работы:</span> будни с 9<sup>00</sup> до 17<sup>00</sup></p>
 <div class="px0"></div>

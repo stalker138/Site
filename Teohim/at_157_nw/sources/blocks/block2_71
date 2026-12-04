@@ -1,44 +1,52 @@
 <h1>Наполненные полиуретановые наливные полы</h1>
 <div class="px5"></div>
-
-<div class="fleft">
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=26;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:500px" itemprop="description">
 <p><strong>Полиуретановый наливной пол Наполненный</strong><br>
 <span class="fs13">Элакор-ПУ</span> - полиуретановый компаунд с кварцем.<br>
 После твердения образует гладкую поверхность</p>
 </div>
-<p class="fright"><l2 id="61" class="fwb">все Полиуретановые наливные полы</l2></p>
+</div>
+
+<?php 
+fmtr_links(array(2061), array('%все Полиуретановые наливные полы%'));
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
-<div class="dmtrl">
- <p class="mt0 fwb"><span class="fwn"><?php print $mtr[26][0] ?></span> Полиуретановый наливной пол Наполненный- цена.</p>
- <?php print fmtr2(26); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(26,'<?php print str_replace('%','',$mtr[26][1]); ?>')">Купить Полиуретановый наливной пол<br>Наполненный</div>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_5*}
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr" style="width:auto">
-<div class="dfas" style="width:160px;">
-<table class="tfas" style="padding:5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка:</td></tr>
-<tr><td>Компонент «А»</td><td class="tar">26,5кг</td></tr>
-<tr><td>Компонент «Б»</td><td class="tar">3,5кг</td></tr>
-<tr><td class="fwb">Итого Комплект</td><td class="tar fwb">30кг</td></tr>
-<tr><td colspan="2" style="height:5px"></td></tr>
-<tr><td colspan="2"><span>Образец-пробник:</span><div class="px3"></div>2,65+0,35=3кг - цена <?php print fc50(26,3,150); ?>р</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановый наливной пол Наполненный', 'Полиуретановый наливной пол Наполненный', 841, 841);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:125px; height:105px;" src="/img/bottles/poliuretanovyj-nalivnoj-pol3_s.jpg" onclick="$.zoomImg(this,'/img/bottles/poliuretanovyj-nalivnoj-pol3.jpg',200,25,800,816,'Полиуретановый наливной пол Наполненный',-25);" title="Полиуретановый наливной пол Наполненный" alt="Полиуретановый наливной пол Наполненный"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полиуретановый наливной пол Наполненный');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
 {*text5_4*}
-<div class="px5"></div>
-</div>
-<div class="px10"></div>
+<div class="px12"></div>
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -47,9 +55,7 @@
 
 <div id="mtr_body_1" class="active">
 
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/poliuretan-nalivnoj-pol-napolnennyi.pdf?'.filemtime($pb_root.'downloads/poliuretan-nalivnoj-pol-napolnennyi.pdf').'" title="Полиуретановый наливной пол Наполненный. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
-<p style="margin-right:150px; text-align:left"><span class="fs13">Элакор-ПУ наливной пол Наполненный</span> – полиуретановый двухкомпонентный состав с введённым фракционированным кварцевым песком. Несмотря на наличие в составе кварца – при нанесении самовыравнивается (самонивелируется), образуя гладкую поверхность. Допускается очень легкая фактура поверхности.</p>
+<p><span class="fs13">Элакор-ПУ наливной пол Наполненный</span> – полиуретановый двухкомпонентный состав с введённым фракционированным кварцевым песком. Несмотря на наличие в составе кварца – при нанесении самовыравнивается (самонивелируется), образуя гладкую поверхность. Допускается очень легкая фактура поверхности.</p>
 
 <p class="mt15 fs13 fwb c2">Назначение.</p>
 <ul class="mt5">
@@ -92,10 +98,7 @@
 <p class="mt15 fs13 fwb c2">Подготовка материала к работе</p>
 <p class="mt5">Компоненты наливного пола в таре дозированы, при замесе полного комплекта взвешивания не требуется.</p>
 <p><span class="cf00">ВНИМАНИЕ!</span> Если используется не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов «А» и «Б» используйте весы.</p>
-
-<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин.<br>
-- Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин.<br>
-- При перемешивании влить комп. «Б» (канистра), мешать до полностью однородного состояния, 3-4мин.<br>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.</p>
 - Следите, чтобы перемешивался весь объем материала, и не оставалось «мертвых зон» у дна и стенок тары.<br>
 - После смешивания дайте отстояться материалу 1-2мин. для выхода вовлеченного воздуха.<br>
 - После отстоя материал <span>СРАЗУ вылить</span> на поверхность распределить.<br>
@@ -238,8 +241,8 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">10сен23</div>
+<div id="dateDoc">17фев25</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/poliuretanovyj-nalivnoj-pol3.jpg" alt="">
-</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Полиуретановый наливной пол Наполненный', 'Полиуретановый наливной пол Наполненный');
+?>

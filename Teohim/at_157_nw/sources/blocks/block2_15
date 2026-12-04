@@ -1,39 +1,48 @@
 <h1>Эпоксидная краска</h1>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=49;
+fmtr_micro($ndx_mtr); ?>
+</div>
+
+<?php 
+//fmtr_links();
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[49][0] ?></span> Элакор-ЭД Эмаль-2К/100 - <strong>эпоксидная краска<br>(эпоксидная эмаль) фактурная. Цена</strong></p>
-<?php print fmtr2(49); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(49,'<?php print str_replace('%','',$mtr[49][1]); ?>')">Купить эпоксидную краску (эпоксидную эмаль)</div>
-<div class="px5"></div>
-{*text4_6*}
-{*text4_5*}
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "эпоксидная краска<br>(эпоксидная эмаль) фактурная");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:170px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Компонент «А»</td><td>&nbsp;</td><td>10,8кг</td></tr>
-<tr><td>Компонент «Б»</td><td>&nbsp;</td><td>1,8кг</td></tr>
-<tr><td class="fwb">Итого комплект</td><td>&nbsp;</td><td class="fwb">12,6кг</td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">1,2+0,2 = 1,4кг - цена <?php print fc50(49,1.4,150); ?>р</td></tr>
-</tbody></table>
+<div class="matf2" style="width:330px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Эпоксидная краска', 'Эпоксидная краска', 891, 583);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:130px;height:95px" src="/img/bottles/epoksidnaja-kraska-emal_s.jpg" onclick="$.zoomImg(this,'/img/bottles/epoksidnaja-kraska-emal.jpg',200,25,800,600,'Эпоксидная краска',-25);" title="Эпоксидная краска" alt="Эпоксидная краска"/>
-<div class="plus01"></div>
 </div>
-<div class="px0"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить эпоксидную краску (эпоксидную эмаль)');
+fmtr_descr($ndx_mtr, ' - Эпоксидная краска');
+?>
+</div>
 {*text5_4*}
-<div class="px0"></div>
-</div>
-<div class="px10"></div>
-{*text4_11*}
 <div class="px12"></div>
+
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -44,8 +53,8 @@
 
 <div class="photoblock">
 <div class="px10"></div>
-<img class="pb_ismall pb_gal_itm" src="/img/ed-emal-fakturnaya1_s.jpg" onclick="$.zoomImg(this,'/img/ed-emal-fakturnaya-1.jpg',200,25,900,1200,'ЭД Эмаль Фатурная Вид вблизи',-25,1,0,1);" title="ЭД Эмаль Фатурная Вид вблизи" alt="ЭД Эмаль Фатурная Вид вблизи"/>
-<img class="pb_ismall pb_gal_itm" src="/img/ed-emal-fakturnaya2_s.jpg" onclick="$.zoomImg(this,'/img/ed-emal-fakturnaya-2.jpg',200,25,886,1200,'ЭД Эмаль Фатурная Вид издали',-25,1,0,1);" title="ЭД Эмаль Фатурная Вид издали" alt="ЭД Эмаль Фатурная Вид издали"/>
+<img class="pb_ismall pb_gal_itm" src="/img/ed-emal-fakturnaya1_s.jpg" onclick="$.zoomImg(this,'/img/ed-emal-fakturnaya-1.jpg',200,25,900,1200,'ЭД Эмаль Фатурная Вид вблизи',-25,1,0,1);" title="ЭД Эмаль Фатурная Вид вблизи" alt="ЭД Эмаль Фатурная Вид вблизи">
+<img class="pb_ismall pb_gal_itm" src="/img/ed-emal-fakturnaya2_s.jpg" onclick="$.zoomImg(this,'/img/ed-emal-fakturnaya-2.jpg',200,25,886,1200,'ЭД Эмаль Фатурная Вид издали',-25,1,0,1);" title="ЭД Эмаль Фатурная Вид издали" alt="ЭД Эмаль Фатурная Вид издали">
 <div class="px10"></div>
 </div>
 
@@ -84,13 +93,13 @@
 <p>Уточнить цены и купить эпоксидную краску (эпоксидную эмаль) Элакор-ЭД Эмаль-2К вы можете, позвонив нам или оформив заказ на сайте.</p>
 
 <div class="dph1">Эпоксидная краска<br>
-<img class="pb_ismall" src="/img/jepoksidnaja-kraska_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnaja-kraska.jpg',200,25,800,600,'Эпоксидная краска',-25,1,0,1);" title="Эпоксидная краска" alt="Эпоксидная краска"/>
+<img class="pb_ismall" src="/img/jepoksidnaja-kraska_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnaja-kraska.jpg',200,25,800,600,'Эпоксидная краска',-25,1,0,1);" title="Эпоксидная краска" alt="Эпоксидная краска">
 </div>
 <div class="dph1">Эпоксидная краска<br>
-<img class="pb_ismall" src="/img/jepoksidnaja-kraska-2_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnaja-kraska-2.jpg',200,25,800,600,'Эпоксидная краска',-25,1,0,1);" title="Эпоксидная краска" alt="Эпоксидная краска"/>
+<img class="pb_ismall" src="/img/jepoksidnaja-kraska-2_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnaja-kraska-2.jpg',200,25,800,600,'Эпоксидная краска',-25,1,0,1);" title="Эпоксидная краска" alt="Эпоксидная краска">
 </div>
 <div class="dph1r0">Эпоксидная краска для бетона<br>
-<img class="pb_ismall" src="/img/jepoksidnaja-kraska-dlja-betona_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnaja-kraska-dlja-betona.jpg',200,25,800,600,'Эпоксидная краска для бетона',-25,1,0,1);" title="Эпоксидная краска для бетона" alt="Эпоксидная краска для бетона"/>
+<img class="pb_ismall" src="/img/jepoksidnaja-kraska-dlja-betona_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnaja-kraska-dlja-betona.jpg',200,25,800,600,'Эпоксидная краска для бетона',-25,1,0,1);" title="Эпоксидная краска для бетона" alt="Эпоксидная краска для бетона">
 </div>
 
 </div>
@@ -107,22 +116,15 @@
 </ul>
 <p><span>2. Подготовка эпоксидной краски к нанесению.</span><br>
 <span>Внимание!</span> Если используете не полный комплект материала – сначала перемешайте комп. «А» и только после этого отлейте необходимое количество. Для дозировки компонентов использовать весы.</p>
-<ul>
-<li>Соотношение компонентов А:Б указано на этикетке компонента «А».</li>
-<li>Использовать миксер для красок (400-600об/мин) с ленточной мешалкой.</li>
-<li>Перемешать компонент «А» до однородного состояния (примерно 2-3 минуты).</li>
-<li>Не останавливая перемешивания влить компонент «Б» и мешать еще 3-5 минут.</li>
-</ul>
-
+<p>Соотношение компонентов указано на этикетке компонента «А».</p>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.</p>
 <p><span>Нанесение.</span><br>
 Способ нанесения: валики, кисти.</p>
 
-<p><span>Вариант 1. Фактурная поверхность.</span><br>
-Рекомендуется 2 слоя. Расход на слой – 160-180г/м<sup>2</sup>. Сушка слоя – 12-16 час.<br>
+<p>Рекомендуется нанесение за 2 слоя. Расход на слой – 250-300г/м<sup>2</sup>. Сушка слоя – 12-16 час.<br>
 <span>Важно!</span> Соблюдайте расход материала. При перерасходе могут появляться следы от валика.</p>
 
-<p><span>Вариант 2. Гладкая поверхность. </span><br>
-Рекомендуется 1 слой. Расход на слой – 400-500г/м<sup>2</sup>.</p>
+<p>Время работы со смешанным материалом, вылитым на поверхность – не более 20 минут.</p>
 
 <p>Важно, что наша <strong>эпоксидная краска</strong> может наноситься как методом окрашивания, так и методом налива.</p>
 </div>
@@ -137,7 +139,7 @@
 </tr>
 <tr>
  <td class="tdl">Соотношение компонентов А:Б, по массе<br><span class="cf00">Внимание!</span> Соотношение может меняться. Точное соотношение указано на этикетке компонента «А».</td>
- <td>6 : 1</td>
+ <td>5 : 1</td>
 </tr>
 <tr>
  <td class="tdl">Массовая доля нелетучих веществ (сухой остаток), %</td>
@@ -202,11 +204,15 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">18сен23</div>
+<div id="dateDoc">29июл25</div>
 
 <div class="pb_hidden">
-<img src="/img/bottles/epoksidnaja-kraska-emal.jpg" alt="">
-<img src="/img/jepoksidnaja-kraska.jpg" title="" alt=""/>
-<img src="/img/jepoksidnaja-kraska-2.jpg" title="" alt=""/>
-<img src="/img/jepoksidnaja-kraska-dlja-betona.jpg" title="" alt=""/>
+<img src="/img/jepoksidnaja-kraska.jpg" title="" alt="">
+<img src="/img/jepoksidnaja-kraska-2.jpg" title="" alt="">
+<img src="/img/jepoksidnaja-kraska-dlja-betona.jpg" title="" alt="">
 </div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Эпоксидная краска', 'Эпоксидная краска');
+?>
+

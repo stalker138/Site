@@ -1,86 +1,65 @@
 <h1>Самовыравнивающийся эпоксидный наливной пол</h1>
 <div class="px5"></div>
-
-<div class="fleft">
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=57;
+//$ndx_mtr2=70;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:500px" itemprop="description">
 <p><strong>Эпоксидный Самовыравнивающийся наливной пол</strong><br>
 <span>Элакор-ЭД Классик</span> - цветной двухкомпонентный состав.</p>
 <p>После отверждения образует покрытие с высокими декоративными свойствами,<br>
 высокой прочностью и износостойкостью, химической стойкостью.<br>
 В момент нанесения отсутствует запах.</p>
 </div>
-<p class="fright"><l2 id="63" class="fs13 fwb">Все Эпоксидные наливные полы</l2></p>
-<div class="px0"></div>
+</div>
+
+<?php 
+fmtr_links(array(2063), array('%Все Эпоксидные наливные полы%'));
+?>
+<div class="px10b"></div>
+<div class="px10"></div>
+
 <p>Базовые цвета: RAL7035 (светло-серый), RAL7040 (средне-серый). Другие цвета – под заказ, колеровка по RAL.</p>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[57][0] ?></span> Эпоксидный наливной пол Классик цена. Базовые.</p>
-<?php print fmtr2(57); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(57,'<?php print str_replace('%','',($mtr[57][1].'</span><br>Модификация: <span>Базовые')); ?>')">Купить эпоксидный наливной пол Классик - Базовый</div>
-<div class="px10"></div>
-<p class="fwb"><span class="fwn"><?php print $mtr[70][0] ?></span> Эпоксидный наливной пол Классик цена. Цветные.</p>
-<?php print fmtr2(70); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(70,'<?php print str_replace('%','',($mtr[70][1].'</span><br>Модификация: <span>Цветные')); ?>')">Купить эпоксидный наливной пол Классик - Цветной</div>
-<div class="px5"></div>
-{*text4_6*}
-<p class="mt0">Хранить и транспортировать при температуре от 0° до +25°С.</p>
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "Эпоксидный наливной пол Классик", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="px5"></div>
-<div class="dfas" style="width:200px">
-<table class="tfas" style="padding:5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка: Базовые</td></tr>
-<tr><td class="tal" style="white-space:nowrap">Комп «А»</td><td class="tal" style="white-space:nowrap">+ Комп «Б»</td><td class="tal" style="white-space:nowrap">= <span>Комплект</span></td></tr>
-<tr><td class="tac">25,5кг</td><td class="tac">3,4кг</td><td class="tal">= <span>28,9кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">1,05+0,14=1,19кг - цена <?php print fc50(57,1.19,150); ?>р</td></tr>
-</tbody></table>
-<div class="px30"></div>
-<table class="tfas" style="padding:5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка: Цветные</td></tr>
-<tr><td class="tal" style="white-space:nowrap">Комп «А»</td><td class="tal" style="white-space:nowrap">+ Комп «Б»</td><td class="tal" style="white-space:nowrap">= <span>Комплект</span></td></tr>
-<tr><td class="tac">23,8кг</td><td class="tac">3,4кг</td><td class="tal">= <span>27,2кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">1,05+0,15=1,2кг - цена <?php print fc50(70,1.2,150); ?>р</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Эпоксидный наливной пол Классик', 'Эпоксидный наливной пол Классик', 844, 844);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:120px;height:101px;"src="/img/bottles/epoksidnyj-nalivnoj-pol3_s.jpg" onclick="$.zoomImg(this,'/img/bottles/epoksidnyj-nalivnoj-pol3.jpg',200,25,800,800,'Эпоксидный наливной пол',-25);" title="Эпоксидный наливной пол" alt="Эпоксидный наливной пол"/>
-<div class="plus01"></div>
 </div>
-<div class="px0"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 </div>
-<div class="px10"></div>
-{*text4_11*}
 <div class="px10b"></div>
-<div class="px10"></div>
-<div class="dmtrl">
-<table style="color:#555555"><tbody><tr><th class="fs11 fwb" colspan="2">Стоимость за м2 за 1мм толщины покрытия:</th></tr>
-<tr><td class="fs11">- Кварцнаполненное покрытие –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*0.657+17.238);?>р</td></tr>
-<tr><td class="fs11">- Наливной Промышленный пол (кварц 1:1) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])+9);?>р</td></tr>
-<tr><td class="fs11">- Наливное покрытие (кварц 30%) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*1.35+3.645);?>р</td></tr>
-<tr><td class="fs11">- Наливное покрытие (без кварца) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*1.63);?>р</td></tr>
-</tbody></table>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Эпоксидный наливной пол Классик');
+fmtr_descr($ndx_mtr, '');
+?>
 </div>
-<div class="dmtrr">
 {*text5_4*}
-<div class="px0"></div>
-</div>
 <div class="px12"></div>
-
 {*text4_12*}
 <div class="px7"></div>
 
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/elakor-ed-nalivnoj-pol-classic.pdf?'.filemtime($pb_root.'downloads/elakor-ed-nalivnoj-pol-classic.pdf').'" style="margin-left:10px" title="Эпоксидный наливной пол классик. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+<?php //fmtr_descr1($ndx_mtr); ?>
 
 <p class="fwb fs13 c2">Назначение</p>
 <ul class="mt5">
@@ -135,17 +114,11 @@
 
 <p class="fwb">2. Подготовка эпоксидного наливного пола к нанесению.</p>
 
-<p><span class="fwb fs13 cf00">Внимание!</span> Если используете не полный комплект – сначала перемешайте комп. «А» и только после этого отлейте необходимое количество этого компонента.</p>
-<ul>
-<li>Соотношение компонентов А:Б указано на этикетке компонента «А».</li>
-<li>Использовать миксер для красок (400-600об/мин) с ленточной мешалкой.</li>
-<li>Перемешать компонент «А» до однородного состояния (примерно 2-3 минуты).</li>
-<li>Не останавливая перемешивания влить компонент «Б» и мешать еще 3-5 минут.</li>
-</ul>
+<p><span class="fwb fs13 cf00">Внимание!</span> Если используете не полный комплект – сначала перемешайте комп. «А» и только после этого отлейте необходимое количество этого компонента. Для дозировки компонентов «А» и «Б» обязательно использовать весы.</p>
+<p>Соотношение компонентов указано на этикетке компонента «А».</p>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.</p>
 
-<p><span>Важно!</span> Тщательно перемешивайте материал по всему объёму, включая зоны у стенок и дна тары.</p>
-
-<p>После смешивания выдержать материал 2-3 минуты для выхода вовлеченного воздуха.<br>
+<p><span>Важно!</span> Тщательно перемешивайте материал по всему объёму, включая зоны у стенок и дна тары.<br>
 Готовый наливной пол сразу вылить на поверхность и распределить раклей или зубчатым шпателем.</p>
 
 <p>При устройстве промышленных наливных полов в материал при перемешивании сразу добавляется кварцевый песок<br>(см. соответствующую инструкцию).</p>
@@ -158,24 +131,20 @@
 <p class="fwb">До отверждения.</p>
 <table class="tsrt"><tbody>
 <tr><th>Наименование показателя</th><th style="width:75px;">Значение</th>
-</tr><tr>
- <td class="tdl"style="border-bottom:none;">Соотношение компонентов А:Б, по массе: - базовые цвета</td>
- <td style="border-bottom:none;">7,5 : 1</td>
-</tr><tr>
- <td class="tdl" style="border-top:none; border-bottom:none;">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp; - другие цвета</td>
- <td style="border-top:none; border-bottom:none;">7,0 : 1</td>
-</tr><tr>
- <td class="tdl" style="border-top:none;"><span class="cf00">Внимание!</span> Соотношение может меняться. Точное соотношение указано на этикетке компонента «А».</td>
- <td style="border-top:none">&nbsp;</td>
+</tr>
+<tr>
+ <td class="tdl">Соотношение компонентов А:Б, по массе<br><span class="cf00">Внимание!</span> Соотношение может меняться.<br>Точное соотношение указано на этикетке компонента «А».</td>
+ <td>6,5 : 1</td>
+ <td></td>
 </tr><tr>
  <td class="tdl">Массовая доля нелетучих веществ (сухой остаток), %</td>
  <td>100</td>
 </tr><tr>
  <td class="tdl">Плотность готовой смеси (А+Б), кг/л</td>
- <td>1,63±0,02</td>
+ <td>1,58±0,02</td>
 </tr><tr>
  <td class="tdl">Расход (А+Б) при толщине слоя 1мм, кг</td>
- <td>1,63</td>
+ <td>1,58</td>
 </tr><tr>
  <td class="tdl">Жизнеспособность готовой смеси на поверхности бетона при температуре (20±2)°С мин, не менее</td>
  <td>40</td>
@@ -284,8 +253,9 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">20дек24</div>
+<div id="dateDoc">14июл25</div>
 
-<div class="pb_hidden">
- <img src="/img/labels/epoksidnyj-nalivnoj-pol.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Эпоксидный наливной пол', 'Эпоксидный наливной пол');
+?>

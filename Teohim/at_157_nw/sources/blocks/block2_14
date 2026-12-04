@@ -1,43 +1,52 @@
 <h1>Антистатический грунт</h1>
 <div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=15;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:500px" itemprop="description">
 <p class="fwb"><strong>Антистатический грунт</strong> (грунтовка) для устройства токопроводящих покрытий полов.</p>
-<div class="px10b"></div>
-<div class="px10"></div>
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[15][0] ?></span> Элакор-ПУ Антистатический грунт цена</p>
-<?php print fmtr2(15); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(15,'<?php print str_replace('%','',$mtr[15][1]); ?>')">Купить Антистатический грунт</div>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_4*}
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:195px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td class="tac">8,4кг</td><td class="tac">+ 1,2кг &nbsp;</td><td>= <span>9,6кг</span></td></tr>
-<tr><td class="tac">17,5кг</td><td class="tac">+ 2,5кг &nbsp;</td><td>= <span>20кг</span></td></tr>
-</tbody></table>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:115px;height:100px" src="/img/bottles/antistaticheskij-grunt_s.jpg" onclick="$.zoomImg(this,'/img/bottles/antistaticheskij-grunt.jpg',200,25,800,780,'Антистатический грунт',-25);" title="Антистатический грунт" alt="Антистатический грунт"/>
-<div class="plus01"></div>
-</div>
-<div class="px0"></div>
-{*text5_4*}
-<div class="px0"></div>
-</div>
-<div class="px10"></div>
-{*text4_11*}
-<div class="px10b"></div>
 
+<?php 
+fmtr_links(array(1005));
+?>
+<div class="px10b"></div>
+<div class="px10"></div>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+<div class="matf2" style="width:330px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Антистатический грунт', 'Антистатический грунт', 816, 802);
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
 <p><span>Антистатический грунт Элакор-ПУ</span> – электропроводящая полиуретановая двухкомпонентная грунтовка.</p>
-<p class="fright fwb fs13 c2">Все <l1 id="5">Антистатические полы</l1></p>
 <p>Объемное удельное электрическое сопротивление ( Rv ): 100..200 Ом х м.</p>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Антистатический грунт');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
+{*text5_4*}
 <div class="px12"></div>
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -64,9 +73,11 @@
 </ul>
 
 <p><span>2. Подготовка материала к работе.</span><br>
-Тщательно перемешать компонент «А» (черный) до однородного состояния (1-2мин).<br>
-Не переставая перемешивать, постепенно вливать компонент «Б».<br>
-Тщательно перемешать миксером для красок в течение 3мин. (400-600об/мин). Закрыть тару и дать отстояться в течение 15-20 мин, а затем повторно перемешать. Время работы с материалом после отстаивания – не более 40мин.</p>
+<span class="fwb cf00">ВНИМАНИЕ!</span> Если используется не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов «А» и «Б» используйте весы.<br>
+Компоненты смешивать миксером для красок, частота вращения 400-600об/мин.<br>
+Тщательно перемешать компонент «А» (черный) до однородного состояния, 2-3мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.<br>
+Закрыть тару и дать отстояться в течение 5-10 мин, а затем повторно перемешать.<br>
+Время работы с материалом после отстаивания – не более 40мин.</p>
 
 <p><span>3. Нанесение.</span><br>
 Антистатический грунт наносится на подготовленные (грунтованные или шпатлеванные) поверхности после наклейки токоотводящей медной ленты. Способ нанесения: валики (ворс 12-14мм) или кисти, стойкие к воздействию растворителей.<br>
@@ -184,8 +195,9 @@
 
 </div>
 
-<div id="dateDoc">20сен23</div>
+<div id="dateDoc">17фев25</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/antistaticheskij-grunt.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Антистатический грунт', 'Антистатический грунт');
+?>

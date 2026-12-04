@@ -1,46 +1,59 @@
 <h1>Эпоксидный антикоррозионный грунт</h1>
 <div class="px5"></div>
-
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=164;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:520px" itemprop="description">
 <p><strong>Антикоррозионная грунт-эмаль</strong> <span>Элакор-ЭД Грунт-АКЗ</span><br>
 Двухкомпонентная эпоксидная антикоррозионная грунтовка<br>
 с высокой атмосферной, антикоррозионной и химической стойкостью.</p>
-<div class="px10b"></div><div class="px5"></div>
-<p class="fs13"><span>Грунт-АКЗ</span> прошел испытания в независимой (аккредитованной) лаборатории:</p>
-<table><tbody>
-<tr><td class=="tdl fs13">Прогнозируемый срок службы в условиях эксплуатации УХЛ-1 (ГОСТ 9.401-2018)</td><td class=="fs13 tdr" style="white-space:nowrap">&nbsp;<span>– 25 лет</span></td></tr>
-<tr><td class=="tdl fs13">Прогнозируемый срок службы для категорий атмосферной коррозии: С4, С5-1, С5-М</td><td class=="fs13 tdr" style="white-space:nowrap">&nbsp;<span>– 25 лет</span></td></tr>
-</tbody></table>
-<div class="px10b"></div><div class="px10"></div>
+</div>
+</div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[164][0] ?></span> Эпоксидная антикоррозионная грунт-эмаль - цена.</p>
-<?php print fmtr2(164); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(164,'<?php print str_replace('%','',$mtr[164][1]); ?>')">Купить Эпоксидный антикоррозионный грунт</div>
-<div class="px5"></div>
-{*text4_6*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от 0° до +25°С.</p>
-</div>
-<div class="px0n"></div>
-<div class="dmtrr" style="width:auto">
-<div class="dfas" style="width:200px">
-<table class="tfas" style="padding:5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка:</td></tr>
-<tr><td class="tal" style="white-space:nowrap">Комп «А»</td><td class="tal" style="white-space:nowrap">+ Комп «Б»</td><td class="fs11 tal" style="white-space:nowrap">= <span>Комплект</span></td></tr>
-<tr><td class="tac">24,0кг</td><td class="tac">3,0кг</td><td class="tal">= <span>27,0кг</span></td></tr>
-<tr><td class="tac">12,0кг</td><td class="tac">1,5кг</td><td class="tal">= <span>13,5кг</span></td></tr>
-<tr><td colspan="2"><span>Образец-пробник:</span><div class="px3"></div>0,8+0,1=0,9кг - цена <?php print fc50(164,0.9,150); ?>р</td></tr>
+<?php 
+//fmtr_links();
+?>
+<div class="px10b"></div>
+<div class="px10"></div>
+<p class="fs13 mt0"><span>Грунт-АКЗ</span> прошел испытания в независимой (аккредитованной) лаборатории:</p>
+<table><tbody>
+<tr><td class="tdl fs13">Прогнозируемый срок службы в условиях эксплуатации УХЛ-1 (ГОСТ 9.401-2018)</td><td class="fs13 tdr" style="white-space:nowrap">&nbsp;<span>– 25 лет</span></td></tr>
+<tr><td class="tdl fs13">Прогнозируемый срок службы для категорий атмосферной коррозии: С4, С5-1, С5-М</td><td class="fs13 tdr" style="white-space:nowrap">&nbsp;<span>– 25 лет</span></td></tr>
 </tbody></table>
+<div class="px10b"></div>
+<div class="px10"></div>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "Эпоксидная антикоррозионная грунт-эмаль", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/ed_gr_2k_akz_s.jpg" style="width:92px; height:80px;" onclick="$.zoomImg(this,'/img/bottles/ed_gr_2k_akz.jpg',200,25,1600,1300,'Элакор-ПУ Люкс Эмаль-Т',-25);" title="Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль" alt="Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль"/>
-<div class="plus01"></div>
+<div class="matf2" style="width:340px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ПУ Люкс Эмаль-Т', 'Элакор-ПУ Люкс Эмаль-Т', 516, 464);
+?>
 </div>
-<div class="px5"></div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Эпоксидный антикоррозионный грунт');
+fmtr_descr($ndx_mtr, ' - Антикоррозионная Грунт-Эмаль');
+?>
+</div>
 {*text5_4*}
-<div class="px3"></div>
-</div>
 <div class="px12"></div>
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -49,18 +62,14 @@
 
 <div id="mtr_body_1" class="active">
 
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/elakor-ed-grunt-ak3-emal.pdf?'.filemtime($pb_root.'downloads/elakor-ed-grunt-ak3-emal.pdf').'" title="Элакор-ЭД Грунт-АКЗ - Антикоррозионная Грунт-Эмаль. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
-<div style="margin-right:150px; text-align:left">
 <p><span>Элакор-ЭД Грунт-АКЗ</span> - антикоррозионная грунт-эмаль (краска-эмаль, грунтовка) – двухкомпонентный окрашенный эпоксидный компаунд.</p>
-</div>
 <p><span>Состав:</span> эпоксидная смола, отвердитель, растворители, антикоррозионный пигмент (фосфат цинка), цветовые пигменты, функциональные добавки.<br>
 <span>Базовые цвета:</span> Серый (RAL7035), Коричневый (RAL3009); Зеленый (RAL6011); Черный.<br>
 <span>Блеск</span> - полуматовый</p>
 
 <p class="mt15 fwb fs13 c2">Назначение.</p>
 <ul class="mt5">
- <li>Грунтовка при устройстве антикоррозионных и огнезащитных покрытий.<
+ <li>Грунтовка при устройстве антикоррозионных и огнезащитных покрытий.</li>
  <li>Самостоятельное антикоррозионное покрытие.</li>
 </ul>
 <p><span>Для нанесения на поверхности:</span> стали углеродистые и низколегированные.</p>
@@ -110,9 +119,7 @@
 <p class="mt5">Компоненты Антикоррозионного грунта в комплекте - дозированы, дополнительное взвешивание не требуется.<br>
 Соотношение компонентов указано на этикетке компонента «А».</p>
 <p><span class="fwb fs13 cf00">ВНИМАНИЕ!</span> Если используется не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов «А» и «Б» используйте весы.</p>
-<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин.<br>
-- Тщательно перемешать комп. «А» (ведро) до однородного состояния, 2-3мин.<br>
-- При перемешивании влить комп. «Б» (канистра), мешать до полностью однородного состояния, 3-4мин.<br>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин<br>
 - Следите, чтобы перемешивался весь объем материала, и не оставалось «мертвых зон» у дна и стенок тары.<br>
 - После смешивания дайте отстояться материалу 1-2мин. для выхода вовлеченного воздуха.<br>
 - Смешанный состав использовать в течение не более 40 мин.</p>
@@ -170,7 +177,7 @@
 <table class="tsrt"><tbody>
 <tr><th>Наименование показателя</th><th style="width:130px;">Значение</th><th style="width:160px;">Метод испытаний</th></tr>
 <tr>
- <td class="tdl"><div class="fleft mr10">Внешний вид:</div><div class="fleft">Компонент А<br>Компонент Б</td>
+ <td class="tdl"><div class="fleft mr10">Внешний вид:</div><div class="fleft">Компонент А<br>Компонент Б</div></td>
  <td colspan="2">Цветная вязкая жидкость<br>Прозрачная желтоватая жидкость</td>
 </tr>
 <tr>
@@ -278,7 +285,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">25дек23</div><div class="px0"></div>
+<div id="dateDoc">17фев25</div><div class="px0"></div>
 
 <div class="pb_hidden">
 <img src="/img/bottles/ed_gr_2k_akz.jpg" alt=""/>

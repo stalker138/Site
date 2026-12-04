@@ -1,55 +1,65 @@
 <h1>Самовыравнивающийся полиуретановый наливной пол</h1>
 <div class="px5"></div>
 
-<div class="fleft">
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=27;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:500px" itemprop="description">
 <p><strong>Полиуретановый Самовыравнивающийся наливной пол</strong><br>
 <span>Элакор-ПУ Классик</span> - цветной двухкомпонентный компаунд.</p>
 <p>После полимеризации образует твердо-эластичную ударопрочную<br>
 поверхность с высокой износостойкостью и химической стойкостью.</p>
 </div>
-<p class="fright"><l2 id="61" class="fwb">все Полиуретановые наливные полы</l2></p>
-<div class="px0"></div>
-<p>Базовый цвет:  RAL7035 (светло-серый). Другие цвета – под заказ, колеровка по RAL.</p>
+</div>
+
+<?php 
+fmtr_links(array(2061), array('%все Полиуретановые наливные полы%'));
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
-<div class="dmtrl">
- <p class="mt0 fwb"><span class="fwn"><?php print $mtr[27][0] ?></span> Полиуретановый наливной пол Классик - цена.</p>
- <?php print fmtr2(27); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(27,'<?php print str_replace('%','',$mtr[27][1]); ?>')">Купить Полиуретановый наливной пол<br>Самовыравнивающийся</div>
+<p class="mt0">Базовый цвет:  RAL7035 (светло-серый), RAL 7040 (средне-серый). Другие цвета – под заказ, колеровка по RAL.</p>
+
+<div class="px10b"></div>
 <div class="px10"></div>
-<table style="color:#000000"><tbody><tr><th class="fs11 fwb" colspan="2">Стоимость за м2 за 1мм толщины покрытия:</th></tr>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановый наливной пол', 'Полиуретановый наливной пол', 841, 841);
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+<div class="px5"></div>
+<table class="mat_repair" style="color:#000000"><tbody><tr><th class="fs11 fwb" colspan="2">Стоимость за м2 за 1мм толщины покрытия:</th></tr>
 <tr><td class="fs11">- Кварцнаполненное покрытие –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[27][8])*0.681+14.919);?>р</td></tr>
 <tr><td class="fs11">- Наливной Промышленный пол (кварц 1:1) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[27][8])*0.9+8.1);?>р</td></tr>
 <tr><td class="fs11">- Наливное покрытие (кварц 40%) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[27][8])*1.15+4.14);?>р</td></tr>
 <tr><td class="fs11">- Наливное покрытие (без кварца) –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[27][8])*1.42);?>р</td></tr>
 </tbody></table>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_5*}
 </div>
-<div class="px0n"></div>
-<div class="dmtrr" style="width:auto">
-<div class="dfas">
-<table class="tfas" style="padding:5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка:</td></tr>
-<tr><td>Компонент «А»</td><td class="tar">20кг</td></tr>
-<tr><td>Компонент «Б»</td><td class="tar">4кг</td></tr>
-<tr><td class="fwb">Итого Комплект</td><td class="tar fwb">24кг</td></tr>
-<tr><td colspan="2" style="height:1px"></td></tr>
-<tr><td colspan="2"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="2">1+0,2=1,2кг - цена <?php print fc50(27,1.2,150); ?>р</td></tr>
-</tbody></table>
+
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полиуретановый наливной пол');
+fmtr_descr($ndx_mtr, '');
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:120px; height:101px;" src="/img/bottles/poliuretanovyj-nalivnoj-pol3_s.jpg" onclick="$.zoomImg(this,'/img/bottles/poliuretanovyj-nalivnoj-pol3.jpg',200,25,800,816,'Полиуретановый наливной пол',-25);" title="Полиуретановый наливной пол" alt="Полиуретановый наливной пол"/>
-<div class="plus01"></div>
-</div>
-<div class="px10"></div>
 {*text5_4*}
-<div class="px5"></div>
-</div>
-<div class="px10"></div>
+<div class="px12"></div>
 
 {*text4_12*}
 <div class="px7"></div>
@@ -57,8 +67,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-
-<?php print '<a class="pdf1" style="margin-left:10px;" href="https://teohim.ru/downloads/poliuretan-naliv-pol-classic.pdf?'.filemtime($pb_root.'downloads/poliuretan-naliv-pol-classic.pdf').'" title="Полиуретановый наливной пол Классик. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p><span>Самовыравнивающиеся (самонивелирующиеся) полиуретановые наливные полы Элакор-ПУ Классик могут наноситься на следующие поверхности</span> (подготовленные и загрунтованные полиуретановыми грунтами «Элакор-ПУ»):</p>
 <ul class="mt5">
@@ -104,14 +112,11 @@
 
 <p class="fwb fs13 c2">Приготовление полиуретанового наливного пола Элакор-ПУ.</p>
 <p>Материал – двухкомпонентный, поставляется комплектами с требуемым соотношением компонентов «А» и «Б».<br>
-<span>Массовое отношение компонентов А:Б - 5:1</span><br>
 Наливной полиуретановый пол смешивается в таре компонента «А», дополнительной тары не требуется.</p>
 <p><span>Обратите внимание!</span> Если Вы используете не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов используйте весы.</p>
 <p class="mt3"><span>Соотношение компонентов указано на этикетке компонента «А».</span> Соотношение указано по массе, а не по объему!</p>
-<ul>
- <li>Перемешать компонент «А» в течение 2-3 минут до однородного состояния.</li>
- <li>Не прерывая перемешивания постепенно влить компонент «Б».<br>Тщательно перемешать до однородного состояни в течение 3-4 минут.</li>
-</ul>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.
+
 <p><span>Готовый состав сразу вылить и распределить по поверхности.</span><br>
 Время работы с наливным полом на поверхности – не более 30мин</p>
 <p><span>Способ нанесения</span>, в зависимости от типа выполняемого покрытия: ракли, зубчатые и плоские шпатели, кисти, валики.</p>
@@ -211,8 +216,9 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">10сен23</div>
+<div id="dateDoc">17фев25</div>
 
-<div class="pb_hidden">
- <img src="/img/labels/poliuretanovyj-nalivnoj-pol.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Полиуретановый наливной пол', 'Полиуретановый наливной пол');
+?>

@@ -40,7 +40,7 @@ $id=$f;
 <style>#fcount { position:absolute; width:0; height:0; left:0; bottom:0; }</style>
 <script src="/cssjs/apb_0077_.js"></script>
 <?php if (1==2) print '<script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU" type="text/javascript"></script>'; ?>
-<script type="text/javascript" charset="UTF-8" src="/setpred01/map_017__.js"></script>
+<script type="text/javascript" charset="UTF-8" src="/setpred01/map_018.js"></script>
 </head><body><!--page85--><div id="main">
 <!--<div class="sheader"></div>--><div class="content">
 <div id="diarea0"><?php if(!$pos) print '<a style="font:bold 13px arial; color:#ed4543; text-decoration:underline; line-height:30px;" href="javascript:void(f_testSS())">Вернуться на сайт</a>'; ?>
@@ -194,6 +194,7 @@ $id=$f;
   <div class="pb_checked_false" id="p02"><div class="pb_ch3"></div><span class="pb_chs3">Пропитка Эпоксидная</span></div>
   <div class="pb_checked_false" id="p37"><div class="pb_ch3"></div><span class="pb_chs3">Пропитка Эпоксидная Водная</span></div>
   <div class="pb_checked_false" id="p03"><div class="pb_ch3"></div><span class="pb_chs3">Пропитка Флюат</span></div>
+  <div class="pb_checked_false" id="p41"><div class="pb_ch3"></div><span class="pb_chs3">Пропитка Силер </span></div>
   <div class="px5"></div>
   <div class="pb_checked_false" id="p04"><div class="pb_ch3"></div><span class="pb_chs3">Покрытие Полиуретановое</span></div>
   <div class="pb_checked_false" id="p05"><div class="pb_ch3"></div><span class="pb_chs3">Покрытие Эпоксидное</span></div>

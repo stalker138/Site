@@ -11,8 +11,9 @@
 <?php print(ftech3(11)); ?>
 <div class="px5">
 </div>
-<?php if (1==2) { ?><!--noindex--><l2 id="161" class="blk_cover_tech" style="position:relative;float:right;left:auto;right:auto;top:5px;bottom:auto;">Технология</l2><!--/noindex--><?php } ?>
 </div>
+<div class="px0"></div>
+<p><!--noindex--><l3 id="201" rel="nofollow">Сертифицировано</l3><!--/noindex--> для предприятий фармацевтической и пищевой промышленности.</p>
 <div class="px10b"></div><div class="px10"></div>
 
 <?php

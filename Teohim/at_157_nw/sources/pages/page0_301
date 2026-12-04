@@ -7,9 +7,15 @@
 <?php /* Большие экраны (от 1000px) */ ?>
 {*tpl16*}
 {*text5_31*}
-<p>- Элакор-ПУ Грунт</p>
-<p>- Элакор-ПУ Грунт-П</p>
-<p>- Элакор-ПУ Грунт-25</p>
+<img class="pb_ismall" src="/img/qr/qr1-2.png" style="width:250px;height:auto" onclick="$.zoomImg(this,'/img/qr/qr1-2.png',200,25,1190,849,'Элакор-ПУ Грунт',-25,1,0,1);" title="Элакор-ПУ Грунт" alt="Элакор-ПУ Грунт"/>
+{*text5_33*}
+<div class="fleft mr20">
+<?php
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-grunt.pdf?'.filemtime($pb_root.'instructions/elakor-pu-grunt.pdf').'" target="_blank"><span class="fs16">Грунт</span></a></p>';
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-grunt-p.pdf?'.filemtime($pb_root.'instructions/elakor-pu-grunt-p.pdf').'"  target="_blank"><span class="fs16">Грунт-П</span></a></p>';
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-grunt-25.pdf?'.filemtime($pb_root.'instructions/elakor-pu-grunt-25.pdf').'" target="_blank"><span class="fs16">Грунт-25</span></a></p>';
+?>
+</div>
 <div class="px10"></div>
 {*tpl17*}
 {*tpl18*}{*tpl19*}{*tpl20*}</body></html>{*tpl21*}

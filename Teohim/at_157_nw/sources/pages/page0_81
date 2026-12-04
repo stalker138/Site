@@ -35,10 +35,10 @@ if (empty($_POST['lastobj'])) {
 
 $out='<!DOCTYPE html><html><head><!--0081--><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>Представитель ООО «ТэоХим» - '.$a[4].'</title>';
 $out.='<link rel="icon" href="/favicon.ico" type="image/ico"/><meta name="robots" content="noindex, nofollow"/>';
-$out.='<link rel="stylesheet" href="/setpred01/adm_obj_018.css" type="text/css"/>';
+$out.='<link rel="stylesheet" href="/setpred01/adm_obj_019.css" type="text/css"/>';
 $out.='<script type="text/javascript" charset="UTF-8" src="/setpred01/vcorp_js_0002.js"></script>';
-if ($t=='{*text5_29*}') { $out.='<script type="text/javascript" charset="UTF-8" src="/setpred01/adm_obj_020_.js"></script>'; }
-else { $out.='<script type="text/javascript" charset="UTF-8" src="/setpred01/adm_obj_021.js"></script>'; }
+if ($t=='{*text5_29*}') { $out.='<script type="text/javascript" charset="UTF-8" src="/setpred01/adm_obj_022.js"></script>'; }
+else { $out.='<script type="text/javascript" charset="UTF-8" src="/setpred01/adm_obj_022.js"></script>'; }
 $out.='</head><body><div id="main">';
 $out.='<div id="phprevs"><div id="phprevs7"></div><div id="phprevs6"></div><div id="phprevs5"></div><div id="phprevs4"></div><div id="phprevs3"></div><div id="phprevs2"></div><div id="phprevs1"></div></div>';
 $out.='<div id="phprv"><div id="phprv7"></div><div id="phprv6"></div><div id="phprv5"></div><div id="phprv4"></div><div id="phprv3"></div><div id="phprv2"></div><div id="phprv1"></div></div>';

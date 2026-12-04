@@ -1,49 +1,54 @@
 <h1>Безрастворные полиуретановые наливные полы</h1>
 <div class="px5"></div>
-
-<div class="fleft">
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=32;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:500px" itemprop="description">
 <p><strong>Полиуретановый наливной пол Безрастворный</strong><br>
 <span class="fs13">Элакор-ПУ</span> - полиуретановый компаунд без растворителя,<br>
 самовыравнивающийся, для устройства наливных покрытий.</p>
 </div>
-<p class="fright"><l2 id="61" class="fwb">все Полиуретановые наливные полы</l2></p>
-<div class="px0"></div>
-<p><span>Базовый цвет:</span> RAL7035, 7040 (серые). Другие цвета – под заказ, колеровка по RAL.</p>
+</div>
+
+<?php 
+fmtr_links(array(2061), array('%все Полиуретановые наливные полы%'));
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
-<div class="dmtrl">
- <p class="mt0 fwb"><span class="fwn"><?php print $mtr[32][0] ?></span> Полиуретановый наливной пол Безрастворный - цена.</p>
- <?php print fmtr2(32); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(32,'<?php print str_replace('%','',$mtr[32][1]); ?>')">Купить Полиуретановый наливной пол<br>Безрастворный</div>
-<div class="px5"></div>
-{*text4_2*}
-{*text4_5*}
-</div>
-<div class="px0n"></div>
-<div class="dmtrr" style="width:auto">
-<div class="dfas" style="width:220px">
-<table class="tfas" style="padding:3px 5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка:</td></tr>
-<tr><td>Компонент «А»</td><td class="tal">20кг (метал. ведро)</td></tr>
-<tr><td>Компонент «Б»</td><td class="tal">4кг (п/п канистра)</td></tr>
-<tr><td class="fwb">Итого Комплект</td><td class="tar fwb">24кг</td></tr>
-<tr><td colspan="2" style="height:5px"></td></tr>
-<tr><td colspan="2"><span>Образец-пробник:</span><div class="px3"></div>1,0+0,2=1,2кг - цена <?php print fc50(32,1.2,150); ?>р</td></tr>
-</tbody></table>
-</div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:120px; height:101px;" src="/img/bottles/poliuretanovyj-nalivnoj-pol3_s.jpg" onclick="$.zoomImg(this,'/img/bottles/poliuretanovyj-nalivnoj-pol3.jpg',200,25,800,816,'Полиуретановый наливной пол Безрастворный',-25);" title="Полиуретановый наливной пол Безрастворный" alt="Полиуретановый наливной пол Безрастворный"/>
-<div class="plus01"></div>
-</div>
-<div class="px5"></div>
-{*text5_4*}
-<div class="px5"></div>
-</div>
-<div class="px0"></div>
-<p class="fs11">При необходимости, можно хранить и транспортировать при отрицательных температурах без ограничений.<br>
-В этом случае перед применением необходимо восстановить компонент «Б».</p>
+<p class="mt0"><span>Базовый цвет:</span> RAL7035, 7040 (серые). Другие цвета – под заказ, колеровка по RAL.</p>
+<div class="px10b"></div>
 <div class="px10"></div>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "<br>Полиуретановый наливной пол Безрастворный");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Полиуретановый наливной пол Безрастворный', 'Полиуретановый наливной пол Безрастворный', 842, 842);
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полиуретановый наливной пол Безрастворный');
+fmtr_descr($ndx_mtr, ' Полиуретановый наливной пол Безрастворный');
+?>
+</div>
+{*text5_4*}
+<div class="px12"></div>
 
 {*text4_12*}
 <div class="px7"></div>
@@ -52,9 +57,8 @@
 
 <div id="mtr_body_1" class="active">
 
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/poliuretan-nalivnoj-pol-br.pdf?'.filemtime($pb_root.'downloads/poliuretan-nalivnoj-pol-br.pdf').'" title="Полиуретановый наливной пол Безрастворный. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
-<p style="margin-right:150px; text-align:left"><span class="fs13">Элакор-ПУ Наливной пол Безрастворный (БР)</span> – цветной полиуретановый двухкомпонентный состав. Не содержит органических растворителей, без запаха при нанесении. После полимеризации - твердо-эластичный пластик – ударопрочный, износостойкий, химстойкий.</p>
+<p><span class="fs13">Элакор-ПУ Наливной пол Безрастворный (БР)</span> – цветной полиуретановый двухкомпонентный состав. Не содержит органических растворителей, без запаха при нанесении. После полимеризации - твердо-эластичный пластик – ударопрочный, износостойкий, химстойкий.</p>
 
 <p class="mt15 fs13 fwb c2">Назначение</p>
 <ul class="mt5">
@@ -105,9 +109,7 @@
 <p class="mt5">Компоненты наливного пола в таре дозированы, при замесе полного комплекта взвешивания не требуется.</p>
 <p><span class="cf00">ВНИМАНИЕ!</span> Если используется не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов «А» и «Б» используйте весы.</p>
 
-<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин.<br>
-- Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин.<br>
-- При перемешивании влить комп. «Б» (канистра), мешать до полностью однородного состояния, 3-4мин.<br>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.<br>
 - Следите, чтобы перемешивался весь объем материала, и не оставалось «мертвых зон» у дна и стенок тары.<br>
 - После смешивания дайте отстояться материалу 1-2мин. для выхода вовлеченного воздуха.<br>
 - После отстоя материал <span>СРАЗУ вылить</span> на поверхность распределить.<br>
@@ -251,8 +253,8 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">10сен23</div>
+<div id="dateDoc">17фев25</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/poliuretanovyj-nalivnoj-pol3.jpg" alt="">
-</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Полиуретановый наливной пол Безрастворный', 'Полиуретановый наливной пол Безрастворный');
+?>

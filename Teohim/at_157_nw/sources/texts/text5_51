@@ -13,9 +13,7 @@ function f_print_wa($n_tel='', $wa=0, $tg=0) {//вывод значков WhatsA
   $out.='</div>';
   print $out;
 }
-
 ?>
-
 <h2 class="h14p">ООО «Крым Пол»</h2>
 <table class="tbl2">
 <tbody>

@@ -1,39 +1,46 @@
 <h1>Универсальный полиуретановый клей</h1>
 <div class="px5"></div>
-<p><strong>Универсальный полиуретановый клей </strong> <span>Элакор-ПУ</span> - двухкомпонентный состав для приклеивания различных типов рулонных и формованных покрытий, изделий, конструкций и т.п</p>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=261;
+fmtr_micro($ndx_mtr); ?>
+<p itemprop="description"><strong>Универсальный полиуретановый клей </strong> <span>Элакор-ПУ</span> - двухкомпонентный состав для приклеивания различных типов рулонных и формованных покрытий, изделий, конструкций и т.п</p>
+</div>
 <div class="px10b"></div>
 <div class="px10"></div>
-<div class="dmtrl">
- <p class="mt0 fwb"><span class="fwn"><?php print $mtr[261][0] ?></span> Элакор-ПУ Клей полиуретановый Универсальный - цена.</p>
- <?php print fmtr2(261); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(261,'<?php print str_replace('%','',$mtr[261][1]); ?>')">Купить Полиуретановый универсальный клей</div>
-<div class="px5"></div>
-{*text4_6*}
-{*text4_5*}
-<div class="px0"></div>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "полиуретановый");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr" style="width:auto">
-<div class="dfas" style="padding-left:10px;width:200px">
-<table class="tfas" style="padding:5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка:</td></tr>
-<tr><td class="tal" style="white-space:nowrap">Комп.«А»</td><td class="tal" style="white-space:nowrap">+ Комп.«Б»</td><td class="tal" style="white-space:nowrap">= <span>Комплект</span></td></tr>
-<tr><td class="tac">12кг</td><td class="tac">1,2кг</td><td class="tal">= <span>13,2кг</span></td></tr>
-<tr><td class="tac">26кг</td><td class="tac">2,6кг</td><td class="tal">= <span>28,6кг</span></td></tr>
-<tr><td colspan="3" style="height:3px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span><br>1 + 0,1 = 1,1кг - цена <span><?php print fc50(261,1.1,150); ?>р</span></td></tr>
-</tbody></table>
+<div class="matf2" style="width:330px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Элакор-ПУ Клей полиуретановый Универсальный', 'Элакор-ПУ Клей полиуретановый Универсальный', 818, 804);
+?>
+
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/pu_kley_universal_s.jpg" style="width:100px;height:100px;" onclick="$.zoomImg(this,'/img/bottles/pu_kley_universal.jpg',200,25,1600,1600,'Элакор-ПУ Клей полиуретановый Универсальный',-25);" title="Элакор-ПУ Клей полиуретановый Универсальный" alt="Элакор-ПУ Клей полиуретановый Универсальный"/>
-<div class="plus01"></div>
 </div>
-<div class="px0"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полиуретановый универсальный клей');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
 {*text5_4*}
-<div class="px5"></div>
-</div>
 <div class="px12"></div>
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -42,16 +49,12 @@
 
 <div id="mtr_body_1" class="active">
 
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/elakor-pu-kley-2k.pdf?'.filemtime($pb_root.'downloads/elakor-pu-kley-2k.pdf').'" title="Универсальный полиуретановый клей. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
-<div style="margin-right:150px; text-align:left">
 <p class="fs13 fwb c2">Назначение.</p>
 <ul class="mt5">
  <li>Приклеивание резиновой плитки, матов; покрытий из резиновой крошки и ЭПДМ-каучука; спортивных покрытий и т.п.</li>
  <li>Приклеивание различных деревянных покрытий: ламинат, паркет, паркетная доска, фанера, пробковые плиты и т.п.</li>
  <li>Приклеивание керамической плитки, керамогранита  и т.п.</li>
 </ul>
-</div>
 
 <p><span>Для поверхностей практически любых строительных материалов:</span><br>
 - Минеральные: бетон, пескобетон, асфальт, бетонная и керамическая плитка, кирпич, камень и т.п.<br>
@@ -101,9 +104,7 @@
 <p class="mt5">Компоненты Универсального клея в комплекте - дозированы, дополнительное взвешивание не требуется.<br>
 Соотношение компонентов указано на этикетке компонента «А».</p>
 <p><span class="c1">ВНИМАНИЕ!</span> Если используется не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов «А» и «Б» используйте весы.</p>
-<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин.<br>
-- Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин.<br>
-- При перемешивании влить комп. «Б» (канистра), мешать до полностью однородного состояния, 3-4мин.<br>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.<br>
 - Следите, чтобы перемешивался весь объем материала, и не оставалось «мертвых зон» у дна и стенок тары.<br>
 - После смешивания дайте отстояться материалу 1-2мин. для выхода вовлеченного воздуха.<br>
 - После отстоя материал <span>СРАЗУ вылить на поверхность и распределить</span>.<br>
@@ -181,7 +182,6 @@
  <td class="tdl">Интервал рабочих температур в воздушной среде, °С</td>
  <td>от -60°С до +80°С<br>(до 30мин – до +150°С)</td>
  <td></td>
-</td>
 </tr>
 <tr>
  <td class="tdl">Водопоглощение пленки, не более</td>
@@ -249,7 +249,8 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">08апр24</div>
+<div id="dateDoc">17фев25</div>
 
-<div class="pb_hidden">
-</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Элакор-ПУ Клей полиуретановый Универсальный', 'Элакор-ПУ Клей полиуретановый Универсальный');
+?>

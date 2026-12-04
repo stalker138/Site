@@ -139,14 +139,14 @@ if ($mode==2) { // Запрос на обратный звонок
     $o_acb2=array('БЕЗ темы','Купить Материалы','Заказать Работы','КОНСУЛЬТАЦИЯ');
     $o_cb2 = empty($_POST['cb2']) ? 0 : ((int)$_POST['cb2']);
     if ($idText1=='empty' || ($idText2=='empty' && $idText3=='empty')) { header("HTTP/1.1 204 No Content"); exit; }
-    if ($idText2=='empty') $idText2=''; if ($idText3=='empty') $idText3=''; if ($idText4=='empty' || $idText4=='0') $idText4='';
+    if ($idText2=='empty') $idText2=''; if ($idText4=='empty' || $idText4=='0') $idText4='';
     $htm.='Запрос на обратный звонок с teohim.ru ('.$o_acb2[$o_cb2].')</title></head><body><div>';
     $postMail = 'iv@teohim.ru'; if ($o_cb2==1) $postMail = '9568596@mail.ru'; if ($o_cb2==2) $postMail = 'gruzberg@teohim.ru';
     $theme=$o_acb2[$o_cb2].' - Обратный звонок '.date("Y-m-d").' '.date("H:i");
     $out0=$theme.' :'.'<br><br>';
     $out.='Контактное лицо : '.$idText1.'<br>';
     $out.='Телефон &nbsp; &nbsp; &nbsp; &nbsp; : '.$idText2.'<br>';
-    $out.='Почта (e-mail) &nbsp;: '.$idText3.'<br>';
+    $out.='Почта (e-mail) &nbsp;: '.(($idText3=='empty')?'':$idText3).'<br>';
     $out.='URL страницы &nbsp; &nbsp;: '.$url.'<br><br>';
     $out.='Площадь объекта, кв.м. : '.$idText4.'<br><br>';
     $out.='Информация : '.'<br>'.$idArea1.'<br>';

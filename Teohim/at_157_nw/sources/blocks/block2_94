@@ -1,39 +1,52 @@
 <h1>Цинковый грунт эпоксидный</h1>
-<div class="px10"></div>
-
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=163;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" itemprop="description">
 <p><strong>Цинковый грунт эпоксидный</strong> <span>Элакор-ЭД Грунт-Цинк</span><br>
 Антикоррозионная цинковая грунтовка с высоким содержанием цинка.</p>
 <p>Цвет - серый. Блеск - матовый</p>
-<div class="px10b"></div><div class="px10"></div>
+</div>
+</div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[163][0] ?></span> Грунт-Цинк - Цинковый грунт эпоксидный - цена.</p>
-<?php print fmtr2(163); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(163,'<?php print str_replace('%','',$mtr[163][1]); ?>')">Купить Эпоксидный цинковый грунт (грунтовку)</div>
-<div class="px5"></div>
-{*text4_6*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от 0° до +25°С.</p>
+<?php 
+//fmtr_links();
+?>
+<div class="px10b"></div>
+<div class="px10"></div>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "Цинковый грунт эпоксидный");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr" style="width:auto">
-<div class="dfas">
-<table class="tfas" style="padding:5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка:</td></tr>
-<tr><td>Компонент «А»</td><td class="tar">20кг</td></tr>
-<tr><td>Компонент «Б»</td><td class="tar">1кг</td></tr>
-<tr><td class="fwb">Итого Комплект</td><td class="tar fwb">21кг</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Цинковый грунт эпоксидный', 'Цинковый грунт эпоксидныйу', 866, 775);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" src="/img/bottles/ed_gr_zink_s.jpg" style="width:82px;height:82px;" onclick="$.zoomImg(this,'/img/bottles/ed_gr_zink.jpg',200,25,1600,1600,'Цинковый грунт эпоксидный',-25);" title="Цинковый грунт эпоксидный" alt="Цинковый грунт эпоксидный"/>
-<div class="plus01"></div>
 </div>
-<div class="px0"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Эпоксидный цинковый грунт (грунтовку)');
+fmtr_descr($ndx_mtr, ' - цинковый грунт');
+?>
+</div>
 {*text5_4*}
-<div class="px3"></div>
-</div>
 <div class="px12"></div>
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -42,12 +55,8 @@
 
 <div id="mtr_body_1" class="active">
 
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/grunt-zinc.pdf?'.filemtime($pb_root.'downloads/grunt-zinc.pdf').'" title="Элакор-ЭД Грунт-Цинк - цинковый грунт. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
-
-<div style="margin-right:150px; text-align:left">
 <p><span>Элакор-ЭД Грунт-Цинк</span> – двухкомпонентный эпоксидный грунт цинкнаполненный.<br>
 После полимеризации образует покрытие с высокой антикоррозионной и атмосферной стойкостью.</p>
-</div>
 
 <p class="mt15 fwb fs13 c2">Назначение.</p>
 <ul class="mt5">
@@ -95,9 +104,7 @@
 <p class="mt5">Компоненты Цинковой грунтовки в комплекте - дозированы, дополнительное взвешивание не требуется.<br>
 Соотношение компонентов указано на этикетке компонента «А».</p>
 <p><span class="fwb fs13 cf00">ВНИМАНИЕ!</span> Если используется не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов «А» и «Б» используйте весы.</p>
-<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин.<br>
-- Тщательно перемешать комп. «А» (ведро) до однородного состояния, 2-3мин.<br>
-- При перемешивании влить комп. «Б» (канистра), мешать до полностью однородного состояния, 3-4мин.<br>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.<br>
 - Следите, чтобы перемешивался весь объем материала, и не оставалось «мертвых зон» у дна и стенок тары.<br>
 - После смешивания дайте отстояться материалу 1-2мин. для выхода вовлеченного воздуха.<br>
 - Смешанный материал использовать в течение не более 40 мин.</p>
@@ -145,7 +152,7 @@
 <table class="tsrt"><tbody>
 <tr><th>Наименование показателя</th><th style="width:130px;">Значение</th><th style="width:160px;">Метод испытаний</th></tr>
 <tr>
- <td class="tdl"><div class="fleft mr10">Внешний вид:</div><div class="fleft">Компонент А<br>Компонент Б</td>
+ <td class="tdl"><div class="fleft mr10">Внешний вид:</div><div class="fleft">Компонент А<br>Компонент Б</div></td>
  <td colspan="2">Серая жидкость<br>Прозрачная желтоватая жидкость</td>
 </tr>
 <tr>
@@ -257,7 +264,10 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">10апр24</div><div class="px0"></div>
+<div id="dateDoc">17фев25</div><div class="px0"></div>
 
-<div class="pb_hidden">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Цинковый грунт эпоксидный', 'Цинковый грунт эпоксидный');
+?>
+

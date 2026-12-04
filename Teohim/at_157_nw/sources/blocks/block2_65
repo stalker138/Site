@@ -1,52 +1,51 @@
 <h1>Белый наливной пол</h1>
 <div class="px5"></div>
-<div class="fright" style="margin-top:7px; margin-left:15px;"><l2 id="63" class="fs13 fwb">Все Эпоксидные наливные полы</l2></div>
-
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=61;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:500px" itemprop="description">
 <p><strong>Белый наливной пол</strong> - двухкомпонентный эпоксидный состав без растворителей.</p>
 <p>Предназначен для устройства высокодекоративных защитных покрытий бетонных полов.<br>
 Готовое покрытие отличается чистым белым цветом, высокой прочностью, износостойкостью, стойкостью к химическим воздействиям.</p>
+</div>
+</div>
+
+<?php 
+fmtr_links(array(2063), array('%Все Эпоксидные наливные полы%'));
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[61][0] ?></span> Элакор-ЭД - <strong>Белый наливной пол цена</strong>.</p>
-<?php print fmtr2(61); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(61,'<?php print str_replace('%','',$mtr[61][1]); ?>')">Купить белый наливной пол</div>
-<div class="px5"></div>
-{*text4_6*}
-{*text4_5*}
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:205px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class=" fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>22кг</td><td class="">+ 4,4кг</td><td>= <span>26,4кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3" class="fwb">Фасовка под заказ:</td></tr>
-<tr><td>10кг</td><td>+ 2кг</td><td>= <span>12кг</span>(+18р/кг)</td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span><br>1 + 0,2 = 1,2кг - цена <?php print fc50(61,1.2,150); ?>р</td></tr>
-</tbody></table>
+<div class="matf2" style="width:330px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Белый наливной пол', 'Белый наливной пол', 835, 811);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:115px;height:110px" src="/img/bottles/belyj-nalivnoj-pol_s.jpg" onclick="$.zoomImg(this,'/img/bottles/belyj-nalivnoj-pol_.jpg',200,25,800,760,'Белый наливной пол',-25);" title="Белый наливной пол" alt="Белый наливной пол"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+<p>Расчет цены всех материалов для устройства покрытия и стоимости работ: <l2 id="225" class="fwb">Белое наливное покрытие ЦЕНА</l2></p>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить белый наливной полл');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
 {*text5_4*}
-<div class="px0"></div>
-</div>
-<div class="px7"></div>
-<div class="px15n"></div>
-<div class="mt-15">
-<p>Расчет цены всех материалов для устройства покрытия<br>
-и стоимости работ: <l2 id="225" class="fwb">Белое наливное покрытие ЦЕНА</l2></p>
-</div>
-<div class="px10"></div>
-{*text4_11*}
 <div class="px12"></div>
 
 {*text4_12*}
@@ -118,15 +117,10 @@
 </ul>
 
 <p class="fwb">2. Подготовка наливного пола к нанесению.</p>
-<p><span>Внимание!</span> Если используете не полный комплект – сначала перемешайте компонент «А» и только потом отлейте нужное количество. Компоненты дозировать на весах.</p>
-<ul>
-<li>Соотношение компонентов А:Б указано на этикетке компонента «А».</li>
-<li>Для перемешивания использовать миксер для красок (400-600об/мин).</li>
-<li>Перемешать компонент «А» до однородного состояния (примерно 2-3 минуты).</li>
-<li>Не останавливая перемешивания влить компонент «Б» и мешать еще 3-5 минут.</li>
-</ul>
-<p><span>Важно!</span> Тщательно перемешивайте материал по всему объёму, включая зоны у дна и стенок и тары.<br>
-После смешивания выдержать материал 2-3 минуты для выхода вовлеченного воздуха.<br>
+<p><span class="fs13 cf00">Внимание!</span> Если используете не полный комплект – сначала перемешайте комп. «А» и только после этого отлейте необходимое количество этого компонента. Для дозировки компонентов «А» и «Б» обязательно использовать весы.</p>
+<p>Соотношение компонентов указано на этикетке компонента «А».</p>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.</p>
+<p><span class="fs13 cf00">Важно!</span> Тщательно перемешивайте материал по всему объёму, включая зоны у стенок и дна тары.<br>
 Готовый наливной пол сразу вылить на поверхность и распределить раклей или зубчатым шпателем.<br>
 Не соскребайте остатки наливного пола со стенок и дна тары.</p>
 
@@ -191,8 +185,9 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">01ноя24</div>
+<div id="dateDoc">17фев25</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/belyj-nalivnoj-pol_.jpg" alt="">
-</div>
+
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Белый наливной пол', 'Белый наливной пол');
+?>

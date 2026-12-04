@@ -6,8 +6,12 @@
 {*tpl10*}</head><body>
 <?php /* Большие экраны (от 1000px) */ ?>
 {*tpl16*}
-{*text5_31*}
-<p>- Элакор-ПУ Герметик для Пола</p>
+{*text5_33*}
+<div class="fleft mr20">
+<?php
+print '<p>- Элакор-ПУ <a href="https://teohim.ru/instructions/elakor-pu-germetik-dlyz-pola.pdf?'.filemtime($pb_root.'instructions/elakor-pu-germetik-dlyz-pola.pdf').'" target="_blank"><span class="fs16">Герметик для Пола</span></a></p>';
+?>
+</div>
 <div class="px10"></div>
 {*tpl17*}
 {*tpl18*}{*tpl19*}{*tpl20*}</body></html>{*tpl21*}

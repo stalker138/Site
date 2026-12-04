@@ -12,6 +12,16 @@
 В разделе <l1 id="23" class="fs13">«КАЛЬКУЛЯТОР полов»</l1> перейдите на страницу требуемого покрытия.<br>
 После ввода характеристик Вашего пола, все материалы будут рассчитаны.<br>
 Под <span>таблицей 2</span> кликните: <span class="cf00">КУПИТЬ рассчитанные Материалы</span>.</p>
+<div class="px5"></div>
+<p><span class="fs13">Вариант 4</span></p>
+<l0 id="207" class="dbox2" rel="nofollow" style="background:#e0e0e0">
+<div style="width:365px;background:#e0e0e0"">
+<div class="fleft fwb fs14 c2">Розничный Магазин</div><div class="fright fwb fs13"></div>
+<div class="px0"></div>
+<p class="fleft fwn tal">Москва, Алтуфьевское ш., д.102-Б.<br><span>Продажи: +7-917-544-2517. &nbsp; Консультации: +7-916-811-3248</span>.</p>
+<div class="px7"></div>
+<div class="fleft"><span class="fwn fs12">пн-пт 9<sup>00</sup>-20<sup>00</sup>, сб 10<sup>00</sup>-16<sup>00</sup></span></div><div class="fright ptmp1">Схема проезда</div>
+<div class="px1"></div></div></l0>
 <div class="px10"></div>
 
 <h2 class="h2_orange">2. Заказать Работы</h2>
@@ -19,7 +29,7 @@
 <div>
 <p class="fleft fs13 mt10"><span>Вариант 1</span><br>
 Заполните форму:</p>
-<input id="inpWork" onclick="gtag('event', 'click', {'event_category': 'button-button-order'});f_clz(4);" type="button" value="Заказ на выполнение работ"/>
+<input id="inpWork" onclick="f_clz(4);" type="button" value="Заказ на выполнение работ"/>
 </div>
 <div class="px5"></div>
 <p><span class="fs13">Вариант 2</span><br>

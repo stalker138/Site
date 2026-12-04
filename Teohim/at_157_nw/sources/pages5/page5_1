@@ -17,6 +17,7 @@
 .p1:hover { border:solid 1px #004F92; background:#e0e0e0; }
 .divcidm { cursor:pointer; display:block; padding:6px 7px 7px 25px; min-height:15px; font-size:12px; line-height:20px; text-decoration:none; color:#000000; background:#eeeeee; border:solid 1px #c8c8c8; } .divcidm:hover { background:#e0e0e0; }
 .divcidm span { font-weight:bold; font-size:14px; text-decoration:underline; color:#f5530e; }
+
 @media screen and (max-width:999px) { .px10n { display:none; } }
 @media screen and (max-width:799px) { #dcontent { min-width:320px; } .divPriceD { display:none; } .divPriceM { display:block; } .divh3,.divh4,.h14l { font-size:13px; } .divh3 .divh3span, .divh3span { margin:-18px 10px 0 0; } }
 @media screen and (max-width:630px) { .temp1, .temp2 { float:left; } .px10n { display:block; } }
@@ -32,7 +33,6 @@
 {*tpl17*}
 {*tpl18*}{*tpl19*}{*tpl20*}
 <script>
-{*text0_61*}
 $.ready(function() {
   var i,a,p,t=f_gdhm(),ls=$.gLS('page1010price')||[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,t];
   if(typeof ls=='string') ls=JSON.parse(ls); if ((t-ls[51])>60) ls=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,t]; $.sLS("page1010price",JSON.stringify(ls));
@@ -62,4 +62,4 @@ function f_pageNNNN(o,f) {
   $.sLS("page1010price",JSON.stringify(ls));
 }
 function f_gdhm() { var d=new Date(), y='000'+d.getFullYear(),l=y.length,m=(d.getMonth()+1),h=d.getHours(),dt=d.getDate(),t=d.getMinutes(); if(l>4)y=y.substr(l-4,4); if(m<10)m='0'+m; if(h<10)h='0'+h; if(dt<10)dt='0'+dt; if(t<10)t='0'+t; return parseInt(y.substr(2,2)+m+dt+h+t); } /* Возврат строки yymmddhhtt из объекта даты */
-</script></body></html>{*tpl21*}
+</script>{*text0_63*}</body></html>{*tpl21*}

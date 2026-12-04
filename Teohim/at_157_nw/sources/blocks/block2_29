@@ -1,22 +1,29 @@
 <h1>Однокомпонентный полиуретановый герметик</h1>
-<div class="px0"></div>
-<p><span>PU-40</span> – <strong>однокомпонентный полиуретановый герметик</strong>  – тиксотропный водостойкий влагоотверждаемый.<br>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=39;
+fmtr_micro($ndx_mtr); ?>
+<p itemprop="description"><span>PU-40</span> – <strong>однокомпонентный полиуретановый герметик</strong>  – тиксотропный водостойкий влагоотверждаемый.<br>
 Цвет – серый, около RAL7040. Объем – 600 мл. Вес – 780 гр.</p>
+</div>
 <div class="px10b"></div>
 <div class="px10"></div>
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[39][0] ?></span> Однокомпонентный полиуретановый герметик цена</p>
-<?php print fmtr2(39); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(39,'<?php print str_replace('%','',$mtr[39][1]); ?>')">Купить Однокомпонентный<br>полиуретановый герметик PU-40</div>
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "Однокомпонентный полиуретановый герметик", "");
+print fmtr2($ndx_mtr); 
+?>
 <div class="px5"></div>
 <p>Гарантийный срок хранения в таре производителя – 18 мес.</p>
 <p class="mt0">Хранить при температуре от +5°С до +35°С.<br>Транспортировать при температуре от -20°С до +50°С.</p>
 <div class="px0"></div>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:110px">
+<div class="matf2" style="align-items:flex-start;">
+
+<div style="display:flex; align-items:flex-start;">
 <table class="tfas" style="padding:5px"><tbody>
 <tr><td colspan="2" class="fwb">Фасовка:<div class="px5"></div></td></tr>
 <tr><td>Объем</td><td>&nbsp; &nbsp; 600 мл.</td></tr>
@@ -24,15 +31,34 @@
 <tr><td colspan="2">20шт в коробке</td></tr>
 </tbody></table>
 </div>
+
+<?php 
+//fmtr_img($ndx_mtr, 'Однокомпонентный полиуретановый герметик', 'Однокомпонентный полиуретановый герметик', 1000, 500, '/img/bottles/1k-poliuretan-germetik.jpg');
+?>
 <div style="position:relative;float:right">
-<img class="pb_ismall" style="width:200px;height:100px" src="/img/bottles/1k-poliuretan-germetik_s.jpg" onclick="$.zoomImg(this,'/img/bottles/1k-poliuretan-germetik.jpg',200,25,1000,500,'Однокомпонентный полиуретановый герметик PU-40',-25);" title="Однокомпонентный полиуретановый герметик PU-40" alt="Однокомпонентный полиуретановый герметик"/>
+<img class="pb_ismall" style="width:200px;height:100px" src="/img/bottles/1k-poliuretan-germetik_s.jpg" onclick="$.zoomImg(this,'/img/bottles/1k-poliuretan-germetik.jpg',200,25,1000,500,'Однокомпонентный полиуретановый герметик PU-40',-25);" title="Однокомпонентный полиуретановый герметик PU-40" alt="Однокомпонентный полиуретановый герметик">
 <div class="plus01" onclick=""></div>
 </div>
-<div class="px10"></div>
-{*text5_4*}
-<div class="px5"></div>
+
+
 </div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Однокомпонентный полиуретановый герметик PU-40');
+//fmtr_descr($ndx_mtr,);
+?>
+</div>
+{*text5_4*}
 <div class="px12"></div>
+
 
 {*text4_12*}
 <div class="px7"></div>

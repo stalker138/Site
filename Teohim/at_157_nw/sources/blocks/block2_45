@@ -1,61 +1,64 @@
 <h1>Полиуретановая светостойкая эмаль Полуматовая</h1>
 <div class="px5"></div>
 
-<p class="fleft"><strong>Элакор-ПУ Люкс Эмаль Полуматовая</strong> - <span>светостойкая краска</span><br>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=136;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:520px" itemprop="description">
+<p><strong>Элакор-ПУ Люкс Эмаль Полуматовая</strong> - <span>светостойкая краска</span><br>
 Двухкомпонентная полиуретановая атмосферостойкая  УФ-стойкая.</p>
-<p class="fright fwb"><l1 id="108">все Краски Светостойкие эмали</l1></p>
-<div class="px0"></div>
 <p><span>Согласно Свидетельству о государственной регистрации, Эмаль Люкс разрешена к применению:</span><br>
 Для окраски различных поверхностей в помещениях, в том числе в ЛПУ (лечебно-профилактических учреждениях), в помещениях с влажным режимом работы, в стерильных помещениях, в чистых помещениях, на предприятиях пищевой промышленности, общественного питания, продовольственной торговли.</p>
+</div>
+</div>
+
+<?php 
+fmtr_links(array(1108), array('%все Краски Светостойкие эмали%'));
+?>
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[136][0] ?></span> УФ стойкая светостойкая краска Полуматовая - цена.</p>
-<?php print fmtr2(136); ?>
-<div class="px7"></div>
-<div id="idsal" style="float:none" onclick="f_b(136,'<?php print str_replace('%','',$mtr[136][1]); ?>')">Купить Полуматовую светостойкую краску (эмаль)</div>
-<div class="px7"></div>
-{*text4_9*}
-{*text4_14*}
-<div class="px0"></div>
-</div>
-<div class="px10n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:200px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>9кг</td><td>+ 1,5кг</td><td>= <span>10,5кг</span></td></tr>
-<tr><td>18кг</td><td>+ 3кг</td><td>= <span>21кг</span></td></tr>
-<!--<tr><td>42кг</td><td>+ 7кг</td><td>= <span>50кг</span></td></tr>-->
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">0,9 + 0,15 = 1,05кг - цена <?php print fc50(136,1,150); ?>р</td></tr>
-</tbody></table>
-</div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:105px;height:95px" src="/img/bottles/pu_emal_2k_lux_polumat_s.jpg" onclick="$.zoomImg(this,'/img/bottles/pu_emal_2k_lux_polumat.jpg',200,25,1600,1300,'Двухкомпонентная краска Полуматовая',-25);" title="Двухкомпонентная краска Полуматовая" alt="Двухкомпонентная краска Полуматовая"/>
-<div class="plus01"></div>
-</div>
-<div class="px5"></div>
-{*text5_4*}
-<div class="px5"></div>
-</div>
-<div class="px12"></div>
+<div class="matflex">
 
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "УФ стойкая светостойкая краска Полуматовая", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
+</div>
+
+<div class="matf2" style="width:330px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Двухкомпонентная краска Полуматовая', 'Двухкомпонентная краска Полуматовая', 847, 814);
+?>
+</div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Полуматовую светостойкую краску (эмаль)');
+fmtr_descr($ndx_mtr);
+?>
+</div>
+{*text5_4*}
+<div class="px12"></div>
 {*text4_12*}
 <div class="px7"></div>
 
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<a class="pdf1" href="/downloads/elakor-pu-ljuks-emal-polumat.pdf?<?php print filemtime($pb_root.'downloads/elakor-pu-ljuks-emal-polumat.pdf'); ?>" title="Элакор-ПУ «Люкс» Эмаль Полуматовая. Техническое описание" target="_blank" rel="nofollow">Описание</a>
 
-<div style="margin-right:150px; text-align:left">
 <p class="fs13 fwb c2">Назначение.</p>
 <p class="mt5">Окраска полов, стен, конструкций, изделий, резервуаров и т.п.</p>
-</div>
 <ul class="mt5">
  <li>Устройство цветных окрасочных полуматовых покрытий.</li>
  <li>Устройство финишных полуматовых слоев полимерных покрытий (в т.ч. антикоррозионных) для защиты от атмосферных воздействий и защиты от ультрафиолета.</li>
@@ -105,12 +108,9 @@
 Соотношение компонентов указано на этикетке компонента «А».</p>
 
 <p><span class="fwb fs13 cf00">ВНИМАНИЕ!</span> Если используется не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов «А» и «Б» использовать весы.</p>
-<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин.<br>
-- Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин.<br>
-- При перемешивании влить комп. «Б» (канистра), мешать до полностью однородного состояния, 3-4мин.<br>
-- Следите, чтобы перемешивался весь объем материала, и не оставалось «мертвых зон» у дна и стенок тары.<br>
-- <span class="fwb fs13 cf00">ОБЯЗАТЕЛЬНО:</span> Закрыть тару и дать отстояться в течение 15-20мин. <br>
-- Повторно перемешать. Использовать смешанную двухкомпонентную краску в течение 20 минут.</p>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.<br>
+<span class="fwb fs13 cf00">ОБЯЗАТЕЛЬНО:</span> Закрыть тару и дать отстояться в течение 15-20мин.<br>
+Повторно перемешать. Использовать смешанную двухкомпонентную краску в течение 20 минут.</p>
 
 <p class="mt15 fs13 fwb c2">Нанесение.</p>
 <p class="mt5"><span>Способы нанесения:</span> кисти или валики (ворс 12-14мм), стойкие к растворителям; безвоздушное или воздушное распыление. Для безвоздушного распыления - разбавитель НЕ требуется. Для пневматики – добавить 5-10% ксилола или сольвента.<br>
@@ -274,8 +274,8 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">01ноя24</div>
+<div id="dateDoc">17фев25</div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/pu_emal_2k_lux_polumat.jpg" alt="">
-</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Двухкомпонентная краска Полуматовая', 'Двухкомпонентная краска Полуматовая');
+?>

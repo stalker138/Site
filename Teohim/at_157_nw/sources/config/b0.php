@@ -1239,9 +1239,9 @@
 *end*206
 
 *number*207
-*options*		0000000000
+*options*		1000000000
 *file*			block0_207
-*name*			empty207
+*name*			КОНТАКТЫ - Розничный Магазин - Схема проезда
 *end*207
 
 *number*208
@@ -1325,7 +1325,7 @@
 *number*221
 *options*		1000000000
 *file*			block0_221
-*name*			ЗАКАЗ МАТЕРИАЛОВ
+*name*			КАК ЗАКАЗАТЬ
 *end*221
 
 *number*222
@@ -1353,9 +1353,9 @@
 *end*225
 
 *number*226
-*options*		0000000000
+*options*		1000000000
 *file*			block0_226
-*name*			empty226
+*name*			ЗАКАЗ МАТЕРИАЛОВ + ТАРА + КОЛЕРОВКА
 *end*226
 
 *number*227
@@ -1501,5 +1501,11 @@
 *file*			block0_250
 *name*			Таблица цветов RAL
 *end*250
+
+*number*251
+*options*		1000000000
+*file*			block0_251
+*name*			empty251
+*end*251
 
 [END LIST]

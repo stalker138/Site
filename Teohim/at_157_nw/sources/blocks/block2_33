@@ -1,34 +1,50 @@
 <h1>Анкеровочный подливочный состав</h1>
+<div class="px5"></div>
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=76;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" itemprop="description">
+<p><strong>Анкеровочный состав</strong> <span>Элакор-ЭД </span> - трехкомпонентная эпоксидная подливочная смесь для высокоточного монтажа оборудования, подливки под опорные части колонн и установки анкеров.</p>
+</div>
+</div>
+
+<?php 
+//fmtr_links();
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
 
-<p><strong>Анкеровочный состав</strong> <span>Элакор-ЭД </span> - трехкомпонентная эпоксидная подливочная смесь для высокоточного монтажа оборудования, подливки под опорные части колонн и установки анкеров.</p>
-<div class="px10b"></div><div class="px10"></div>
-
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[76][0] ?></span> Элакор-ЭД - Анкеровочный подливочный состав - цена.</p>
-<?php print fmtr2(76); ?>
-<div class="px5"></div>
-<div id="idsal" style="float:none" onclick="f_b(76,'<?php print str_replace('%','',$mtr[76][1]); ?>')">Купить Анкеровочный состав подливочный</div>
-<div class="px5"></div>
-{*text4_6*}
-{*text4_5*}
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "Элакор-ЭД - Анкеровочный подливочный состав", "");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px10n"></div>
-<div class="dmtrr">
-<div class="dfas" style="margin-left:10px;width:160px;">
-<table class="tfas" style="padding:5px"><tbody>
-<tr><td colspan="2" class="fwb">Фасовка:</td></tr>
-<tr><td>Компонент «А»</td><td class="tar">2,6кг</td></tr>
-<tr><td>Компонент «Б»</td><td class="tar">1,2кг</td></tr>
-<tr><td>Компонент «В»</td><td class="tar">23,2кг</td></tr>
-<tr><td class="fwb">Итого Комплект</td><td class="tar fwb">27кг</td></tr>
-</tbody></table>
+<div class="matf2">
+<?php 
+fmtr_packing($ndx_mtr);
+//fmtr_img($ndx_mtr, '', '', 851, 803);
+?>
 </div>
-<div class="px5"></div>
+</div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Анкеровочный состав подливочный');
+fmtr_descr($ndx_mtr, '');
+?>
+</div>
 {*text5_4*}
-<div class="px5"></div>
-</div>
 <div class="px12"></div>
+
 
 {*text4_12*}
 <div class="px7"></div>
@@ -37,15 +53,12 @@
 
 <div id="mtr_body_1" class="active">
 
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/elakor-ed-ankerovochnyi-sostav.pdf?'.filemtime($pb_root.'downloads/elakor-ed-ankerovochnyi-sostav.pdf').'" title="Анкеровочный подливочный состав. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
-<div style="margin-right:150px; text-align:left">
 <p class="fs13 fwb c2">Назначение.</p>
 <ul class="mt5">
  <li>Подливка под опорные плиты колонн, опорные элементы тяжёлых машин и механизмов, опорные части пролётных строений.</li>
  <li>Высокопрочное закрепление анкеров, арматурных выпусков, крепежных элементов, элементов ограждений, закладных деталей и т.п.</li>
 </ul>
-</div>
 <p><span>Для эксплуатации:</span> внутри помещений, на открытом воздухе.</p>
 
 <p class="mt15 fs13 fwb c2">Важные преимущества.</p>
@@ -83,11 +96,9 @@
 <p><span class="fwb fs13 cf00">ВНИМАНИЕ!</span> Если используется не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов «А», «Б» и «В» используйте весы.</p>
 <p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин.<br>
 Для смешивания 1 комплекта Состава требуется дополнительная тара объемом 25-30л.<br>
-- Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин.<br>
-- При перемешивании влить комп. «Б» (канистра), мешать до полностью однородного состояния, 3-4мин.<br>
+При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.<br>
 - Следите, чтобы перемешивался весь объем материала, и не оставалось «мертвых зон» у дна и стенок тары.<br>
-- СРАЗУ, при перемешивании, постепенно засыпать компонент «В» (сухая смесь), тщательно перемешать до однородного состояния. <br>
-- После смешивания дайте отстояться материалу 1-2мин. для выхода вовлеченного воздуха.<br>
+- СРАЗУ, при перемешивании, постепенно засыпать компонент «В» (сухая смесь), тщательно перемешать до однородного состояния.<br>
 - После смешивания Анкеровочный состав СРАЗУ залить в опалубку или требуемое для заливки пространство.</p>
 
 <p class="mt15 fs13 fwb c2">Нанесение.</p>
@@ -211,7 +222,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">18сен23</div><div class="px0"></div>
+<div id="dateDoc">17фев25</div><div class="px0"></div>
 
 <div class="pb_hidden">
 </div>

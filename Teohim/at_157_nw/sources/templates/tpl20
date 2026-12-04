@@ -1,4 +1,4 @@
-<?php if ($pb_page>6000 && $pb_page<7000) { ?>
+<?php if ($pb_page>5099 && $pb_page<7000) { ?>
 var tssCss=0, tssPhW=0, tssPhH=0, tssOLeft=0, tssOTop=0, tssScrTop=0, tssScrNew=0, tssInterval=null, v_tsslist=[[0]];
 $.ready(function(e){
 var i,p; f_storageTSS(); if (v_page>=5100 && v_storage) { $.EH.add(window,'storage',f_storageTSS); }
@@ -141,6 +141,7 @@ for (i=1; i<l; i+=1) { /* v_tsslist[index] = ['',0,0]; [артикул, кол-�
 }
 v_mode = 7; m = ['mode',7, 'idText0',a[0], 'idText1',a[1], 'idText2',a[2], 'idText3',a[3], 'idArea1',a[4], 'mlist',(mlist+'000000'+$.gCC(9)+'0'+$.gCC(9)+'0'), 'url',v_wlh, 'cap',cc, 'hcap',v_cap, 'ncap',v_capID];
 /* f_message('Сообщение','В разработке...',150,100); return; */
+ym(988617,'reachGoal','OrderGoods'); ym(988617,'reachGoal','Сonsolidate'); ym(100515207,'reachGoal','OrderGoods'); ym(100515207,'reachGoal','Сonsolidate');
 f_show_query(); $.httpPost(pst,'mfd',m,v_XHR);v_interval=setInterval(function(){f_hTssRSCR()},100);
 }
 /* Получение ответа сервера */
@@ -197,4 +198,6 @@ t+=v_px0+'<div id="idText"></div><div class="pb_hidden" id="idCop">3</div>'+v_px
 $.createDialog('<div class="pb_ah0">Оформление заказа на оборудование</div>',t,w+270,h+360); v_esc=v_dialogEsc=1; $.id('idText1').focus(); f_postCap(); $.uCheckeds();
 }
 <?php } ?>
-</script>{*text0_11*}{*text0_13*}{*text0_16*}
+</script>{*text0_13*}{*text0_16*}
+{*text5_16*}
+<script>{*text0_61*}</script>

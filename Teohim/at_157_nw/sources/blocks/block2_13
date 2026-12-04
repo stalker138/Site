@@ -1,41 +1,48 @@
 <h1>Порозаполняющий грунт эпоксидный</h1>
 <div class="px5"></div>
-
+<div itemscope itemtype="http://schema.org/Product">
+<?php 
+$ndx_mtr=40;
+fmtr_micro($ndx_mtr); ?>
+<div class="fleft" style="max-width:520px" itemprop="description">
 <p><strong>Эпоксидный грунт Порозаполняющий</strong><br><span>Элакор-ЭД Грунт-2К/100П</span></p>
-<div class="px10b"></div><div class="px10"></div>
+</div>
+</div>
 
-<div class="dmtrl">
-<p class="mt0 fwb"><span class="fwn"><?php print $mtr[40][0] ?></span> Грунт-2К/100П <span>эпоксидный Порозаполняющий цена</span></p>
-<?php print fmtr2(40); ?>
+<?php 
+//fmtr_links();
+?>
+<div class="px10b"></div>
 <div class="px10"></div>
-<div id="idsal" style="float:none" onclick="f_b(40,'<?php print str_replace('%','',$mtr[40][1]); ?>')">Купить Эпоксидный порозаполняющий<br>грунт (грунтовку)</div>
-<div class="px5"></div>
-{*text4_6*}
-{*text4_5*}
+
+<div class="matflex">
+<div class="matf1">
+<?php 
+fmtr_name($ndx_mtr, "Грунт-2К/100П", "эпоксидный Порозаполняющий");
+print fmtr2($ndx_mtr); 
+fmtr_guar($ndx_mtr);
+?>
 </div>
-<div class="px0n"></div>
-<div class="dmtrr">
-<div class="dfas" style="width:200px">
-<table class="tfas" style="padding:2px"><tbody>
-<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
-<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
-<tr><td>20.0кг</td><td>+ 5,0кг</td><td>= <span>25,0кг</span></td></tr>
-<tr><td>10,0кг</td><td>+ 2,5кг</td><td>= <span>12,5кг</span></td></tr>
-<tr><td colspan="3" style="height:1px"></td></tr>
-<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
-<tr><td colspan="3">0,8 + 0,2 = 1кг - цена <?php print fc50(40,1,150); ?>р</td></tr>
-</tbody></table>
+<div class="matf2" style="width:350px;">
+<?php 
+fmtr_packing($ndx_mtr);
+fmtr_img($ndx_mtr, 'Порозаполняющий грунт эпоксидный', 'Порозаполняющий грунт эпоксидный', 957, 830);
+?>
 </div>
-<div style="position:relative;float:right">
-<img class="pb_ismall" style="width:120px;height:95px" src="/img/bottles/ed_gr_2k_100p_s.jpg" onclick="$.zoomImg(this,'/img/bottles/ed_gr_2k_100p.jpg',200,25,1600,1300,'Порозаполняющий грунт эпоксидный',-25);" title="Порозаполняющий грунт эпоксидный" alt="Порозаполняющий грунт эпоксидный"/>
-<div class="plus01"></div>
 </div>
-<div class="px5"></div>
+<div class="mat_repair">
+<?php
+fmtr_repair($ndx_mtr);
+?>
+</div>
+<div class="px10b"></div>
+<div class="dbutzp">
+<?php
+fmtr_ord($ndx_mtr, 'Купить Эпоксидный порозаполняющий<br>грунт (грунтовку)');
+fmtr_descr($ndx_mtr, ' - Порозаполняющий грунт эпоксидный');
+?>
+</div>
 {*text5_4*}
-<div class="px5"></div>
-</div>
-<div class="px10"></div>
-{*text4_11*}
 <div class="px12"></div>
 
 {*text4_12*}
@@ -44,8 +51,6 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/elakor-ed-2k100p.pdf?'.filemtime($pb_root.'downloads/elakor-ed-2k100p.pdf').'" title="Порозаполняющий грунт эпоксидный. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p style="margin-right:150px; text-align:left"><span class="fs13">Элакор-ЭД Грунт -2К/100П</span> – двухкомпонентная эпоксидная порозаполняющая грунтовка.<br>
 При нанесении обеспечивает не только грунтование поверхности, но  заполнение («запечатку») пор.</p>
@@ -57,9 +62,7 @@
  <li>Устройство плинтусов, откосов и т.п. (в смеси с песком и тиксотропной добавкой).</li>
  <li>Устройство пропитки бетонных полов (самостоятельное покрытие).</li>
 </ul>
-<p><span>Для поверхностей.</span><br>
-- бетон, пескобетон, цементные наливные полы, плитка, камень, кирпич и другие минеральные капиллярно пористые поверхности;<br>
-- металлические поверхности.</p>
+<p><span>Для поверхностей:</span> бетон, пескобетон, цементные наливные полы, плитка, камень, кирпич и другие минеральные капиллярно пористые поверхности.</p>
 <p><span>Для эксплуатации:</span> внутри помещений, «под навесом», на открытом воздухе (ограниченно).</p>
 
 <p class="mt15 fs13 fwb c2">Важные преимущества.</p>
@@ -107,9 +110,7 @@
 Компоненты Эпоксидного грунта в комплекте - дозированы, дополнительное взвешивание не требуется.</p>
 <p><span class="fwb fs13 cf00">Внимание!</span> Если используется не полный комплект, сначала тщательно перемешайте компонент «А», и только после этого отлейте нужное количество. Для дозировки компонентов «А» и «Б» используйте весы.</p>
 
-<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин.<br>
-- Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин.<br>
-- При перемешивании влить комп. «Б» (канистра), мешать до полностью однородного состояния, 3-4мин.<br>
+<p>Компоненты смешивать миксером для красок, частота вращения 400-600об/мин. Тщательно перемешать компонент «А» (ведро) до однородного состояния, 2-3мин. При перемешивании комп. «А», в образующуюся воронку постепенно влить комп. «Б» (примерно в течение 1 мин.). Тщательно перемешайте по всему объему тары, 3-4мин.<br>
 - Следите, чтобы перемешивался весь объем материала, и не оставалось «мертвых зон» у дна и стенок тары.<br>
 - После смешивания дайте отстояться материалу 1-2мин. для выхода вовлеченного воздуха.<br>
 - После отстоя материал <span>СРАЗУ вылить на поверхность и распределить</span>.<br>
@@ -175,8 +176,8 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">26авг24</div><div class="px0"></div>
+<div id="dateDoc">17фев25</div><div class="px0"></div>
 
-<div class="pb_hidden">
- <img src="/img/bottles/ed_gr_2k_100p.jpg" alt="">
-</div>
+<?php 
+fmtr_img_hidden($ndx_mtr, 'Порозаполняющий грунт эпоксидный', 'Порозаполняющий грунт эпоксидный');
+?>

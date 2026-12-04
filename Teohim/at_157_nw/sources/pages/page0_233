@@ -8,6 +8,7 @@
 .phtd1 { cursor:pointer; text-align:center; background:#eeeeee url(/img/css/i.gif) center no-repeat; }
 .phtd1:hover { background-color:#ffcc6c; }
 .prtd1 { text-align:right; }
+.tsrt .tdl div { float:left; width:35px; }
 
 @media screen and (max-width:570px) { .divh3 .divh3span, .divh4 .divh3span, .divh3span { visibility:hidden; } }
 @media screen and (max-width:630px) { .px10n { display:block; } .divh3 { font-size:13px; } }
