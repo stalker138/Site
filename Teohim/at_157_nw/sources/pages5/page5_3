@@ -1,0 +1,28 @@
+{*tpl1*}{*tpl2*}{*tpl3*}{*tpl0*}{*tpl4*}{*tpl5*}
+<?php /* Включение стилевых блоков от text0_101 до text0_199 */ ?>
+#sel1, #sel2 { float:right; width:230px; font-size:12px; }
+#divotz { position:absolute; left:0; top:35px; right:0; bottom:0; background:#ffffff; visibility:hidden; }
+.dotz { position:relative; float:left; margin:5px 0 0 7px; padding:5px 10px 3px 10px; width:355px; font-size:12px; font-weight:normal; text-decoration:none; color:#000000; border:solid 1px #c8c8c8; transition:border 0.2s ease-out 0s; }
+.dotz img { position:relative; display:block; float:left; } .dotz:hover { border:solid 1px #004f92; }
+.dotz p { position:relative; float:right; margin:0; width:245px; text-align:left; line-height:14px; }
+{*tpl6*}{*tpl7*}{*tpl8*}{*tpl9*}
+<?php /* Включение произвольных JS-скриптов (блоки от text0_201 до text0_299) */ ?>
+{*tpl10*}</head><body>
+{*tpl16*}
+{*block5_3*}
+{*tpl17*}
+{*tpl18*}
+
+<div id="pb_page"><?php print (isset($pb_page)) ? $pb_page : 0; ?></div>
+<div id="support_block">
+<table style="width:100%"><tbody><tr>
+<td style="width:37%"><a id="swtch1" href="tel:+74952212252"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0 0 512 512" fill="#005093"><g id="icomoon-ignore"></g><path d="M352 320c-32 32-32 64-64 64s-64-32-96-64-64-64-64-96 32-32 64-64-64-128-96-128-96 96-96 96c0 64 65.75 193.75 128 256s192 128 256 128c0 0 96-64 96-96s-96-128-128-96z"></path></svg></a></td>
+<td><div id="swtch2" onclick="f_post(2)"><svg id="callback_icon" width="18" height="18" data-name="callback icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 15" fill="#005093"><title>callback_icon</title><path d="M17.88,1.5a10.32,10.32,0,0,0-1-1A1.45,1.45,0,0,0,16,0a2,2,0,0,0-1,.48,7.38,7.38,0,0,0-1.22,1.14A5.06,5.06,0,0,0,12.91,3,0.89,0.89,0,0,0,13,4a4.35,4.35,0,0,0,1.38,1A1,1,0,0,1,15,6a2.35,2.35,0,0,1-.62,1.5Q13.75,8.25,13,9t-1.5,1.38A2.35,2.35,0,0,1,10,11a1,1,0,0,1-1-.63A4.35,4.35,0,0,0,8,9a0.89,0.89,0,0,0-1-.09,5.06,5.06,0,0,0-1.33.84A7.37,7.37,0,0,0,4.48,11,2,2,0,0,0,4,12a1.45,1.45,0,0,0,.47.89,10.36,10.36,0,0,0,1,1Q6.06,14.34,7,15a6,6,0,0,0,1.82-.35,16.1,16.1,0,0,0,2.2-.92,19.94,19.94,0,0,0,2.19-1.28A12,12,0,0,0,15,11a12.05,12.05,0,0,0,1.45-1.79A20,20,0,0,0,17.73,7a16,16,0,0,0,.92-2.2A6,6,0,0,0,19,3Q18.34,2.06,17.88,1.5ZM6,6L9,3,6,0V2H1V4H6V6Z" transform="translate(-1)"></path></svg></div></td>
+<td style="width:37%"><div id="swtch4" onclick="f_bup(event)"></div></td>
+</tbody></table></div>
+{*text0_12*}
+<script src="/cssjs/vcorp_js_0002.js"></script>
+<script src="/cssjs/js_018_original.js"></script>
+<script>{*text0_50*}
+
+{*tpl20*}</body></html>{*tpl21*}

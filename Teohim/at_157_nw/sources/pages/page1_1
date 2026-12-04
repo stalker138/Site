@@ -1,0 +1,28 @@
+{*tpl1*}{*tpl2*}{*tpl3*}{*tpl0*}{*tpl4*}{*tpl5*}
+<?php /* Включение стилевых блоков от text0_101 до text0_199 */ ?>
+.main_dbox, .main_dbox_mobile, .main_dboxb, .main_dbox_mobileb {
+    position:relative; float:left; margin:0 0 0 11px; width:182px; height:137px; border:solid 1px #f5530e;
+}
+.main_dbox:hover { box-shadow:0px 0px 10px 0 #999999; transition:box-shadow 0.3s ease-out 0s; }
+.main_dboxb { border:solid 1px #004f92; }
+.main_dbox_mobile, .main_dbox_mobileb { margin:0 11px 11px 0; }
+.h14m { margin:0; padding:1px 0; font-size:13px; text-align:center; } .h2_mobile { text-align:left;  }
+.h14b { margin:0; } .dbox { float:left; width:367px; background:#fafafa; } .dbox { line-height:16px; }
+h3 { text-align:left; background:none; }
+.link_other { display:block; height:98px; padding:9px 5px; text-decoration:none; text-align:center; line-height:16px; color:#000000; background:#eeeeee; } .link_other span { color: #004f92; }
+.pb_ismall, .pb_ismall:hover { float:left; margin:10px 8px 0 0; width:180px; height:126px; }
+@media screen and (max-width:999px) {
+  .h14b { text-align:left; text-indent:10px; } 
+}
+{*tpl6*}{*tpl7*}{*tpl8*}{*tpl9*}
+<?php /* Включение произвольных JS-скриптов (блоки от text0_201 до text0_299) */ ?>
+{*tpl10*}</head><body>
+<?php /* Большие экраны (от 1000px) */ ?>
+{*tpl14*}
+{*block1_1*}
+{*tpl15*}
+<?php /* Мобильные устройства (экран менее 1000px) */ ?>
+{*tpl11*}
+{*text1_1*}
+{*tpl12*}
+{*tpl18*}{*tpl19*}{*tpl20*}</body></html>{*tpl21*}

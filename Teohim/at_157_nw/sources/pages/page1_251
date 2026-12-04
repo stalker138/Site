@@ -1,0 +1,17 @@
+{*tpl1*}{*tpl2*}{*tpl3*}{*tpl0*}{*tpl4*}{*tpl5*}
+<?php /* Включение стилевых блоков от text0_101 до text0_199 */ ?>
+.p1 { border:solid 1px #f00000; }
+.a1 { text-decoration:none; }
+.p1:hover { border:solid 1px #004F92; background:#e0e0e0; }
+.blk_cover_text, .blk_cover_price { font-size:11px; line-height:12px; } .blk_cover_price span { font-weight:bold; }
+.photos { background:#004f92; } .photos_info { float:left; margin:10px; width:170px; line-height:24px; color:#ffffff; } .photos_info a { color:#ffffff; }
+.photos .pb_ismall { float:left; margin:10px 10px 10px 0; width:178px; height:auto; }
+@media screen and (max-width:999px) { .blk_cover_item_b { min-height:250px; } .blk_cover_text { clear:both; } .blk_cover_price { height:35px; } }
+{*tpl6*}{*tpl7*}{*tpl8*}{*tpl9*}
+<?php /* Включение произвольных JS-скриптов (блоки от text0_201 до text0_299) */ ?>
+{*tpl10*}</head><body>
+{*text0_1*}
+{*tpl16*}
+{*block1_251*}
+{*tpl17*}
+{*tpl18*}{*tpl19*}{*tpl20*}</body></html>{*tpl21*}

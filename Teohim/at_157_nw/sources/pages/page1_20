@@ -1,0 +1,25 @@
+{*tpl1*}{*tpl2*}{*tpl3*}{*tpl0*}{*tpl4*}{*tpl5*}
+<?php /* Включение стилевых блоков от text0_101 до text0_199 */ ?>
+{*text0_123*}
+{*tpl6*}{*tpl7*}{*tpl8*}{*tpl9*}
+<?php /* Включение произвольных JS-скриптов (блоки от text0_201 до text0_299) */ ?>
+{*tpl10*}</head><body>
+{*tpl16*}
+{*block1_20*}
+{*tpl17*}
+{*tpl18*}{*tpl19*}
+function m_alert(i) {
+if (i<0 || i>10) return;
+if (i == 0) $.createDialog('Устройство полимерного покрытия "Элакор"','<iframe width="853" height="480" src="//www.youtube.com/embed/keK0EWiEPKI?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 1) $.createDialog('Подготовка оборудования для шлифования','<iframe width="853" height="480" src="//www.youtube.com/embed/cJc1PAvQ17c?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 2) $.createDialog('Шлифование','<iframe width="853" height="480" src="//www.youtube.com/embed/iZAi_yzxSoQ?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 3) $.createDialog('Уборка поверхности и обеспыливание (пылесос)','<iframe width="853" height="480" src="//www.youtube.com/embed/l4z6OxYE6Bc?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 4) $.createDialog('Грунтование','<iframe width="853" height="480" src="//www.youtube.com/embed/FkwcitxdH5M?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 5) $.createDialog('Приготовление двухкомпонентной шпатлевки','<iframe width="853" height="480" src="//www.youtube.com/embed/uC59KXFGCr4?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 6) $.createDialog('Шпатлевание','<iframe width="853" height="480" src="//www.youtube.com/embed/cU6eE5ga8yc?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 7) $.createDialog('Подготовка инструмента и оборудования для чистового шлифования','<iframe width="853" height="480" src="//www.youtube.com/embed/Shl2UZBT_qE?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 8) $.createDialog('Чистовое шлифование','<iframe width="853" height="480" src="//www.youtube.com/embed/YicF4j3yC7o?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 9) $.createDialog('Уборка поверхности и обеспыливание (пылесос)','<iframe width="853" height="480" src="//www.youtube.com/embed/pY1dJO3TuSI?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+if (i == 10) $.createDialog('Нанесение финишного слоя эмали','<iframe width="853" height="480" src="//www.youtube.com/embed/5ZKpFn99854?autoplay=1&rel=0" frameborder="0" allowfullscreen></iframe>',873,530);
+v_esc = v_dialogEsc = 1;}
+{*tpl20*}</body></html>{*tpl21*}

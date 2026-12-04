@@ -1,0 +1,33 @@
+{*tpl1*}{*tpl2*}{*tpl3*}{*tpl0*}{*tpl4*}{*tpl5*}
+<?php /* Включение стилевых блоков от text0_101 до text0_199 */ ?>
+.main_head_img {
+    margin:0 auto; width:582px; height:18px; background:url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkYAAAAfAgMAAAB/rerpAAAACVBMVEX/////UgD////Y+LgoAAAAAXRSTlMAQObYZgAAADxJREFUeNrtzqENACAMAEGWhCEYCI1B0CmZoYZU3PlPvjUA4Jfbaxm75NKMhBN5uWZZsmTJkiVLlizVWnrcRGs/CmbtFQAAAABJRU5ErkJggg==') 0 -13px no-repeat
+}
+.main_head_img_s {
+    margin:0 auto; width:582px; height:18px; background:url(' data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkYAAAAfAgMAAAB/rerpAAAACVBMVEX///8ATpX///8TsnjxAAAAAXRSTlMAQObYZgAAADxJREFUeNrtzqENACAMAEGWhCEYCI1B0CmZoYZU3PlPvjUA4Jfbaxm75NKMhBN5uWZZsmTJkiVLlizVWnrcRGs/CmbtFQAAAABJRU5ErkJggg==') 0 -13px no-repeat
+}
+.main_dbox, .main_dboxb, .main_dboxl, .main_dboxbl {
+    position:relative; float:left; margin:10px 0 0 11px; width:182px; height:137px; border:solid 1px #f5530e;
+}
+.main_dboxl, .main_dboxbl { margin-left:0; }
+.h14m { margin:0; padding:1px 0; font-size:13px; text-align:center; }
+.h14b { margin:0; } .dbox { float:left; width:367px; background:#fafafa; } .dbox { line-height:16px; }
+.maindiv-rl { float:right; }
+h3 { text-align:left; background:none; }
+.link_other { display:block; height:98px; padding:9px 5px; text-decoration:none; text-align:center; line-height:16px; color:#000000; background:#eeeeee; } .link_other span { color: #004f92; }
+.pb_ismall, .pb_ismall:hover { float:left; margin:10px 8px 0 0; width:180px; height:126px; }
+@media screen and (max-width:999px) {
+  .main_head_img, .main_head_img_s, .mainpred { display:none; }
+}
+@media screen and (max-width:800px) {
+  .h14b { text-align:left; text-indent:10px; } .fs16 { font-size:14px; } .maindiv-rl { float:left; clear:both; }
+  .main_dbox, .main_dboxb, .main_dboxl, .main_dboxbl { margin:10px 5px 0 5px; } .main_dboxl, .main_dboxbl { margin-left:5px; }
+  .dbox { padding:0; width:100%; max-width:auto; } .border { border:none; } .bgt { text-align:left; }
+}
+{*tpl6*}{*tpl7*}{*tpl8*}{*tpl9*}
+<?php /* Включение произвольных JS-скриптов (блоки от text0_201 до text0_299) */ ?>
+{*tpl10*}</head><body>
+{*tpl16*}
+{*block5_14*}
+{*tpl17*}
+{*tpl18*}{*tpl19*}{*tpl20*}</body></html>{*tpl21*}
