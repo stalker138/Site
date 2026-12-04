@@ -14,8 +14,8 @@
 <div class="px5"></div>
 <div id="idsal" style="float:left" onclick="f_b(79,'<?php print str_replace('%','',$mtr[79][1]); ?>')">Купить порозаполняющий грунт полиуретановый</div>
 <div class="px3"></div>
-<p>Хранить и транспортировать<br>при температуре от –30°С до +25°С.</p>
-{*text4_10*}
+{*text4_9*}
+{*text4_15*}
 <div class="px0"></div>
 </div>
 <div class="px10n"></div>

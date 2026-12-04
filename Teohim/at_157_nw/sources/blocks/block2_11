@@ -7,10 +7,10 @@
 <p class="mt0">Элакор-ЭД Грунт-2К/60 - <strong>эпоксидная грунтовка цена</strong></p>
 <?php print fmtr2(43); ?>
 <div class="px5"></div>
-<div id="idsal" style="float:left" onclick="f_b(41,'<?php print str_replace('%','',$mtr[43][1]); ?>')">Купить эпоксидную грунтовку</div>
+<div id="idsal" style="float:left" onclick="f_b(43,'<?php print str_replace('%','',$mtr[43][1]); ?>')">Купить эпоксидную грунтовку</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_4*}
+{*text4_5*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">
@@ -45,7 +45,9 @@
 
 <div id="mtr_body_1" class="active">
 
-<p>Эпоксидная грунтовка для бетона, минеральных и деревянных поверхностей.<br>
+<?php print '<a class="pdf1" href="https://teohim.ru/downloads/elakor-ed-2k60.pdf?'.filemtime($pb_root.'downloads/elakor-ed-2k60.pdf').'" title="Эпоксидная грунтовка. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+
+<p style="margin-right:150px; text-align:left">Эпоксидная грунтовка для бетона, минеральных и деревянных поверхностей.<br>
 Состоит из компонента А (основа) и компонента Б (отвердитель).<br>
 После полимеризации образует высокопрочный химически стойкий полимер с высокой адгезией к поверхности.</p>
 <p class="fwb">Назначение.</p>
@@ -176,7 +178,7 @@
 
 </div>
 
-<div id="dateDoc">18сен23</div>
+<div id="dateDoc">06фев24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/jepoksidnaja-gruntovka_60.jpg" alt="">

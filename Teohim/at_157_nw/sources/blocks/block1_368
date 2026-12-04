@@ -10,6 +10,7 @@
 
 <div class="px0"></div>
 <h2>Топпинг до ремонта</h2>
+<div class="dflc">
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/08/1.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/1.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" src="/img/obj/topping/08/2.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/2.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/08/3.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/3.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
@@ -18,15 +19,17 @@
 <img class="pb_ismall" src="/img/obj/topping/08/6.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/6.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/08/7.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/7.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" src="/img/obj/topping/08/8.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/8.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
-
+</div>
 <div class="px10"></div>
 <h2>Топпинг после ремонта</h2>
 <p class="fwb">Финишное покрытие – полиуретановое окрасочное покрытие со шпатлеванием Элакор-ПУ</p>
 <div class="mt-5">
+<div class="dflc">
 <img class="pb_ismall" src="/img/obj/topping/08/9.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/9.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/08/10.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/10.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/08/11.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/11.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/08/12.jpg" onclick="$.zoomImg(this,'/img/obj/topping/08/12.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
+</div>
 </div>
 
 <div class="px10"></div>

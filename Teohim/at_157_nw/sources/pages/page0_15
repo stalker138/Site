@@ -1,6 +1,6 @@
   <div class="px10b noprint"></div></section></div>
   <div class="dsfooter"><?php if ($pb_page_index>2 || ($pb_page>200 && $pb_page<220 && $pb_page!=202) || ($pb_page_index==1 && $pb_page!=1023) || ($pb_page_index==2 && ($pb_page<2201 || $pb_page>2300))) {
-if ($pb_page!=1001 && $pb_page!=1002 && $pb_page!=1003 && $pb_page!=1004 && $pb_page!=1014 && $pb_page!=1015 && $pb_page!=1021 && ($pb_page<3151 || $pb_page>3350)) { ?><a class="aprint" href="javascript:void(f_print())">Версия для печати</a><?php } } ?></div>
+if (1==2 && $pb_page!=1001 && $pb_page!=1002 && $pb_page!=1003 && $pb_page!=1004 && $pb_page!=1014 && $pb_page!=1015 && $pb_page!=1021 && ($pb_page<3151 || $pb_page>3350)) { ?><a class="aprint" href="javascript:void(f_print())">Версия для печати</a><?php } } ?></div>
   <div id="dheader"><header>
     <l1 id="1" id="dlogoimg" title="промышленные полы ЭЛАКОР"><div id="dlogod">промышленные полы</div></l1>
     <div id="dh_main">
@@ -58,7 +58,7 @@ if ($pb_page!=1001 && $pb_page!=1002 && $pb_page!=1003 && $pb_page!=1004 && $pb_
     </ul>
     <!--noindex-->
 <!--div id="df_pred"><span>Ищем представителей в городах:</span><br>Астрахань, Курган, Пермь.<br>Звоните <a class="consult" href="tel:88001005010" style="color:#ffffff" onclick="gtag('event', 'click', {'event_category': 'button-phone'});">8-800-100-50-10</a>, Дмитрий.</div-->
-    <l1 id="31" id="df_copyright">© ООО «ТэоХим» 2003-2023<br>ВСЕ ПРАВА ЗАЩИЩЕНЫ</l1>
+    <l1 id="31" id="df_copyright">© ООО «ТэоХим» 2003-2024<br>ВСЕ ПРАВА ЗАЩИЩЕНЫ</l1>
     <!--/noindex-->
     <div id="df_menu">
       <l0 id="201"<?php if ($pb_page==201) print $st_current; ?>>О компании</l0>

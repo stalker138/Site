@@ -8,7 +8,7 @@
 <div id="idsal" style="float:left" onclick="f_b(93,'<?php print str_replace('%','',$mtr[93][1]); ?>')">Купить лак для камня, лак для кирпича</div>
 <div class="px5"></div>
 {*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –30°С до +25°С.</p>
+{*text4_15*}
 </div>
 <div class="px10n"></div>
 <div class="dmtrr">
@@ -37,7 +37,7 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/lak-kamnja-kirpicha.pdf?'.filemtime($pb_root.'downloads/lak-kamnja-kirpicha.pdf').'" title="Элакор-ПУ Лак - лак для камня, лак для кирпича. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+<?php print '<a class="pdf1" style="margin-left:10px" href="https://teohim.ru/downloads/lak-kamnja-kirpicha.pdf?'.filemtime($pb_root.'downloads/lak-kamnja-kirpicha.pdf').'" title="Элакор-ПУ Лак - лак для камня, лак для кирпича. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p class="fwb">Влагоотверждаемый однокомпонентный Лак для камня для камня, <strong>лак для кирпича</strong> и других минеральных поверхностей.</p>
 <p class="tal"><strong>Лак для камня</strong> обладает высокой текучестью, проникающей и вяжущей способностью, высокой адгезией к минеральным поверхностям.<br>

@@ -13,7 +13,7 @@
 <div id="idsal" style="float:left" onclick="f_b(18,'<?php print str_replace('%','',$mtr[18][1]); ?>')">Купить Фактурную краску</div>
 <div class="px5"></div>
 {*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от +5°С до +25°С.</p>
+{*text4_5*}
 <div class="px5"></div>
 </div>
 <div class="px10n"></div>
@@ -47,8 +47,9 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-
 <div class="fright" style="margin:0 0 0 10px; text-align:center">
+<?php print '<a class="pdf1" href="https://teohim.ru/downloads/poliuretan-emal-fakturnaja.pdf?'.filemtime($pb_root.'downloads/poliuretan-emal-fakturnaja.pdf').'" title="Элакор-ПУ Эмаль Фактурная полиуретановая. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+<div class="px20"></div>
 <p class="fwb mt0 tac">Вид поверхности фактурного<br>покрытия Элакор-ПУ</p>
 <img class="pb_ismall" style="margin:10px 3px 0 0; width:182px; height:130px" src="/img/obj/poliuretan-emal-fakturnaja_s.jpg" onclick="$.zoomImg(this,'/img/obj/poliuretan-emal-fakturnaja.jpg',200,25,800,605,'Вид поверхности фактурного покрытия Элакор-ПУ',-25);" title="Вид поверхности фактурного покрытия Элакор-ПУ" alt="Вид поверхности фактурного покрытия Элакор-ПУ"/>
 </div>
@@ -146,6 +147,94 @@
 </div>
 
 <div id="mtr_body_3">
+
+<p class="fwb">Полиуретановая краска Элакор-ПУ Эмаль-2К/100 Фактурная. Технические характеристики.</p>
+<p class="fwb">Свойства до отверждения.</p>
+<table class="tsrt">
+<tbody>
+<tr>
+<th>Наименование показателя</th>
+<th style="width:100px">Значение</th>
+</tr>
+<tr>
+<td class="tdl">Соотношение компонентов А : Б, по массе.<br>
+<span class="fwn f00">Внимание!</span> Соотношение может меняться. Точное соотношение указано на этикетке компонента «А».</td>
+<td>2,5 : 1</td>
+</tr>
+<tr>
+<td class="tdl">Массовая доля нелетучих веществ (сухой остаток) (ГОСТ 31939-2012), %</td>
+<td>~100</td>
+</tr>
+<tr>
+<td class="tdl">Плотность готовой смеси (А+Б), кг/л</td>
+<td>1,20 ± 0,02</td>
+</tr>
+<tr>
+<td class="tdl">Расход смеси (А+Б) при толщине слоя 1мм, кг/м2</td>
+<td>1,20</td>
+</tr>
+<tr>
+<td class="tdl">Жизнеспособность готовой смеси на поверхности, при темп-ре (20±2)°С мин, не менее</td>
+<td>30</td>
+</tr>
+<tr>
+<td class="tdl">Время высыхания до степени 3 при температуре (20±2)°С (ГОСТ 19007), час, не более</td>
+<td>8</td>
+</tr>
+</tbody>
+</table>
+
+<p class="fwb">Свойства после отверждения.</p>
+<table class="tsrt">
+<tbody>
+<tr>
+<th style="width:400px">Наименование показателя</th>
+<th>Значение</th>
+<th style="width:204px">Метод испытаний</th>
+</tr>
+<tr>
+<td class="tdl">Температура эксплуатации готового покрытия в воздушной среде:<br>Кратковременно, до 30мин:</td>
+<td>-60°С ... +80°С<br>до +140°С</td>
+<td></td>
+</tr>
+<tr>
+<td class="tdl">Прочность пленки при разрыве, МПа, не менее</td>
+<td>12</td>
+<td>ГОСТ 14236-81</td>
+</tr>
+<tr>
+<td class="tdl">Относительное удлинение пленки при разрыве, %, не менее</td>
+<td>30</td>
+<td>ГОСТ 14236-81</td>
+</tr>
+<tr>
+<td class="tdl">Прочность покрытия при ударе по У-2М, см</td>
+<td>100</td>
+<td>ГОСТ 4765</td>
+</tr>
+<tr>
+<td class="tdl">Эластичность пленки при изгибе, мм, не более</td>
+<td>2</td>
+<td>ГОСТ 6806</td>
+</tr>
+<tr>
+<td class="tdl">Твердость, Шор D, 28дн, ед.</td>
+<td>45-55</td>
+<td>ГОСТ 24621-91, ISO 868-85</td>
+</tr>
+<tr class="fwb">
+<td class="tdl">Истираемость отвержденной пленки, Табер,<br>абразив SC-10, масса грузов 1000г, 28дн, мг</td>
+<td>19</td>
+<td>ISO 3537<br>(DIN 52347, ASTM D1044)</td>
+</tr>
+<tr>
+<td class="tdl">Блеск, угол 60°, %</td>
+<td>85-95 (глянцевый)</td>
+<td>ГОСТ 31975, ISO 2813</td>
+</tr>
+</tbody>
+</table>
+
 </div>
 
 <div id="mtr_body_4">
@@ -164,7 +253,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">29дек23</div><div class="px0"></div>
+<div id="dateDoc">06май24</div><div class="px0"></div>
 
 <div class="pb_hidden">
 <img src="/img/bottles/poliuretan-emal-fakturnaja.jpg" alt="">

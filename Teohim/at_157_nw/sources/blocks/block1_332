@@ -22,7 +22,7 @@
 
 <p>В нашей фотогалерее Вы видите, что <l1 id="2" class="fwb">полимерные наливные полы</l1> могут использоваться на объектах самого разного назначения. Большое разнообразие полимерных наливных полов Элакор по цвету, толщине, фактуре поверхности, эксплуатационным и декоративным характеристикам обеспечивает возможность выбрать пол практически для любого помещения и получить лучшее соотношение «цена/качество».</p>
 <div class="px5"></div>
-
+<div class="dflc">
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/3d/photo_005_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/3d/photo_005.jpg',200,25,452,600,'Белые наливные полы 3d',-25,1,0,1);" title="Белые наливные полы 3d фото" alt="Белые наливные полы 3d фото"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/3d/photo_002_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/3d/photo_002.jpg',200,25,452,600,'Наливные 3D полы в коридоре',-25,1,0,1);" title="Наливные 3D полы в коридоре" alt="Наливные 3D полы в коридоре"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/3d/photo_003_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/3d/photo_003.jpg',200,25,800,600,'Наливные полы 3D на кухне',-25,1,0,1);" title="Наливные полы 3D фото на кухне" alt="Наливные полы 3D на кухне"/>
@@ -31,6 +31,7 @@
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/3d/photo_006_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/3d/photo_006.jpg',200,25,579,600,'Наливные полы 3d Элакор',-25,1,0,1);" title="Наливные полы 3d Элакор" alt="Наливные полы 3d Элакор"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/3d/photo_007_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/3d/photo_007.jpg',200,25,800,600,'Наливные полы 3d Элакор',-25,1,0,1);" title="Наливные полы 3d Элакор" alt="Наливные полы 3d Элакор"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/3d/photo_008_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/3d/photo_008.jpg',200,25,800,600,'Наливные полы 3d Элакор',-25,1,0,1);" title="Наливные полы 3d Элакор" alt="Наливные полы 3d Элакор"/>
+</div>
 <div class="px5"></div>
 
 <p class="fwb tar">Вся галерея <l1 id="323">Наливные полы фото</l1></p>

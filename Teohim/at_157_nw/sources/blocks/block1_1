@@ -151,17 +151,16 @@
 
 <div class="px10"></div>
 <div class="h16i">Наши работы</div>
-
-<img class="pb_ismall" src="/img/main/i5.jpg" onclick="$.zoomImg(this,'/img/obj/15/i5.jpg',200,25,800,600,'Наливные покрытия открытых площадок',-25,1,0,1);" title="Наливные покрытия открытых площадок" alt="Наливные покрытия открытых площадок." style="margin-left:2px;"/>
-<img class="pb_ismall" src="/img/main/i13.jpg" onclick="$.zoomImg(this,'/img/obj/3/i13.jpg',200,25,800,600,'Наливные полы складских помещений',-25,1,0,1);" title="Наливные полы складских помещений" alt="Наливные полы складских помещений"/>
-<img class="pb_ismall" src="/img/main/i6.jpg" onclick="$.zoomImg(this,'/img/obj/5/i6.jpg',200,25,800,600,'Наливные полы в цехе',-25,1,0,1);" title="Наливные полы в цехе" alt="Наливные полы в цехе"/>
-<img class="pb_ismall" src="/img/main/i19.jpg" onclick="$.zoomImg(this,'/img/obj/5/i19.jpg',200,25,800,600,'Качественные наливные полы',-25,1,0,1);" title="Качественные наливные полы" alt="Качественные наливные полы"/>
-<div class="px0"></div>
-<img class="pb_ismall" src="/img/main/i7.jpg" onclick="$.zoomImg(this,'/img/obj/7/i7.jpg',200,25,800,600,'Полимерные покрытия полов',-25,1,0,1);" title="Полимерные покрытия полов" alt="Полимерные покрытия полов" style="margin-left:2px;"/>
-<img class="pb_ismall" src="/img/main/i1.jpg" onclick="$.zoomImg(this,'/img/obj/18/i1.jpg',200,25,800,600,'Наливные полы на автостоянках',-25,1,0,1);" title="Наливные полы на автостоянках" alt="Наливные полы на автостоянках"/>
-<img class="pb_ismall" src="/img/main/i15.jpg" onclick="$.zoomImg(this,'/img/obj/8/i15.jpg',200,25,800,600,'Полимерные полы',-25,1,0,1);" title="Полимерные полы" alt="Полимерные полы"/>
-<img class="pb_ismall" src="/img/main/i23.jpg" onclick="$.zoomImg(this,'/img/obj/4/i23.jpg',200,25,800,600,'Полы на автостоянке ГИБДД',-25,1,0,1);" title="Полы на автостоянке ГИБДД" alt="Полы на автостоянке ГИБДД"/>
-
+<div class="dflc">
+<img class="pb_ismall pb_gal_itm" src="/img/main/i5.jpg" onclick="$.zoomImg(this,'/img/obj/15/i5.jpg',200,25,800,600,'Наливные покрытия открытых площадок',-25,1,0,1);" title="Наливные покрытия открытых площадок" alt="Наливные покрытия открытых площадок." style="margin-left:2px;"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i13.jpg" onclick="$.zoomImg(this,'/img/obj/3/i13.jpg',200,25,800,600,'Наливные полы складских помещений',-25,1,0,1);" title="Наливные полы складских помещений" alt="Наливные полы складских помещений"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i6.jpg" onclick="$.zoomImg(this,'/img/obj/5/i6.jpg',200,25,800,600,'Наливные полы в цехе',-25,1,0,1);" title="Наливные полы в цехе" alt="Наливные полы в цехе"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i19.jpg" onclick="$.zoomImg(this,'/img/obj/5/i19.jpg',200,25,800,600,'Качественные наливные полы',-25,1,0,1);" title="Качественные наливные полы" alt="Качественные наливные полы"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i7.jpg" onclick="$.zoomImg(this,'/img/obj/7/i7.jpg',200,25,800,600,'Полимерные покрытия полов',-25,1,0,1);" title="Полимерные покрытия полов" alt="Полимерные покрытия полов"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i1.jpg" onclick="$.zoomImg(this,'/img/obj/18/i1.jpg',200,25,800,600,'Наливные полы на автостоянках',-25,1,0,1);" title="Наливные полы на автостоянках" alt="Наливные полы на автостоянках"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i15.jpg" onclick="$.zoomImg(this,'/img/obj/8/i15.jpg',200,25,800,600,'Полимерные полы',-25,1,0,1);" title="Полимерные полы" alt="Полимерные полы"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i23.jpg" onclick="$.zoomImg(this,'/img/obj/4/i23.jpg',200,25,800,600,'Полы на автостоянке ГИБДД',-25,1,0,1);" title="Полы на автостоянке ГИБДД" alt="Полы на автостоянке ГИБДД"/>
+</div>
 <div class="px15"></div>
 <p class="fleft"><l1 id="15" class="c2 fwb">Промышленные полы ОТЗЫВЫ</l1></p>
 <p class="fright"><l1 id="16" class="c2 fwb">ФОТО промышленного пола</l1></p>

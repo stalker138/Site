@@ -5,10 +5,10 @@
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Костюк Сергей Станиславович</td></tr>
-<tr><td><span>Телефоны</span>:</td><td><div><a href="tel:+78632297184">+7 (863) 229-71-84</a></div><div><a href="tel:+78632475446">247-54-46</a></div></td></tr>
-<tr><td><span>Сотовый</span>:</td><td><div><a href="tel:+79282297184">+7 928 229 71 84</a></div><div><a href="tel:+79604695900">+7 960 469 59 00</a></div></td></tr>
+<tr><td><span>Телефон</span>:</td><td><div><a href="tel:+78632475446">+7 (863) 247-54-46</a></div></td></tr>
+<tr><td><span>Сотовый</span>:</td><td><div><a href="tel:+79604695900">+7 960 469 59 00</a></div></td></tr>
 <tr><td><span>ICQ</span>:</td><td>445329428</td></tr>
-<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail0"></span></div><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://elakor-rostov.ru/" target="_blank">Полимерные наливные полы Ростов-на-Дону</a></td></tr>
 </tbody>
 </table>
@@ -96,6 +96,7 @@
 
 <div class="pb_hidden">
  <span id="spIDmail">im.rurostov@teoh</span>
+ <span id="spIDmail0">ov.rutorg@elakor-rost</span>
 </div>
 <div class="pb_hidden">
  <img src="/img/pred/rostov/01_01.jpg" title="" alt=""/>

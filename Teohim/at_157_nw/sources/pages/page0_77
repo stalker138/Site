@@ -33,11 +33,11 @@ if ($id==0) { header("HTTP/1.1 204 No Content"); exit; }
 
 if (empty($_POST['data'])) {
 
-$out='<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>Рассылки ООО «ТэоХим» - '.$a_pred[$id][4].'</title>';
+$out='<!DOCTYPE html><html><head><!--0077--><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><title>Рассылки ООО «ТэоХим» - '.$a_pred[$id][4].'</title>';
 $out.='<link rel="icon" href="/favicon.ico" type="image/ico"/><meta name="robots" content="noindex, nofollow"/>';
 $out.='<link rel="stylesheet" href="/setpred01/mailing_list_010.css" type="text/css"/>';
 $out.='<script type="text/javascript" charset="UTF-8" src="/setpred01/_vcorp_js_0002.js"></script>';
-$out.='<script type="text/javascript" charset="UTF-8" src="/setpred01/mailing_list_010.js"></script>';
+$out.='<script type="text/javascript" charset="UTF-8" src="/setpred01/mailing_list_011.js"></script>';
 $out.='</head><body><div id="main">';
 $out.='<div id="dcontent">';
 
@@ -150,7 +150,7 @@ if ($data==4) { /* Перезапись "Активна" для Москвы = �
 'ural@teohim.ru','teohim-ivn@mail.ru','teohim-udm@yandex.ru','nikolai-teohim1@yandex.ru','technolak@mail.ru','az@teohim.ru','teohimyug@yandex.ru','teohim1@yandex.ru','krym@teohim.ru','9261876826@mail.ru',
 'ooobers@mail.ru','is@teohim.ru','riros@mail.ru','orel@teohim.ru','pdm@pdm-stroy.ru','teohim58@gmail.com','rus.kozlov.84@list.ru','ss@elakor-rostov.ru','torg@elakor-rostov.ru','region-r@mail.ru',
 'info@thpol.ru','teohim@yandex.ru','teoxim-sar@yandex.ru','ys-building@mail.ru','smolensk@teohim.ru','teohimkuban@yandex.ru','kanunov@mail.ru','gendir@teohim-nm.ru','teohim.ugra@mail.ru','teohim86@yandex.ru',
-'megalit2010@yandex.ru','teohim02@mail.ru','teohimdv@teohim.ru','st-2010@list.ru','teohimyar@mail.ru','kaliningrad@teohim.ru'); /* 56 */
+'megalit2010@yandex.ru','teohim02@mail.ru','teohimdv@teohim.ru','st-2010@list.ru','teohimyar@mail.ru','kaliningrad@teohim.ru','mariel@teohim.ru'); /* 55 */
                 //$mailsSend = array('nn@teohim.ru','as@teohim.ru','dr@teohim.ru','prog1@bk.ru');
                 //$mailsPred = array('teohim_nn@mail.ru','stulker321@gmail.com','stalker321@yandex.ru');
 

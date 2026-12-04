@@ -11,7 +11,7 @@
 <div id="idsal" style="float:left" onclick="f_b(97,'<?php print 'Лак Матовый (однокомпонентный)'; ?>')">Купить Матовый лак однокомпонентный</div>
 <div class="px5"></div>
 {*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –30°С до +25°С.</p>
+{*text4_15*}
 </div>
 <div class="px10n"></div>
 <div class="dmtrr">

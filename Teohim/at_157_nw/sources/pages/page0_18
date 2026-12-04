@@ -3,7 +3,11 @@ $st=' class="pb_ms" style="background:#d0d0d0;"'; $sth=' style="font-weight:bold
 $st1=' class="pb_ms" style="border-bottom:none; background:#d0d0d0;"'; $st2=' style="border-bottom:none;"';
 ?>
 <menu id="mmenu" style="margin:0">
+<?php if (1==2) { ?>
 <li<?php print ($pb_page==1001)?$st:''; ?>><div></div><?php if ($pb_page!=1001) print '<l1 id="1">'; ?><span class="fs14">Главная</span><?php if ($pb_page!=1001) print '</l1>'; ?></li>
+<?php } ?>
+<li<?php print ($pb_page==202)?$st:''; ?>><div></div><?php if ($pb_page!=202) print '<l0 id="202">'; ?><span class="fs14">КОНТАКТЫ</span><?php if ($pb_page!=202) print '</l0>'; ?></li>
+<li<?php print ($pb_page==210)?$st:''; ?>><div></div><?php if ($pb_page!=210) print '<l0 id="210" id="lmpred">'; ?><span class="fs14 fwb">Представительства в России</span><?php if ($pb_page!=210) print '</l0>'; ?></li>
 <li class="<?php print ($pb_page==221 || $pb_page==1010 || $pb_page==1023 || $pb_page==1025)?'pb_mo':'pb_mc'; ?>"><div></div><span class="fwb fs14">Цены, расчёт, заказ</span>
   <menu>
   <li<?php print ($pb_page==1010)?$st:''; ?>><div></div><?php if ($pb_page!=1010) print '<l1 id="10">'; ?><span>Материалы &nbsp;-&nbsp; ЦЕНЫ</span><?php if ($pb_page!=1010) print '</l1>'; ?></li>
@@ -98,8 +102,6 @@ $st1=' class="pb_ms" style="border-bottom:none; background:#d0d0d0;"'; $st2=' st
   <li<?php print ($pb_page==211)?$st1:$st2; ?>><div></div><?php if ($pb_page!=211) print '<l0 id="250">'; ?><span>Таблица цветов</span><?php if ($pb_page!=211) print '</l0>'; ?></li>
   </menu>
 </li>
-<li<?php print ($pb_page==210)?$st:''; ?>><div></div><?php if ($pb_page!=210) print '<l0 id="210">'; ?><span class="fs14">Представительства в России</span><?php if ($pb_page!=210) print '</l0>'; ?></li>
 <li<?php print ($pb_page==217)?$st:''; ?>><div></div><?php if ($pb_page!=217) print '<l0 id="217">'; ?><span class="fs14">Проектировщикам</span><?php if ($pb_page!=217) print '</l0>'; ?></li>
-<li<?php print ($pb_page==202)?$st:''; ?>><div></div><?php if ($pb_page!=202) print '<l0 id="202">'; ?><span class="fs14">КОНТАКТЫ</span><?php if ($pb_page!=202) print '</l0>'; ?></li>
 <li<?php print ($pb_page==1011)?$st:''; ?>><div></div><?php if ($pb_page!=1011) print '<l1 id="11">'; ?><span class="fs14">Инструмент</span><?php if ($pb_page!=1011) print '</l1>'; ?></li>
 </menu>

@@ -8,7 +8,7 @@
 <div id="idsal" style="float:left" onclick="f_b(49,'<?php print str_replace('%','',$mtr[49][1]); ?>')">Купить эпоксидную краску (эпоксидную эмаль)</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_4*}
+{*text4_5*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">

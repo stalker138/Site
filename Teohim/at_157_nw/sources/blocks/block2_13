@@ -8,10 +8,10 @@
 <p class="mt0 fwb">Грунт-2К/100П <span>эпоксидный Порозаполняющий цена</span></p>
 <?php print fmtr2(40); ?>
 <div class="px10"></div>
-<div id="idsal" style="float:none" onclick="f_b(43,'<?php print str_replace('%','',$mtr[40][1]); ?>')">Купить Эпоксидный порозаполняющий<br>грунт (грунтовку)</div>
+<div id="idsal" style="float:none" onclick="f_b(40,'<?php print str_replace('%','',$mtr[40][1]); ?>')">Купить Эпоксидный порозаполняющий<br>грунт (грунтовку)</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_4*}
+{*text4_5*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">

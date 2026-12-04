@@ -2,12 +2,12 @@
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Пенза.</p>
 
 <?php if(1==2) { ?><h2 class="h14p">ООО «Авиар»</h2><?php } ?>
-<h2 class="h14p">ООО «Фаворит»</h2>
+<h2 class="h14p">ООО «ПОЛИМЕРПОЛ»</h2>
 <table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Микеров Павел</td></tr>
 <tr><td><span>Телефон</span>:</td><td><a href="tel:+79093199999">+7 909 319 99 99</a></td></tr>
-<tr><td><span>Адрес:</span></td><td>г.Пенза, ул.Пролетарская 45, оф.211</td></tr>
+<tr><td><span>Адрес:</span></td><td>г. Пенза, ул. Аустрина 151, оф. 406</td></tr>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт</span>:</td><td id="dpIDsite"><a href="https://teohim-penza.ru/" target="_blank">Полимерные наливные полы Пенза</a></td></tr>
 <tr><td><span>Режим работы</span>:</td><td><div>пн-пт 9:00-17:00 (предварительно совершить звонок)</div><div>сб-вс обращаться только по телефону с 11 до 16.00</div></td></tr>

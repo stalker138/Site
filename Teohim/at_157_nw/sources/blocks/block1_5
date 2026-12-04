@@ -50,6 +50,7 @@ print ftech18(68);
 print ftech18(69);
 print ftech18(70);
 print ftech18(76);
+print ftech18(79);
 print $tblt2; ?>
 </div>
 <div class="px10"></div>

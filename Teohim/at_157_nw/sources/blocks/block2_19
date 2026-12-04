@@ -10,7 +10,7 @@
 <div id="idsal" style="float:left" onclick="f_b(75,'<?php print str_replace('%','',$mtr[75][1]); ?>')">Купить эпоксидный компаунд</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_4*}
+{*text4_5*}
 <p><span>Поставка.</span> Компонент А (основа прозрачная с желтоватым оттенком) и компонент Б (отвердитель прозрачный).</p>
 </div>
 <div class="px0n"></div>

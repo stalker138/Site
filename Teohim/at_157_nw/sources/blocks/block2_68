@@ -18,7 +18,7 @@
 </tbody></table>
 <div class="px0"></div>
 {*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от +5° до +25°С.</p>
+{*text4_5*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr" style="width:auto">
@@ -48,7 +48,7 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/elastichnyj-nalivnoj-pol.pdf?'.filemtime($pb_root.'downloads/elastichnyj-nalivnoj-pol').'" title="Элакор-ПУ Эластичный наливной пол. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+<?php print '<a class="pdf1" href="/downloads/elastichnyj-nalivnoj-pol.pdf?'.filemtime($pb_root.'downloads/elastichnyj-nalivnoj-pol.pdf').'" title="Элакор-ПУ Эластичный наливной пол. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p><span>Назначение.</span><br>
 Устройство эластичных наливных покрытий заданной твердости (эластичности) поверхности.<br>

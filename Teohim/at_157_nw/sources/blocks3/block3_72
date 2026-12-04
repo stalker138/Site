@@ -1,10 +1,10 @@
 <h1>Наливные полимерные полы Майкоп</h1>
 
-<div class="dtmp"><img src="/img/teohim-s.jpg" alt="ООО «ТэоХим-Юг»"/></div>
+<!--div class="dtmp"><img src="/img/teohim-s.jpg" alt="ООО «ТэоХим-Юг»"/></div-->
 <p class="fwb">Официальный представитель ООО «ТэоХим»: Майкоп, Адыгея.</p>
 
 <h2 class="h14p">ООО «ТэоХимЮг»</h2>
-<table class="tbl2">
+<!--table class="tbl2">
 <tbody>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td>Щёкин Антон Юрьевич</td></tr>
 <tr><td><span>Телефоны:</span></td><td><div><a href="tel:+79173370101">+7(917) 337-01-01</a></div><div><a href="tel:+78442986804">+7(8442) 98-68-04</a></div><div><a href="tel:+79173386804">+7(917) 338-68-04</a></div></td></tr>
@@ -12,7 +12,16 @@
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-maykop.ru" target="_blank">Наливные полимерные полы Майкоп</a></td></tr>
 <tr><td colspan="2"><div>Если не смогли дозвониться то позвоните по номеру: <a href="tel:+79064080101">+7(906) 408-01-01</a></div></td></tr>
 </tbody>
+</table-->
+<table class="tbl2">
+<tbody>
+<tr><td class="tdpred"><span>Руководитель</span>:</td><td>Болдырев Сергей Александрович</td></tr>
+<tr><td><span>Телефон:</span></td><td><div><a href="tel:+79384204470">+7 (938) 420-44-70</a></div></td></tr>
+<tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail">&nbsp;</span></div></td></tr>
+<tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-maykop.ru" target="_blank">Наливные полимерные полы Майкоп</a></td></tr>
+</tbody>
 </table>
+
 
 <h2>Промышленный пол Майкоп</h2>
 <p class="fwb">Реализация материалов «Элакор» для промышленного пола:</p>

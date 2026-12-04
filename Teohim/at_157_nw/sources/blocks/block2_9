@@ -8,7 +8,7 @@
 <div id="idsal" style="float:left" onclick="f_b(37,'<?php print str_replace('%','',$mtr[37][1]); ?>')">Купить полиуретановый герметик</div>
 <div class="px0"></div>
 {*text4_2*}
-{*text4_4*}
+{*text4_16*}
 <div class="px0"></div>
 </div>
 <div class="px0n"></div>
@@ -25,7 +25,7 @@
 </tbody></table>
 </div>
 <div style="position:relative;float:right">
-<img class="pb_ismall" style="width:105px;height:95px" src="/img/bottles/poliuretanovyj-germetik.jpg" onclick="$.zoomImg(this,'/img/bottles/poliuretanovyj-germetik.jpg',200,25,1080,1080,'Полиуретановый герметик',-25);" title="Полиуретановый герметик" alt="Полиуретановый герметик"/>
+<img class="pb_ismall" style="width:105px;height:95px" src="/img/bottles/poliuretanovyj-germetik.jpg" onclick="$.zoomImg(this,'/img/bottles/poliuretanovyj-germetik.jpg',200,25,1080,1080,'Полиуретановый герметик для пола',-25);" title="Полиуретановый герметик для пола" alt="Полиуретановый герметик для пола"/>
 <div class="plus01"></div>
 </div>
 <div class="px0"></div>
@@ -40,6 +40,8 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
+
+<?php print '<a class="pdf1" href="https://teohim.ru/downloads/pu-germetik-pol.pdf?'.filemtime($pb_root.'downloads/pu-germetik-pol.pdf').'" title="Полиуретановый герметик для пола. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p><span>Двухкомпонентный</span> <strong>полиуретановый герметик для швов</strong> Элакор-ПУ Герметик-2К.</p>
 <p><span>Поставка:</span> Элакор-ПУ Герметик полиуретановый Компонент А, Компонент Б.</p>

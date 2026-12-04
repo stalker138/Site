@@ -1,6 +1,6 @@
 <div id="id_calcBody">
 <table class="table2"><tbody>
-<tr><td class="thead" colspan="7" style="font-size:13px">2. Стоимость Материалов <span style="font-weight:normal">(с НДС)</span></td></tr>
+<tr><td class="thead" colspan="7" style="font-size:13px">2. Стоимость Материалов <span style="font-weight:normal">(с НДС)</span><div class="fright mr5 fwn fs11 lh15">Количество материалов округлено до тарного места</div></td></tr>
 <tr style="height:35px;">
 <th<?php if($pb_page==2214) print ' style="width:155px"'; ?>><span>Операция</span></th>
 <th><span>Материал</span></th>
@@ -246,7 +246,7 @@ if ($ml) { ?>
 <?php } // БЛОК РАСЧЁТОВ БОЛЕЕ 1 СТРОКИ ?>
 </div>
 <div class="px5"></div>
-<p class="fleft fs11">Количество материалов округлено до тарного места.</p>
+<!--<p class="fleft fs11">Количество материалов округлено до тарного места.</p>-->
 <div class="fright mt7"><input type="button" value="&nbsp;&nbsp;КУПИТЬ расчитанные Материалы&nbsp;&nbsp;" onclick="gtag('event', 'click', {'event_category': 'button-order'}); f_post(5);" style="height:25px; font-weight:bold; font-size:13px; letter-spacing:1px; color:#ff0000; text-shadow:2px 2px 2px #ffffff; box-shadow:3px 3px 7px 0 #999999;"/></div>
 <div class="px15"></div>
 

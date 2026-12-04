@@ -17,8 +17,8 @@
 .p1:hover { border:solid 1px #004F92; background:#e0e0e0; }
 .tmtr .fbuy, .tmtr .fbuy:hover { background:url('data:image/gif;base64,R0lGODlhFAAQAIAAAP///6WlpSH5BAEAAAAALAAAAAAUABAAAAIshI+pyxgf2oJPMoqzqiB2E3FJpk3eCXomqZpg2m5sbNWd6OBHOH0yfQPaDAUAOw==') center no-repeat #ffff40; }
 .tmtr .fbuy:hover { background-color:#f5530e; }
-.divcidm { cursor:pointer; display:block; padding:3px 7px 4px 25px; min-height:15px; font-size:12px; line-height:20px; text-decoration:none; color:#000000; background:#eeeeee; border:solid 1px #c8c8c8; } .divcidm:hover { background:#e0e0e0; }
-.divcidm span { font-weight:bold; font-size:14px; color:#f5530e; }
+.divcidm { cursor:pointer; display:block; padding:6px 7px 7px 25px; min-height:15px; font-size:12px; line-height:20px; text-decoration:none; color:#000000; background:#eeeeee; border:solid 1px #c8c8c8; } .divcidm:hover { background:#e0e0e0; }
+.divcidm span { font-weight:bold; font-size:14px; text-decoration:underline; color:#f5530e; }
 
 @media screen and (max-width:999px) { .px10n { display:none; } }
 @media screen and (max-width:799px) { #dcontent { min-width:320px; } .divPriceD { display:none; } .divPriceM { display:block; } .divh3,.divh4,.h14l { font-size:13px; } .divh3 .divh3span, .divh3span { margin:-18px 10px 0 0; } }

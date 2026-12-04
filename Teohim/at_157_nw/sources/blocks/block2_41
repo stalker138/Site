@@ -41,7 +41,7 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/lyuks_lak-r-polumatovyi.pdf?'.filemtime($pb_root.'downloads/lyuks_lak-r-polumatovyi').'" title="Элакор-ПУ Люкс Лак-Р Полуматовый. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+<?php print '<a class="pdf1" href="/downloads/lyuks_lak-r-polumatovyi.pdf?'.filemtime($pb_root.'downloads/lyuks_lak-r-polumatovyi.pdf').'" title="Элакор-ПУ Люкс Лак-Р Полуматовый. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 <div class="px0"></div>
 </div>
 

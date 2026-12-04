@@ -4,20 +4,20 @@
 <p class="fs14 tal">На сегодняшний день промышленные полы Элакор выполнены на площадях <span style="white-space:nowrap">свыше {*text5_5*} млн. м².</span></p>
 
 <h2 class="center bgt h2_mobile" style="padding:5px; color:#f5530e; background:#eeeeee;">Виды промышленных полов</h2>
-<div class="center">
-<div class="main_dbox_mobile">
+<div class="dflc">
+<div class="main_dbox_mobile" style="margin-right:0;">
   <l1 id="3" class="h14m">Полимерные полы</l1>
   <l1 id="3"><img style="border:none; width:182px;" src="/img/polimernye-poly.jpg" alt="Полимерные полы" /></l1>
 </div>
-<div class="main_dbox_mobile">
+<div class="main_dbox_mobile" style="margin-right:0;">
   <l1 id="2" class="h14m">Наливные полы</l1>
   <l1 id="2"><img style="border:none; width:182px;" src="/img/nalivnie_poly_1.jpg" alt="Наливные полы" /></l1>
 </div>
-<div class="main_dbox_mobile">
+<div class="main_dbox_mobile" style="margin-right:0;">
   <l1 id="4" class="h14m">Бетонные полы</l1>
   <l1 id="4"><img style="border:none; width:182px;" src="/img/betonnie_poly.jpg" alt="Бетонные полы" /></l1>
 </div>
-<div class="main_dbox_mobile">
+<div class="main_dbox_mobile" style="margin-right:0;">
   <l1 id="153" class="h14m">Полимерцементные полы</l1>
   <l1 id="153"><img style="border:none; width:182px;" src="/img/polimercementnye-poly.jpg" alt="Полимерцементные полы" /></l1>
 </div>
@@ -25,20 +25,20 @@
 
 <div class="px0"></div>
 <h2 class="center bgt h2_mobile" style="padding:5px; color:#f5530e; background:#eeeeee;">Промышленные полы по типу объекта</h2>
-<div class="center">
-<div class="main_dbox_mobileb">
+<div class="dflc">
+<div class="main_dbox_mobileb" style="margin-right:0;">
   <l1 id="254" class="h14m">Полы для цеха</l1>
   <l1 id="254"><img style="border:none; width:182px;" src="/img/poly-dlja-ceha.jpg" alt="Полы для цеха" /></l1>
 </div>
-<div class="main_dbox_mobileb">
+<div class="main_dbox_mobileb" style="margin-right:0;">
   <l1 id="255" class="h14m">Полы для склада</l1>
   <l1 id="255"><img style="border:none; width:182px;" src="/img/poly-dlja-sklada.jpg" alt="Полы для склада" /></l1>
 </div>
-<div class="main_dbox_mobileb">
+<div class="main_dbox_mobileb" style="margin-right:0;">
   <l1 id="251" class="h14m">Полы для гаража</l1>
   <l1 id="251"><img style="border:none; width:182px;" src="/img/poly-dlja-garazha.jpg" alt="Полы для гаража" /></l1>
 </div>
-<div class="main_dbox_mobileb">
+<div class="main_dbox_mobileb" style="margin-right:0;">
   <l1 id="25" class="h14m">Для других объектов</l1>
   <l1 id="25" class="link_other"><span>Выбор пола</span> в зависимости<br>от назначения объекта,<br>отрасли промышленности,<br>условий эксплуатации,<br>типа покрытия, <br>материала и др.</l1>
 </div>
@@ -138,15 +138,16 @@
 <div class="px10"></div>
 <div class="h16i">Наши работы</div>
 
-<img class="pb_ismall" src="/img/main/i5.jpg" onclick="$.zoomImg(this,'/img/obj/15/i5.jpg',200,25,800,600,'Наливные покрытия открытых площадок',-25,1,0,1);" alt="Наливные покрытия открытых площадок"/>
-<img class="pb_ismall" src="/img/main/i13.jpg" onclick="$.zoomImg(this,'/img/obj/3/i13.jpg',200,25,800,600,'Наливные полы складских помещений',-25,1,0,1);" alt="Наливные полы складских помещений"/>
-<img class="pb_ismall" src="/img/main/i6.jpg" onclick="$.zoomImg(this,'/img/obj/5/i6.jpg',200,25,800,600,'Наливные полы в цехе',-25,1,0,1);" alt="Наливные полы в цехе"/>
-<img class="pb_ismall" src="/img/main/i19.jpg" onclick="$.zoomImg(this,'/img/obj/5/i19.jpg',200,25,800,600,'Качественные наливные полы',-25,1,0,1);" alt="Качественные наливные полы"/>
-<img class="pb_ismall" src="/img/main/i7.jpg" onclick="$.zoomImg(this,'/img/obj/7/i7.jpg',200,25,800,600,'Полимерные покрытия полов',-25,1,0,1);" alt="Полимерные покрытия полов"/>
-<img class="pb_ismall" src="/img/main/i1.jpg" onclick="$.zoomImg(this,'/img/obj/18/i1.jpg',200,25,800,600,'Наливные полы на автостоянках',-25,1,0,1);" alt="Наливные полы на автостоянках"/>
-<img class="pb_ismall" src="/img/main/i15.jpg" onclick="$.zoomImg(this,'/img/obj/8/i15.jpg',200,25,800,600,'Полимерные полы',-25,1,0,1);" alt="Полимерные полы"/>
-<img class="pb_ismall" src="/img/main/i23.jpg" onclick="$.zoomImg(this,'/img/obj/4/i23.jpg',200,25,800,600,'Полы на автостоянке ГИБДД',-25,1,0,1);" alt="Полы на автостоянке ГИБДД"/>
-
+<div class="dflc">
+<img class="pb_ismall pb_gal_itm" src="/img/main/i5.jpg" onclick="$.zoomImg(this,'/img/obj/15/i5.jpg',200,25,800,600,'Наливные покрытия открытых площадок',-25,1,0,1);" alt="Наливные покрытия открытых площадок"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i13.jpg" onclick="$.zoomImg(this,'/img/obj/3/i13.jpg',200,25,800,600,'Наливные полы складских помещений',-25,1,0,1);" alt="Наливные полы складских помещений"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i6.jpg" onclick="$.zoomImg(this,'/img/obj/5/i6.jpg',200,25,800,600,'Наливные полы в цехе',-25,1,0,1);" alt="Наливные полы в цехе"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i19.jpg" onclick="$.zoomImg(this,'/img/obj/5/i19.jpg',200,25,800,600,'Качественные наливные полы',-25,1,0,1);" alt="Качественные наливные полы"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i7.jpg" onclick="$.zoomImg(this,'/img/obj/7/i7.jpg',200,25,800,600,'Полимерные покрытия полов',-25,1,0,1);" alt="Полимерные покрытия полов"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i1.jpg" onclick="$.zoomImg(this,'/img/obj/18/i1.jpg',200,25,800,600,'Наливные полы на автостоянках',-25,1,0,1);" alt="Наливные полы на автостоянках"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i15.jpg" onclick="$.zoomImg(this,'/img/obj/8/i15.jpg',200,25,800,600,'Полимерные полы',-25,1,0,1);" alt="Полимерные полы"/>
+<img class="pb_ismall pb_gal_itm" src="/img/main/i23.jpg" onclick="$.zoomImg(this,'/img/obj/4/i23.jpg',200,25,800,600,'Полы на автостоянке ГИБДД',-25,1,0,1);" alt="Полы на автостоянке ГИБДД"/>
+</div>
 <div class="px15"></div><p><l1 id="15" class="fwb">Промышленные полы ОТЗЫВЫ</l1></p>
 <div class="px10"></div><p><l1 id="16" class="fwb">ФОТО промышленного пола</l1></p>
 

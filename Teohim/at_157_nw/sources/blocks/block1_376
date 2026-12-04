@@ -10,6 +10,7 @@
 <p><span>Дефекты Топпинга:</span> отслоение, трещинообразование, сколы, выбоины, пыление.</p>
 
 <div class="px0"></div>
+<div class="dflc">
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/16/001.jpg" onclick="$.zoomImg(this,'/img/obj/topping/16/1.jpg',200,25,565,320,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/16/002.jpg" onclick="$.zoomImg(this,'/img/obj/topping/16/2.jpg',200,25,565,320,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/16/003.jpg" onclick="$.zoomImg(this,'/img/obj/topping/16/3.jpg',200,25,565,320,'',-25,1,0,1);" title="" alt=""/>
@@ -18,7 +19,7 @@
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/16/006.jpg" onclick="$.zoomImg(this,'/img/obj/topping/16/6.jpg',200,25,565,320,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/16/007.jpg" onclick="$.zoomImg(this,'/img/obj/topping/16/7.jpg',200,25,565,320,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/16/008.jpg" onclick="$.zoomImg(this,'/img/obj/topping/16/8.jpg',200,25,565,320,'',-25,1,0,1);" title="" alt=""/>
-
+</div>
 <div class="pb_ismall" style="width:164px;height:119px; padding:7px; font-size:24px; text-align:center; text-shadow:2px 2px 6px #ffffff; color:#000080; background:url(/img/obj/topping/16/001.jpg)" onclick="m_alert(1);" title="">
 <div><img style="position:absolute; height:40px; top:47px; left:59px;" src="/img/yt_icon_rgb.png"></div>
 </div>

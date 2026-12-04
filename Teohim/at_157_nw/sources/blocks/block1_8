@@ -1,5 +1,5 @@
 <h1>Покрытия для металла</h1>
-
+<div class="px5"></div>
 <p class="fwb">Защита от коррозии. Антикоррозионная защита металла<br>Полиуретановые защитные покрытия для металла Элакор-ПУ</p>
 <p>ООО «ТэоХим» разрабатывает и производит материалы для защиты металла от коррозии.</p>
 <div class="px10b"></div>
@@ -10,7 +10,7 @@
 <p class="fright mt5 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th.fmtr1(161).fmtr1(165).fmtr1(169);
+print $th.fmtr1(161).fmtr1(164).fmtr1(167).fmtr1(163).fmtr1(168).fmtr1(165).fmtr1(166).fmtr1(169);
 ?></tbody></table>
 <div class="px5"></div>
 </div>
@@ -106,4 +106,4 @@ print $tblt2;
 
 {*text5_4*}
 
-<div id="dateDoc" style="margin-top:7px">09сен23</div><div class="px0"></div>
+<div id="dateDoc" style="margin-top:7px">29май24</div><div class="px0"></div>

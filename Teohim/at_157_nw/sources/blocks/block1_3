@@ -230,7 +230,8 @@ print $tblt2;
 
 <p>Мы производим именно жидкие материалы, которые наносятся непосредственно на объекте и после отверждения (полимеризации) образуют полимерное покрытие для пола.</p>
 <div class="px10b"></div>
-<div class="px10"></div>
+<div class="px5"></div>
+<div class="dflc">
 <div class="dph1">Наливной полимерный пол
 <div class="px5"></div>
 <img class="pb_ismall" src="/img/nalivnoj_polimernyj_pol_s.jpg" onclick="$.zoomImg(this,'/img/nalivnoj_polimernyj_pol.jpg',200,25,800,600,'Наливной полимерный пол',-25,1,0,1);" title="Полимерные полы" alt="Полимерные полы">
@@ -239,9 +240,10 @@ print $tblt2;
 <div class="px5"></div>
 <img class="pb_ismall" src="/img/jepoksidnyj_polimernyj_pol_s.jpg" onclick="$.zoomImg(this,'/img/jepoksidnyj_polimernyj_pol.jpg',200,25,800,600,'Эпоксидный полимерный пол',-25,1,0,1);" title="Полимерные покрытия" alt="Полимерные покрытия">
 </div>
-<div class="dph1r0">Полиуретановый полимерный пол
+<div class="dph1">Полиуретановый полимерный пол
 <div class="px5"></div>
 <img class="pb_ismall" src="/img/poliuretanovyj_polimernyj_pol_s.jpg" onclick="$.zoomImg(this,'/img/poliuretanovyj_polimernyj_pol.jpg',200,25,600,450,'Полиуретановый полимерный пол',-25,1,0,1);" title="Полимерные полы, полимерные покрытия «Элакор»" alt="Полимерные полы, полимерные покрытия «Элакор»">
+</div>
 </div>
 <div class="px0"></div>
 

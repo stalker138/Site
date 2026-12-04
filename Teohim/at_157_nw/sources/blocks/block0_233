@@ -50,7 +50,7 @@
         </tr>
         <tr>
             <td class="tdl">Подошва Stayer для наливных полов (иглоступы), 25мм</td>
-            <td class="prtd1">1000р.</td>
+            <td class="prtd1">975р.</td>
             <td>шт</td>
             <td>6</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/5_9.jpg',200,20,1200,800,'Подошва Stayer для наливных полов (иглоступы), 25мм',-10)"></td>
@@ -64,21 +64,21 @@
         </tr>
         <tr>
             <td class="tdl">Валик Игольчатый Stayer, 75х400мм</td>
-            <td class="prtd1">1325р.</td>
+            <td class="prtd1">1300р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/stayer75_400.jpg',200,20,990,727,'Валик Игольчатый Stayer, 75х400мм',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Валик  Игольчатый Hardy, 250мм игла 11мм (для полиуретан-цементных покрытий)</td>
-            <td class="prtd1">1525р.</td>
+            <td class="prtd1">1750р.</td>
             <td>шт</td>
             <td></td>
-            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/hardy.jpg',200,20,990,727,'Валик Игольчатый Hardy, 250мм игла 11мм',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Ракля 56 см + держатель</td>
-            <td class="prtd1">4400р.</td>
+            <td class="prtd1">4600р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_3.jpg',200,20,1024,507,'Ракля 56 см + держатель',-10)"></td>
@@ -92,14 +92,14 @@
         </tr>
         <tr>
             <td class="tdl">Вкладыш R1 для ракли 56см (двухсторонний)</td>
-            <td class="prtd1">370р.</td>
+            <td class="prtd1">385р.</td>
             <td>шт</td>
             <td>10</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_45.jpg',200,20,800,800,'Вкладыш R1 для ракли 56 см',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Вкладыш R2 для ракли 56см (двухсторонний)</td>
-            <td class="prtd1">370р.</td>
+            <td class="prtd1">385р.</td>
             <td>шт</td>
             <td>10</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_45.jpg',200,20,800,800,'Вкладыш R2 для ракли 56 см',-10)"></td>
@@ -120,13 +120,13 @@
         </tr>
         <tr>
             <td class="tdl">Медная лента (для антистатических наливных полов), 20м.п./рулон</td>
-            <td class="prtd1">57р.</td>
+            <td class="prtd1">59р.</td>
             <td>м.п.</td>
             <td>30</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_8.jpg',200,20,800,533,'Медная лента (для антистатических наливных полов), 20м.п./рулон',-10)"></td>
         </tr>
         <tr>
-            <td class="tdl">Разбавитель-К</td>
+            <td class="tdl">Разбавитель-К, п/п кан. 10л, 30л</td>
             <td class="prtd1">175р.</td>
             <td>л</td>
             <td></td>
@@ -223,7 +223,7 @@
         </tr>
         <tr>
             <td class="tdl">Чипсы (черно-белый микс)</td>
-            <td class="prtd1">850р.</td>
+            <td class="prtd1">900р.</td>
             <td>кг</td>
             <td></td>
             <td></td>
@@ -270,7 +270,7 @@
         </tr>
         <tr>
             <td class="tdl">Кисть, натур. щетина, 100мм</td>
-            <td class="prtd1">74р.</td>
+            <td class="prtd1">72р.</td>
             <td>шт</td>
             <td>12</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_3.jpg',200,20,600,600,'Кисть, натур. щетина, 100мм',-10)"></td>
@@ -283,8 +283,15 @@
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_4.jpg',200,20,1024,1024,'Валик &quot;Нейлон&quot; Профи, ворс12мм, 48х240мм',-10)"></td>
         </tr>
         <tr>
-            <td class="tdl">Валик "Нейлон" Профи ворс 12мм, 48х250мм (для грунтов, эмалей и лаков, увеличенный ресурс)</td>
-            <td class="prtd1">225р.</td>
+            <td class="tdl">Валик "Нейлон" Профи ворс 12мм, 48х250мм (для грунтов, эмалей и лаков)</td>
+            <td class="prtd1">186р.</td>
+            <td>шт</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Валик "Велюр" ворс 4мм, 48х250мм</td>
+            <td class="prtd1">150р.</td>
             <td>шт</td>
             <td></td>
             <td></td>
@@ -298,7 +305,7 @@
         </tr>
         <tr>
             <td class="tdl">Валик &quot;Нейлон&quot; МИНИ, ворс10мм, 15х110мм</td>
-            <td class="prtd1">54р.</td>
+            <td class="prtd1">53р.</td>
             <td>шт</td>
             <td>20</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_7.jpg',200,20,1000,468,'Валик &quot;Нейлон&quot; МИНИ, ворс10мм, 15х110мм',-10)"></td>
@@ -319,7 +326,7 @@
         </tr>
         <tr>
             <td class="tdl">Ручка для МИНИ валика, бюг.6мм</td>
-            <td class="prtd1">38р.</td>
+            <td class="prtd1">39р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_10.jpeg',200,20,1200,900,'Ручка для МИНИ валика, бюг.6мм',-10)"></td>
@@ -347,7 +354,7 @@
         </tr>
         <tr>
             <td class="tdl">Щетка для пола, искуств.щетина</td>
-            <td class="prtd1">102р.</td>
+            <td class="prtd1">110р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_14.jpg',200,20,1280,800,'Щетка для пола, искуств.щетина',-10)"></td>
@@ -394,7 +401,7 @@
         </tr>
         <tr>
             <td class="tdl">Шпатель нерж. с пластм. ручкой, 200мм</td>
-            <td class="prtd1">76р.</td>
+            <td class="prtd1">52р.</td>
             <td>шт</td>
             <td>12</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/shpatel200.jpg',200,20,1500,1428,'Шпатель фасадный нерж. с пластм. ручкой, 200мм',-10)"></td>
@@ -455,49 +462,49 @@
         </tr>
         <tr>
             <td class="tdl">Сегмент Корунд, зерно 40,60,80,100,120 (пр-во г.Луга)</td>
-            <td class="prtd1">230р.</td>
+            <td class="prtd1">240р.</td>
             <td>шт</td>
             <td>18</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_1.jpg',200,20,800,800,'Сегмент Корунд, зерно 40,60,80,100,120 (пр-во г.Луга)',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Алмазный сегмент треугольный 1000/800 Профи Ниборит</td>
-            <td class="prtd1">3370р.</td>
+            <td class="prtd1">3707р.</td>
             <td>шт</td>
             <td>6</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_3.jpeg',200,20,1522,800,'Алмазный сегмент треугольный 1000/800 Профи Ниборит',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Алмазный сегмент треугольный 800/500 Профи Ниборит</td>
-            <td class="prtd1">2802р.</td>
+            <td class="prtd1">3083р.</td>
             <td>шт</td>
             <td>6</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_4.jpeg',200,20,1513,800,'Алмазный сегмент треугольный 800/500 Профи Ниборит',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Алмазный сегмент Франфурт 1000/800 Ф6 Ниборит</td>
-            <td class="prtd1">3026р.</td>
+            <td class="prtd1">3329р.</td>
             <td>шт</td>
             <td>6</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_5.jpeg',200,20,800,800,'Алмазный сегмент Франфурт 1000/800 Ф6 Ниборит',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Алмазный сегмент Франфурт 800/500 Ф6 Ниборит</td>
-            <td class="prtd1">2621р.</td>
+            <td class="prtd1">2882р.</td>
             <td>шт</td>
             <td>6</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_6.jpeg',200,20,800,800,'Алмазный сегмент Франфурт 800/500 Ф6 Ниборит',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Чашка Алмаз "Дельфин", 125мм</td>
-            <td class="prtd1">2080р.</td>
+            <td class="prtd1">2287р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_8.jpeg',200,20,800,800,'Чашка Алмаз &quot;Дельфин&quot;, 125мм',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Чашка Алмаз "Дельфин", 180мм</td>
-            <td class="prtd1">3536р.</td>
+            <td class="prtd1">3890р.</td>
             <td>шт</td>
             <td></td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_9.jpeg',200,20,800,800,'Чашка Алмаз &quot;Дельфин&quot;, 180мм',-10)"></td>
@@ -530,14 +537,14 @@
         </tr>
         <tr>
             <td class="tdl">Патрон "А" для РПГ-67</td>
-            <td class="prtd1">250р.</td>
+            <td class="prtd1">440р.</td>
             <td>шт</td>
             <td>2</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/8_2.jpeg',200,20,1200,795,'Патрон &quot;А&quot; для РПГ-67',-10)"></td>
         </tr>
         <tr>
             <td class="tdl">Респиратор ЗМ 8112 противопыльный</td>
-            <td class="prtd1">97р.</td>
+            <td class="prtd1">105р.</td>
             <td>шт</td>
             <td>10</td>
             <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/8_3.jpg',200,20,1000,1000,'Респиратор ЗМ 8122 противопыльный',-10)"></td>
@@ -632,4 +639,4 @@
 
 <div class="px10"></div>
 
-<div id="dateDoc">09ноя23</div><div class="px0"></div>
+<div id="dateDoc">24июн24</div><div class="px0"></div>

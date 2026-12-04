@@ -156,13 +156,15 @@
 
 <div class="px10b"></div>
 
-<div class="fleft mr5 tac">
+<div class="dflc">
+<div class="tac">
  <div class="px12"></div>3D полы – фойе клуба<div class="px0"></div>
  <img class="pb_ismall" src="/img/obj/24/i9_s_.jpg" onclick="$.zoomImg(this,'/img/obj/24/i9.jpg',200,25,800,600,'3D полы – фойе клуба',-25,1,0,1);" title="3D полы – фойе клуба" alt="3D полы – фойе клуба"/>
 </div>
-<div class="fleft mr5 tac">
+<div class="tac">
  <div class="px12"></div>Полы 3Д – танцпол<div class="px0"></div>
  <img class="pb_ismall" src="/img/obj/24/i10_s_.jpg" onclick="$.zoomImg(this,'/img/obj/24/i10.jpg',200,25,800,600,'Полы 3Д – танцпол',-25,1,0,1);" title="Полы 3Д – танцпол." alt="Полы 3Д – танцпол."/>
+</div>
 </div>
 <div class="px10"></div>
 

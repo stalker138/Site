@@ -25,11 +25,6 @@
       <td>10 500 руб.</td>
    </tr>
    <tr>
-      <td class="tdl"><span>от 1 бочки</span> (230кг)</td>
-      <td><span>270 руб.</span></td>
-      <td>62 100 руб.</td>
-   </tr>
-   <tr>
       <td class="tdl"><span>от 5 бочек</span> (1150кг)</td>
       <td><span>265 руб.</span></td>
       <td>60 950 руб.</td>
@@ -38,6 +33,11 @@
       <td class="tdl"><span>от 10 бочек</span> (2300кг)</td>
       <td><span>260 руб.</span></td>
       <td>59 800 руб.</td>
+   </tr>
+   <tr>
+      <td class="tdl"><span>от 10 бочек</span> (2300кг)</td>
+      <td><span>255 руб.</span></td>
+      <td>58 650 руб.</td>
    </tr>
 </tbody></table>
 <p class="ml10 mt5 fs11">Цена указана с учетом НДС и тары.</p>
@@ -90,7 +90,7 @@
 Хранить в герметичной упаковке, в сухих помещениях.</p>
 <p class="fwb">Предоставляются все необходимые документы и сертификаты.</p>
 
-<div id="dateDoc">09ноя23</div>
+<div id="dateDoc">10июн24</div>
 
 <div class="pb_hidden">
   <img src="/img/jepoksidnaja-smola_1_1.jpg" alt="">

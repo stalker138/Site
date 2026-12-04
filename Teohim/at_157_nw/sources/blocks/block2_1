@@ -8,7 +8,7 @@
 <div id="idsal" style="float:left" onclick="f_b(11,'<?php print str_replace('%','',$mtr[11][1]); ?>')">Купить грунт по бетону</div>
 <div class="px5"></div>
 {*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –30°С до +25°С.</p>
+{*text4_15*}
 </div>
 <div class="px10n"></div>
 <div class="dmtrr">

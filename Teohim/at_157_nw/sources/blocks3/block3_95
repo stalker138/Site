@@ -9,7 +9,6 @@
 <tr><td><span>Телефон:</span>:</td><td>+7 910 002-12-38</td><td>&nbsp;</td><td>&nbsp;</td></tr>
 <?php } else { ?>
 <tr><td class="tdpred"><span>Руководитель</span>:</td><td><div style="width:200px;">Козлов Руслан Игоревич</div><div>8 (911) 430 61 73</div></td></tr>
-<tr><td><span>Помощник</span>:</td><td><div style="width:200px;">Пантелеев Алексей Валерьевич</div><div>8 (911) 660 17 02</div></td></tr>
 <?php } ?>
 <tr><td><span>E-mail</span>:</td><td><div><span id="dpIDmail"></span></div></td></tr>
 <tr><td><span>Сайт:</span></td><td id="dpIDsite"><a href="https://teohim-ptz.ru/" target="_blank">Полимерные наливные полы Петрозаводск</a></td></tr>

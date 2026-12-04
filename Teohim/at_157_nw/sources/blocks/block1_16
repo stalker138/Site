@@ -7,8 +7,8 @@
 Для Вашего удобства мы сгруппировали «промышленные полы фото» по двум категориям: тип объекта и тип покрытия.</p>
 
 <div class="px5"></div>
-<div id="dsrt">
-<div class="h18">Типы объектов</div>
+<div id="dsrt" style="display:flex; flex-direction: row; flex-wrap:wrap; justify-content:space-evenly;">
+<div class="h18" style="width:100%">Типы объектов</div>
 <div class="px10"></div>
 <div class="dobjl" style="background:url(/img/obj/sklad2.png) top no-repeat"><l1 id="301" onmouseover="f_over('l1')" onmouseout="f_out('l1')"><img id="l1" src="/img/obj/sklad1.png" alt=""/><br>Склады</l1></div>
 <div class="dobjr" style="background:url(/img/obj/garaz2.png) top no-repeat"><l1 id="302" onmouseover="f_over('r1')" onmouseout="f_out('r1')"><img id="r1" src="/img/obj/garaz1.png" alt=""/><br>Гаражи, Автостоянки</l1></div>
@@ -30,14 +30,15 @@
 
 </div>
 
-<div id="dprt">
-<div class="h18">Варианты покрытий</div>
+<div id="dprt" class="dflc">
+<div class="h18" style="width:100%">Варианты покрытий</div>
 <div class="px10"></div>
 <div class="dobjl" style="background:url(/img/obj/naliv2.jpg) top no-repeat"><l1 id="323" onmouseover="f_over('l111')" onmouseout="f_out('l111')"><img id="l111" src="/img/obj/naliv1.jpg" alt=""/><br>Фото наливные полы</l1></div>
 <div class="dobjr" style="background:url(/img/obj/polimer2.jpg) top no-repeat"><l1 id="324" onmouseover="f_over('l112')" onmouseout="f_out('l112')"><img id="l112" src="/img/obj/polimer1.jpg" alt=""/><br>Фото полимерные полы</l1></div>
 <div class="dobjl" style="background:url(/img/obj/propitki2.png) top no-repeat"><l1 id="313" onmouseover="f_over('l12')" onmouseout="f_out('l12')"><img id="l12" src="/img/obj/propitki1.png" alt=""/><br>Пропитки для бетона</l1></div>
 <div class="dobjr" style="background:url(/img/obj/antiskol2.png) top no-repeat"><l1 id="314" onmouseover="f_over('r11')" onmouseout="f_out('r11')"><img id="r11" src="/img/obj/antiskol1.png" alt=""/><br>Антискользящие<br>покрытия</l1></div>
 <div class="dobjl" style="background:url(/img/obj/frezer2.png) top no-repeat"><l1 id="315" onmouseover="f_over('l11')" onmouseout="f_out('l11')"><img id="l11" src="/img/obj/frezer1.png" alt=""/><br>Фрезер насечка с поли-<br>уретановым покрытием</l1></div>
+<div class="dobjr" style="background:url(/img/obj/knp1.png) top no-repeat"><l1 id="344" onmouseover="f_over('r12')" onmouseout="f_out('r12')"><img id="r12" src="/img/obj/knp1.png" alt=""/><br>Наполненные покрытия</l1></div>
 <div class="dobjr" style="background:url(/img/obj/polimer2.png) top no-repeat"><l1 id="316" onmouseover="f_over('r12')" onmouseout="f_out('r12')"><img id="r12" src="/img/obj/polimer1.png" alt=""/><br>Полимерцементные полы</l1></div>
 <div class="dobjl" style="background:url(/img/obj/rametka2.png) top no-repeat"><l1 id="317" onmouseover="f_over('l13')" onmouseout="f_out('l13')"><img id="l13" src="/img/obj/rametka1.png" alt=""/><br>Разметка, Дизайн</l1></div>
 <div class="dobjr" style="background:url(/img/obj/chips2.png) top no-repeat"><l1 id="318" onmouseover="f_over('r13')" onmouseout="f_out('r13')"><img id="r13" src="/img/obj/chips1.png" alt=""/><br>Покрытия с чипсами</l1></div>

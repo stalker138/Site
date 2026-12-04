@@ -1,5 +1,5 @@
 <h1 class="calcH1">Промышленный наливной пол Эпоксидный ЦЕНА</h1>
-<div class="dCalcH1">3.14.</div><div class="px0"></div>
+<div class="dCalcH1">3.14.</div><div class="px5"></div>
 <div class="px7"></div>
 <!--<a class="pdf1" href="/instructions/promyshlennyj-nalivnoj-pol-jepoksidnyj-270522.pdf" title="Промышленный наливной пол Эпоксидны инструкция" target="_blank" rel="nofollow">Инструкция</a>-->
 <?php print(ftech3(71)); ?>

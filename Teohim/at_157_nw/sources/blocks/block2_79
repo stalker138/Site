@@ -42,6 +42,14 @@
 
 <h2>Водоотталкивающая пропитка</h2>
 
+<div class="photoblock">
+<div class="px10"></div>
+<img class="pb_ismall pb_gal_itm" src="/img/elakor-mb4-1_s.jpg" onclick="$.zoomImg(this,'/img/elakor-mb4-1.jpg',200,25,1200,1200,'Элакор-МБ4 Гидрофобизатор для бетона',-25,1,0,1);" title="Элакор-МБ4 Гидрофобизатор для бетона" alt="Элакор-МБ4 Гидрофобизатор для бетона"/>
+<img class="pb_ismall pb_gal_itm" src="/img/elakor-mb4-2_s.jpg" onclick="$.zoomImg(this,'/img/elakor-mb4-2.jpg',200,25,1200,1200,'Элакор-МБ4 Гидрофобизатор для бетона',-25,1,0,1);" title="Элакор-МБ4 Гидрофобизатор для бетона" alt="Элакор-МБ4 Гидрофобизатор для бетона"/>
+<img class="pb_ismall pb_gal_itm" src="/img/elakor-mb4-3_s.jpg" onclick="$.zoomImg(this,'/img/elakor-mb4-3.jpg',200,25,1200,1200,'Элакор-МБ4 Гидрофобизатор для бетона',-25,1,0,1);" title="Элакор-МБ4 Гидрофобизатор для бетона" alt="Элакор-МБ4 Гидрофобизатор для бетона"/>
+<div class="px10"></div>
+</div>
+
 <p><span>Водоотталкивающая пропитка</span> для бетона и других пористых материалов защищает поверхность от впитывания воды, влаги.<br>
 Почему важно, чтобы вода не проникала в поры поверхности?</p>
 <ul>
@@ -101,7 +109,7 @@
 
 <p><l3 id="236">Информационное письмо «Элакор-МБ4» (отказное).</l3></p>
 
-<div id="dateDoc">21сен23</div>
+<div id="dateDoc">07фев24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/gidrofobizator.jpg" alt="">

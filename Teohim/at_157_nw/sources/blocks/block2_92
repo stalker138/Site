@@ -8,7 +8,7 @@
 <div id="idsal" style="float:none" onclick="f_b(165,'<?php print str_replace('%','',$mtr[165][1]); ?>')">Купить Эмаль для Металла, краску по металлу</div>
 <div class="px5"></div>
 <p>Гарантийный срок хранения в таре производителя – 3 мес.</p>
-<p class="mt0">Хранить и транспортировать<br>при температуре от –30°С до +25°С.</p>
+{*text4_15*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">

@@ -10,7 +10,7 @@
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th; for ($i=30; $i<=35; $i++) { print fmtr1($seq_mtr[$i]); }
+print $th; for ($i=30; $i<=36; $i++) { print fmtr1($seq_mtr[$i]); }
 print fmtr1(29);
 ?></tbody></table>
 <!--<table class="tmtr"><tbody>
@@ -21,7 +21,7 @@ print fmtr1(29);
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th; for ($i=60; $i<=64; $i++) { print fmtr1($seq_mtr[$i]); }
+print $th; for ($i=62; $i<=67; $i++) { print fmtr1($seq_mtr[$i]); }
 print fmtr1(65);
 ?></tbody></table>
 <!--<table class="tmtr"><tbody>
@@ -152,10 +152,11 @@ print $tblt2;
 <div class="px10"></div>
 <p class="fwb">Полимерные наливные полы фото: в танцевальном зале клуба, в коридоре больницы, в авто сервисе.</p>
 <div class="px0"></div>
+<div class="dflc">
 <img class="pb_ismall" src="/img/57_jepoksidnye_nalivnye_poly_v_klube_s.jpg" onclick="$.zoomImg(this,'/img/57_jepoksidnye_nalivnye_poly_v_klube.jpg',200,25,800,600,'Эпоксидные наливные полы в танцевальном зале клуба',-25,1,0,1);" title="Эпоксидные наливные полы в танцевальном зале клуба" alt="Эпоксидный наливной пол в танцевальном зале клуба"/>
 <img class="pb_ismall" src="/img/57_polimernye_nalivnye_poly_v_bolnice_s.jpg" onclick="$.zoomImg(this,'/img/57_polimernye_nalivnye_poly_v_bolnice.jpg',200,25,800,600,'Полимерный наливной пол в коридоре больницы',-25,1,0,1);" title="Полимерный наливной пол в коридоре больницы" alt="Полимерные наливные полы в коридоре больницы"/>
-<img class="pb_ismall" src="/img/57_poliuretanovye_nalivnye_poly_v_avto-servise_s.jpg" onclick="$.zoomImg(this,'/img/57_poliuretanovye_nalivnye_poly_v_avto-servise.jpg',200,25,800,600,'Полиуретановые наливные полы в авто сервисе',-25,1,0,1);" title="Полиуретановые наливные полы в авто сервисе" alt="Полиуретановый наливной пол в авто сервисе" style="margin:10px 0 0 0"/>
-
+<img class="pb_ismall" src="/img/57_poliuretanovye_nalivnye_poly_v_avto-servise_s.jpg" onclick="$.zoomImg(this,'/img/57_poliuretanovye_nalivnye_poly_v_avto-servise.jpg',200,25,800,600,'Полиуретановые наливные полы в авто сервисе',-25,1,0,1);" title="Полиуретановые наливные полы в авто сервисе" alt="Полиуретановый наливной пол в авто сервисе"/>
+</div>
 <div class="px10"></div>
 <div class="fleft fwb">Еще <l1 id="323" class="fwb">ФОТО</l1></div>
 <l1 id="15" class="fright fwb">ОТЗЫВЫ</l1>

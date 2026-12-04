@@ -74,6 +74,7 @@
 </tbody></table>
 <div class="px5"></div>
 
+<div class="dflc">
 <div class="fleft mr7 tac">
     <div class="px10"></div>Бетонные полы в цехе<div class="px3"></div>
     <img class="pb_ismall" src="/img/beton_betonnye_poly_v_cehe_s.jpg" onclick="$.zoomImg(this,'/img/beton_betonnye_poly_v_cehe.jpg',200,25,800,600,'Бетонные полы в цехе',-25,1,0,1);" title="Бетонные полы в цехе" alt="Бетонные полы в цехе">
@@ -85,6 +86,7 @@
 <div class="fleft tac">
     <div class="px10"></div>Полимерцементные полы<div class="px3"></div>
     <img class="pb_ismall" src="/img/beton_polimercementnye_poly_s.jpg" onclick="$.zoomImg(this,'/img/beton_polimercementnye_poly.jpg',200,25,800,600,'Полимерцементные полы',-25,1,0,1);" title="Полимерцементные полы" alt="Полимерцементные полы">
+</div>
 </div>
 
 <div class="px5"></div>

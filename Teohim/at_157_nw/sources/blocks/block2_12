@@ -13,7 +13,7 @@
 <div id="idsal" style="float:left" onclick="f_b(41,'<?php print str_replace('%','',$mtr[41][1]); ?>')">Купить эпоксидный грунт</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_4*}
+{*text4_5*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">
@@ -49,7 +49,9 @@
 
 <div id="mtr_body_1" class="active">
 
-<p class="fwb">Грунт-2К/100 – двухкомпонентный эпоксидный грунт – низковязкий, без растворителей.</p>
+<?php print '<a class="pdf1" href="https://teohim.ru/downloads/elakor-ed-2k100.pdf?'.filemtime($pb_root.'downloads/elakor-ed-2k100.pdf').'" title="Эпоксидный грунт без растворителей. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+
+<p class="fwb" style="margin-right:150px; text-align:left">Грунт-2К/100 – двухкомпонентный эпоксидный грунт – низковязкий, без растворителей.</p>
 <p class="fwb fs13 c2">Назначение.</p>
 <ul>
   <li>Грунтование бетонных и других минеральных поверхностей (бетонная и керамическая плитка, асфальтобетон, шифер, кирпич, искусственный и натуральный камень  и т.п.) при устройстве эпоксидных полов и покрытий всех типов: тонкослойных (окрасочных), кварцнаполненных, наливных.</li>
@@ -182,7 +184,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">18сен23</div><div class="px0"></div>
+<div id="dateDoc">06фев24</div><div class="px0"></div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/jepoksidnaja-gruntovka_100.jpg" alt="">

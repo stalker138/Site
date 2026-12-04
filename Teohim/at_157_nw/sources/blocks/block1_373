@@ -4,7 +4,7 @@
 <p><span>Гипермаркет спортивных товаров Декатлон 3 000м<sup>2</sup>, г. Самара, Московское шоссе, д 13.</span></p>
 <p>Год укладки: 2015. Год разрушения: 2016.</p>
 <p><span>Дефекты Топпинга:</span> разрушение по деформационным, усадочным швам, рыхлость, пыление; отслоение, трещинообразование, сколы, выбоины.</p>
-
+<div class="dflc">
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/13/1.jpg" onclick="$.zoomImg(this,'/img/obj/topping/13/1.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/13/2.jpg" onclick="$.zoomImg(this,'/img/obj/topping/13/2.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/13/3.jpg" onclick="$.zoomImg(this,'/img/obj/topping/13/3.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
@@ -17,7 +17,7 @@
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/13/10.jpg" onclick="$.zoomImg(this,'/img/obj/topping/13/10.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/13/11.jpg" onclick="$.zoomImg(this,'/img/obj/topping/13/11.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/13/12.jpg" onclick="$.zoomImg(this,'/img/obj/topping/13/12.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
-
+</div>
 <div class="px10"></div>
 {*text5_3*}
 <div class="px10"></div>

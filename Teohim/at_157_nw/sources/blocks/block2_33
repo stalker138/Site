@@ -11,7 +11,7 @@
 <div id="idsal" style="float:none" onclick="f_b(76,'<?php print str_replace('%','',$mtr[76][1]); ?>')">Купить Анкеровочный состав подливочный</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_4*}
+{*text4_5*}
 </div>
 <div class="px10n"></div>
 <div class="dmtrr">

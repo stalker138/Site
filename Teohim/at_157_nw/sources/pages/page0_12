@@ -3,7 +3,7 @@
   <div id="mtblock">
     <l1 id="1" id="mtlogo"></l1>
     <div id="mtpanel"><table class="mtlink"><tbody><tr>
-      <th onclick="location.href='/price/'" style="border-right:solid 1px #000000;">ЦЕНЫ<br>материалы</th><th onclick="location.href='/polymer/cena/'" style="border-right:solid 1px #000000;">РАСЧЕТ<br>покрытий</th>
+      <th onclick="location.href='/price/'" style="border-right:solid 1px #000000;">ЦЕНЫ<br>материалы</th><th onclick="location.href='/polymer/cena/'" style="border-right:solid 1px #000000;">КАЛЬКУЛЯТОР<br>полов</th>
     </tr></tbody></table></div>
   </div>
   <div id="mlblock">

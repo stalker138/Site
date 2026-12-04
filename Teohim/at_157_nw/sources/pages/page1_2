@@ -20,7 +20,7 @@
 .divPriceD .tmtr .fs12, .divPriceM .tmtr .fs12 { font-size:12px; font-weight:bold; }
 .divPriceD .tmtr td:hover, .divPriceM .tmtr td:hover { color:#f00000; background:#eeeeee; font-weight:bold; }
 
-.pb_ismall { float:left; margin:10px 10px 0 0; width:246px; height:184px; }
+.pb_ismall { float:left; margin:10px 0; width:246px; height:184px; }
 #banner_video_text { margin:10px 0 0 0; } #banner_video { margin:10px 0 0 10px; }
 .divPriceD .tmtr .fbuy, .divPriceD .tmtr .fbuy:hover, .divPriceM .tmtr .fbuy, .divPriceM .tmtr .fbuy:hover { background:url('data:image/gif;base64,R0lGODlhFAAQAIAAAP///6WlpSH5BAEAAAAALAAAAAAUABAAAAIshI+pyxgf2oJPMoqzqiB2E3FJpk3eCXomqZpg2m5sbNWd6OBHOH0yfQPaDAUAOw==') center no-repeat #ffff40; }
 .divPriceD .mtrls .fbuy:hover, .divPriceM .mtrls .fbuy:hover { background-color:#f5530e; }

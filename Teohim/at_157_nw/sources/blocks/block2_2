@@ -12,7 +12,7 @@
 <div id="idsal" style="float:none" onclick="f_b(13,'<?php print str_replace('%','',$mtr[13][1]); ?>')">Купить Полиуретановый грунт двухкомпонентный</div>
 <div class="px5"></div>
 {*text4_2*}
-{*text4_7*}
+{*text4_5*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">

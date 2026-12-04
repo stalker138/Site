@@ -1,7 +1,7 @@
 <h1>Антистатическая пропитка</h1>
 <div class="px10"></div>
 
-<p class="fleft"><strong>Пропитка Антистатическая  </strong> <span>для бетона - Элакор-ЭД</span><br>
+<p class="fleft"><strong>Пропитка Антистатическая</strong> <span>для бетона - Элакор-ЭД</span><br>
 Электропроводящий эпоксидный двухкомпонентный состав.</p>
 <p class="fright"><l1 id="5" class="fwb">все Антистатические полы</l1></p>
 <div class="px0"></div>
@@ -26,6 +26,10 @@
 <tr><td class="tac">8кг</td><td class="tac">2кг</td><td class="tal">= <span>10кг</span></td></tr>
 <tr><td class="tac">16кг</td><td class="tac">4кг</td><td class="tal">= <span>20кг</span></td></tr>
 </tbody></table>
+</div>
+<div style="position:relative;float:right">
+<img class="pb_ismall" src="/img/bottles/ast_prop_s.jpg" style="width:82px;height:82px;" onclick="$.zoomImg(this,'/img/bottles/ast_prop.jpg',200,25,1600,1600,'Пропитка Антистатическая',-25);" title="Пропитка Антистатическая" alt="Пропитка Антистатическая"/>
+<div class="plus01"></div>
 </div>
 <div class="px0"></div>
 {*text5_4*}
@@ -257,7 +261,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">20сен23</div><div class="px0"></div>
+<div id="dateDoc">10апр24</div><div class="px0"></div>
 
 <div class="pb_hidden">
 </div>

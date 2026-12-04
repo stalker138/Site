@@ -9,7 +9,7 @@
 .divh3temp { cursor:pointer; float:left; margin:0; padding:10px 0 10px 25px; width:100%; max-width:745px; height:20px; font-size:15px; font-weight:bold; text-align:left; color:#f5530e; background:#eeeeee; }
 .divh3temp:before { position:absolute; left:5px; top:10px; width:20px; height:20px; font-size:24px; font-weight:100; color:#000000; }
 .divh3temp a { color:#f5530e; }
-.divh3temp span { font-size:11px; }
+.divh3temp span { font-size:11px; } .dph1 { margin:5px 3px; }
 
 .h14lt span { font-size:12px; color:#000000; }
 .tmtr { border:solid 1px #000000; } .tmtr td { text-align:left; border:none; }

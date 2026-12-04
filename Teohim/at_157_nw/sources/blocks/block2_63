@@ -13,7 +13,7 @@
 <p class="fright mt10 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th; for ($i=60; $i<=65; $i++) { print fmtr1($seq_mtr[$i]); }
+print $th; for ($i=60; $i<=65; $i++) { if($seq_mtr[$i]!=50) print fmtr1($seq_mtr[$i]); }
 ?></tbody></table>
 <div class="px5"></div>
 </div>

@@ -8,7 +8,7 @@
 <div id="idsal" style="float:none" onclick="f_b(205,'<?php print str_replace('%','',$mtr[205][1]); ?>')">Купить «Эко - Эмаль-60»</div>
 <div class="px5"></div>
 {*text4_9*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –30°С до +25°С.</p>
+{*text4_15*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">

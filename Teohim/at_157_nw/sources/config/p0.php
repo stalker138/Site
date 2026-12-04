@@ -2073,23 +2073,23 @@
 *end*207
 
 *number*208
-*options*		0000000000
+*options*		1150000000
 *file*			page0_208
-*name*			empty208
-*link*			empty
-*title*			empty
-*keyw*			empty
-*desc*			empty
+*name*			Мягкие носилки бескаркасные
+*link*			/price/myagkie-nosilki/
+*title*			Мягкие носилки бескаркасные - Цена от 1400р – Купить носилки тактические медицинские, эвакуационные носилки-волокуши.
+*keyw*			мягкие носилки бескаркасные, тактические носилки медицинские, эвакуационные носилки волокуши
+*desc*			Эвакуационные бескаркасные носилки – цена Производителя – купить мягкие носилки волокуши тактические.
 *end*208
 
 *number*209
-*options*		0000000000
+*options*		1150000000
 *file*			page0_209
-*name*			empty209
-*link*			empty
-*title*			empty
-*keyw*			empty
-*desc*			empty
+*name*			Антидроновое одеяло
+*link*			/price/antidron-odejalo/
+*title*			Антидроновое одеяло – купить покрывало защита от тепловизора, антитепловизионное одеяло невидимка – цена от 1500р.
+*keyw*			одеяло антидроновое покрывало, защита от тепловизора одеяло невидимка антитепловизионное
+*desc*			От 1500р. Антидроновые одеяла от тепловизора защита - цена, описание, купить у производителя – антитепловизионные покрывала.
 *end*209
 
 *number*210
@@ -2103,7 +2103,7 @@
 *end*210
 
 *number*211
-*options*		1150000000
+*options*		1100000000
 *file*			page0_211
 *name*			Таблица цветов
 *link*			/colors_old/
@@ -2223,7 +2223,7 @@
 *end*222
 
 *number*223
-*options*		1150000000
+*options*		1100000000
 *file*			page0_223
 *name*			НОВАЯ Landing
 *link*			/elakorpol/
@@ -2233,7 +2233,7 @@
 *end*223
 
 *number*224
-*options*		1150000000
+*options*		1100000000
 *file*			page0_224
 *name*			Материалы - ЦЕНЫ (новый прайс)
 *link*			/price-list/
@@ -2501,5 +2501,715 @@
 *keyw*			элакор цвет, элакор таблица цветов
 *desc*			Таблица цветов материалов Элакор, производства ООО «ТэоХим» - цвета Элакор
 *end*250
+
+*number*251
+*options*		0000000000
+*file*			page0_251
+*name*			empty251
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*251
+
+*number*252
+*options*		0000000000
+*file*			page0_252
+*name*			empty252
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*252
+
+*number*253
+*options*		0000000000
+*file*			page0_253
+*name*			empty253
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*253
+
+*number*254
+*options*		0000000000
+*file*			page0_254
+*name*			empty254
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*254
+
+*number*255
+*options*		0000000000
+*file*			page0_255
+*name*			empty255
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*255
+
+*number*256
+*options*		0000000000
+*file*			page0_256
+*name*			empty256
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*256
+
+*number*257
+*options*		0000000000
+*file*			page0_257
+*name*			empty257
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*257
+
+*number*258
+*options*		0000000000
+*file*			page0_258
+*name*			empty258
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*258
+
+*number*259
+*options*		0000000000
+*file*			page0_259
+*name*			empty259
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*259
+
+*number*260
+*options*		0000000000
+*file*			page0_260
+*name*			empty260
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*260
+
+*number*261
+*options*		0000000000
+*file*			page0_261
+*name*			empty261
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*261
+
+*number*262
+*options*		0000000000
+*file*			page0_262
+*name*			empty262
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*262
+
+*number*263
+*options*		0000000000
+*file*			page0_263
+*name*			empty263
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*263
+
+*number*264
+*options*		0000000000
+*file*			page0_264
+*name*			empty264
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*264
+
+*number*265
+*options*		0000000000
+*file*			page0_265
+*name*			empty265
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*265
+
+*number*266
+*options*		0000000000
+*file*			page0_266
+*name*			empty266
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*266
+
+*number*267
+*options*		0000000000
+*file*			page0_267
+*name*			empty267
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*267
+
+*number*268
+*options*		0000000000
+*file*			page0_268
+*name*			empty268
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*268
+
+*number*269
+*options*		0000000000
+*file*			page0_269
+*name*			empty269
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*269
+
+*number*270
+*options*		0000000000
+*file*			page0_270
+*name*			empty270
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*270
+
+*number*271
+*options*		0000000000
+*file*			page0_271
+*name*			empty271
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*271
+
+*number*272
+*options*		0000000000
+*file*			page0_272
+*name*			empty272
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*272
+
+*number*273
+*options*		0000000000
+*file*			page0_273
+*name*			empty273
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*273
+
+*number*274
+*options*		0000000000
+*file*			page0_274
+*name*			empty274
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*274
+
+*number*275
+*options*		0000000000
+*file*			page0_275
+*name*			empty275
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*275
+
+*number*276
+*options*		0000000000
+*file*			page0_276
+*name*			empty276
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*276
+
+*number*277
+*options*		0000000000
+*file*			page0_277
+*name*			empty277
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*277
+
+*number*278
+*options*		0000000000
+*file*			page0_278
+*name*			empty278
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*278
+
+*number*279
+*options*		0000000000
+*file*			page0_279
+*name*			empty279
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*279
+
+*number*280
+*options*		0000000000
+*file*			page0_280
+*name*			empty280
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*280
+
+*number*281
+*options*		0000000000
+*file*			page0_281
+*name*			empty281
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*281
+
+*number*282
+*options*		0000000000
+*file*			page0_282
+*name*			empty282
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*282
+
+*number*283
+*options*		0000000000
+*file*			page0_283
+*name*			empty283
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*283
+
+*number*284
+*options*		0000000000
+*file*			page0_284
+*name*			empty284
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*284
+
+*number*285
+*options*		0000000000
+*file*			page0_285
+*name*			empty285
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*285
+
+*number*286
+*options*		0000000000
+*file*			page0_286
+*name*			empty286
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*286
+
+*number*287
+*options*		0000000000
+*file*			page0_287
+*name*			empty287
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*287
+
+*number*288
+*options*		0000000000
+*file*			page0_288
+*name*			empty288
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*288
+
+*number*289
+*options*		0000000000
+*file*			page0_289
+*name*			empty289
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*289
+
+*number*290
+*options*		0000000000
+*file*			page0_290
+*name*			empty290
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*290
+
+*number*291
+*options*		0000000000
+*file*			page0_291
+*name*			empty291
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*291
+
+*number*292
+*options*		0000000000
+*file*			page0_292
+*name*			empty292
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*292
+
+*number*293
+*options*		0000000000
+*file*			page0_293
+*name*			empty293
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*293
+
+*number*294
+*options*		0000000000
+*file*			page0_294
+*name*			empty294
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*294
+
+*number*295
+*options*		0000000000
+*file*			page0_295
+*name*			empty295
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*295
+
+*number*296
+*options*		0000000000
+*file*			page0_296
+*name*			empty296
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*296
+
+*number*297
+*options*		0000000000
+*file*			page0_297
+*name*			empty297
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*297
+
+*number*298
+*options*		0000000000
+*file*			page0_298
+*name*			empty298
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*298
+
+*number*299
+*options*		0000000000
+*file*			page0_299
+*name*			empty299
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*299
+
+*number*300
+*options*		0000000000
+*file*			page0_300
+*name*			empty300
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*300
+
+*number*301
+*options*		1100000000
+*file*			page0_301
+*name*			QR 1-2
+*link*			/qr/1-2/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*301
+
+*number*302
+*options*		1100000000
+*file*			page0_302
+*name*			QR 1-3
+*link*			/qr/1-3/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*302
+
+*number*303
+*options*		1100000000
+*file*			page0_303
+*name*			QR 1-4
+*link*			/qr/1-4/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*303
+
+*number*304
+*options*		1100000000
+*file*			page0_304
+*name*			QR 2-2
+*link*			/qr/2-2/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*304
+
+*number*305
+*options*		1100000000
+*file*			page0_305
+*name*			QR 2-3
+*link*			/qr/2-3/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*305
+
+*number*306
+*options*		1100000000
+*file*			page0_306
+*name*			QR 2-4
+*link*			/qr/2-4/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*306
+
+*number*307
+*options*		1100000000
+*file*			page0_307
+*name*			QR 2-5
+*link*			/qr/2-5/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*307
+
+*number*308
+*options*		1100000000
+*file*			page0_308
+*name*			QR 2-6
+*link*			/qr/2-6/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*308
+
+*number*309
+*options*		1100000000
+*file*			page0_309
+*name*			QR 3-4
+*link*			/qr/3-4/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*309
+
+*number*310
+*options*		1100000000
+*file*			page0_310
+*name*			QR 3-5
+*link*			/qr/3-5/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*310
+
+*number*311
+*options*		0000000000
+*file*			page0_311
+*name*			empty311
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*311
+
+*number*312
+*options*		1100000000
+*file*			page0_312
+*name*			QR 3-7
+*link*			/qr/3-7/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*312
+
+*number*313
+*options*		0000000000
+*file*			page0_313
+*name*			empty313
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*313
+
+*number*314
+*options*		1100000000
+*file*			page0_314
+*name*			QR 4-2
+*link*			/qr/4-2/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*314
+
+*number*315
+*options*		1100000000
+*file*			page0_315
+*name*			QR 4-3
+*link*			/qr/4-3/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*315
+
+*number*316
+*options*		1100000000
+*file*			page0_316
+*name*			QR 4-4
+*link*			/qr/4-4/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*316
+
+*number*317
+*options*		1100000000
+*file*			page0_317
+*name*			QR 4-5
+*link*			/qr/4-5/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*317
+
+*number*318
+*options*		0000000000
+*file*			page0_318
+*name*			empty318
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*318
+
+*number*319
+*options*		1100000000
+*file*			page0_319
+*name*			QR 5-5
+*link*			/qr/5-5/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*319
+
+*number*320
+*options*		0000000000
+*file*			page0_320
+*name*			empty320
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*320
+
+*number*321
+*options*		1100000000
+*file*			page0_321
+*name*			QR 6
+*link*			/qr/6/
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*321
 
 [END LIST]

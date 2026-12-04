@@ -27,18 +27,18 @@
    </tr>
    <tr>
       <td class="tdl"><span>от 1 бочки</span> (180кг)</td>
-      <td><span>315 руб.</span></td>
-      <td>56&nbsp;700 руб.</td>
+      <td><span>300 руб.</span></td>
+      <td>54&nbsp;000 руб.</td>
    </tr>
    <tr>
       <td class="tdl"><span>от 5 бочек</span> (900кг)</td>
-      <td><span>310 руб.</span></td>
-      <td>55&nbsp;800 руб.</td>
+      <td><span>295 руб.</span></td>
+      <td>53&nbsp;100 руб.</td>
    </tr>
    <tr>
       <td class="tdl"><span>от 10 бочек</span> (1800кг)</td>
-      <td><span>305 руб.</span></td>
-      <td>54&nbsp;900 руб.</td>
+      <td><span>290 руб.</span></td>
+      <td>52&nbsp;200 руб.</td>
    </tr>
 </tbody></table>
 <p class="ml10 mt5 fs11">Цена указана с учетом НДС и тары.</p>
@@ -53,7 +53,7 @@
 <p class="fwb">Внешний вид тары, номера партий (Lot №).</p>
 <div class="px10"></div>
 
-<img class="pb_ismall" src="/img/razbavitelepoksidnoi-smoly-xy-748.jpg" onclick="$.zoomImg(this,'/img/razbavitelepoksidnoi-smoly-xy-748.jpg',200,25,449,599,'Разбавитель для эпоксидной смолы XY-748, Тара',-25,1,0,1);" title="Разбавитель для эпоксидной смолы XY-748, Тара" alt="Разбавитель для эпоксидной смолы XY-748, Тара" />
+<img class="pb_ismall" src="/img/razbavitelepoksidnoi-smoly-xy-748.jpg" onclick="$.zoomImg(this,'/img/razbavitelepoksidnoi-smoly-xy-748.jpg',200,25,449,599,'Разбавитель для эпоксидной смолы XY-748 Тара',-25,1,0,1);" title="Разбавитель для эпоксидной смолы XY-748, Тара" alt="Разбавитель для эпоксидной смолы XY-748, Тара" />
 <img class="pb_ismall" src="/img/razbavitelepoksidnoi-smoly2-xy-748.jpg" onclick="$.zoomImg(this,'/img/razbavitelepoksidnoi-smoly2-xy-748.jpg',200,25,453,604,'Разбавитель для эпоксидной смолы XY-748 Тара',-25,1,0,1);" title=Разбавитель для эпоксидной смолы XY-748, Тара" alt="Разбавитель для эпоксидной смолы XY-748, Тара" />
 <img class="pb_ismall" src="/img/razbavitelepoksidnoi-smoly3-xy-748.jpg" onclick="$.zoomImg(this,'/img/razbavitelepoksidnoi-smoly3-xy-748.jpg',200,25,451,601,'Тара для разбавителя эпоксидной смолы XY-748',-25,1,0,1);" title="Тара для разбавителя эпоксидной смолы XY-748" alt="Тара для разбавителя эпоксидной смолы XY-748" style="margin:0;" />
 <div class="px10b"></div>
@@ -87,7 +87,7 @@
 <p>Транспортировка, хранение, утилизация – по установленным законодательством РФ нормативам.</p>
 <p class="fwb">При поставке предоставляются все необходимые документы и сертификаты.</p>
 <div class="px5"></div>
-<div id="dateDoc">09ноя23</div>
+<div id="dateDoc">02апр24</div>
 
 <div class="pb_hidden">
   <img src="/img/razbavitelepoksidnoi-smoly-xy-748.jpg" alt="">

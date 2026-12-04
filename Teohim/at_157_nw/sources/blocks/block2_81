@@ -1,9 +1,14 @@
 <h1>Химическая добавка для бетона</h1>
 <div class="px5"></div>
 
+<div class="fleft" style="max-width:590px">
 <p><strong>Химические добавки для бетона</strong> <span>«Эластобетон-А»</span> - комплексные модифицирующие добавки для производства высокопрочного бетона. Увеличение прочности относительно бездобавочного бетона составляет 75-110%. Кроме увеличения прочности, химические добавки в бетон обеспечивают: значительное увеличение ударной прочности, водонепроницаемости и морозостойкости; уменьшение сроков набора прочности (ввод в эксплуатацию на 8-10 день).</p>
-<div class="dm-14"></div>
+</div>
+<div class="fright">
+<div class="px5"></div>
+<?php print '<a class="tpdf" href="/instructions/elastobeton-a2.pdf?'.filemtime($pb_root.'instructions/elastobeton-a2.pdf').'" target="_blank" title="Добавка для бетона «Эластобетон-А2» ТЕХНОЛОГИЯ" style="font-family:arial;font-weight:bold;font-size:12px;letter-spacing:0.5px;">Инструкция</a>'; ?>
 <p class="fwb fs13 tar">Все <l1 id="152">добавки для бетона</l1></p>
+</div>
 <div class="px10b"></div>
 <div class="px10"></div>
 

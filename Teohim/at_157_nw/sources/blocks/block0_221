@@ -73,7 +73,7 @@ for ($j=25; $j<=29; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=30; $j<=35; $j++) {
+for ($j=30; $j<=36; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 } ?></tbody></table>
@@ -87,7 +87,7 @@ for ($j=30; $j<=35; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=36; $j<=40; $j++) {
+for ($j=37; $j<=42; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 } ?></tbody></table>
@@ -101,7 +101,7 @@ for ($j=36; $j<=40; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=41; $j<=47; $j++) {
+for ($j=43; $j<=49; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 } ?></tbody></table>
@@ -115,7 +115,7 @@ for ($j=41; $j<=47; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=48; $j<=52; $j++) {
+for ($j=50; $j<=54; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 } ?></tbody></table>
@@ -132,7 +132,7 @@ for ($j=48; $j<=52; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=53; $j<=56; $j++) {
+for ($j=55; $j<=58; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($i!=50 && $a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -146,7 +146,7 @@ for ($j=53; $j<=56; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=57; $j<=59; $j++) {
+for ($j=59; $j<=61; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($i!=50 && $a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -160,7 +160,7 @@ for ($j=57; $j<=59; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=60; $j<=65; $j++) {
+for ($j=62; $j<=67; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($i!=50 && $a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -174,7 +174,7 @@ for ($j=60; $j<=65; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=66; $j<=68; $j++) {
+for ($j=68; $j<=70; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($i!=50 && $a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -183,12 +183,12 @@ for ($j=66; $j<=68; $j++) {
 </div>
 <div class="px0b"></div>
 <div class="div_mc" style="height:25px">
-<h3 class="divh4"><span style="font-weight:bold">2.7.</span> Компаунды, Составы для заливки.</h3><div class="px0"></div>
+<h3 class="divh4"><span style="font-weight:bold">2.7.</span> Компаунды, Составы для заливки и инъектирования.</h3><div class="px0"></div>
 <p class="divh4span fright tar">&nbsp;</p>
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=69; $j<=71; $j++) {
+for ($j=71; $j<=74; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($i!=50 && $a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -204,7 +204,7 @@ for ($j=69; $j<=71; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=76; $j<=82; $j++) {
+for ($j=77; $j<=83; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -214,11 +214,11 @@ for ($j=76; $j<=82; $j++) {
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3">4. Материалы стойкие к ультрафиолету <span class="dh3span">(полиуретановые, Элакор-ПУ «Люкс»)</span></h3><div class="px0"></div>
+<h3 class="divh3">4. Покрытия стойкие к ультрафиолету <span class="dh3span">(полиуретановые, Элакор-ПУ «Люкс»)</span></h3><div class="px0"></div>
 <p class="divh3span fright tar">&nbsp;</p>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=83; $j<=95; $j++) {
+for ($j=84; $j<=97; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -233,7 +233,7 @@ for ($j=83; $j<=95; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=96; $j<=103; $j++) {
+for ($j=98; $j<=105; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i]; $fsz9 = ($i==163) ? ' style="font-size:12px"' : '';
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span'.$fsz9.'>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -243,12 +243,12 @@ for ($j=96; $j<=103; $j++) {
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3">6. Материалы для Дерева, Паркета <span class="dh3span">(Элакор-ПУ)</span></h3><div class="px0"></div>
+<h3 class="divh3">6. Покрытия для Дерева, Паркета <span class="dh3span">(Элакор-ПУ)</span></h3><div class="px0"></div>
 <p class="divh3span fright tar">&nbsp;</p>
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=104; $j<=108; $j++) {
+for ($j=106; $j<=110; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -262,7 +262,7 @@ for ($j=104; $j<=108; $j++) {
 <p class="divh3span fright tar">&nbsp;</p>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=109; $j<=112; $j++) {
+for ($j=111; $j<=114; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -277,7 +277,7 @@ for ($j=109; $j<=112; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=113; $j<=117; $j++) {
+for ($j=115; $j<=119; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).($i==227?' &nbsp;литры':'').'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }
@@ -292,7 +292,7 @@ for ($j=113; $j<=117; $j++) {
 <div class="px0"></div>
 <table class="tmtr"><tbody>
 <?php print $th;
-for ($j=118; $j<=121; $j++) {
+for ($j=120; $j<=123; $j++) {
     $i=$seq_mtr[$j]; $a=$mtr[$i];
     if ($a!=false) print '<tr><td class="tmdl">'.$a[0].' '.$a[1].(($a[2]==' ')?'':(' <span>'.$a[2].'</span>')).'</td><td style="background-color:#49ff79"><input class="inpZ" id="idInp'.$i.'" type="text" maxlength="7" value="0" onchange="f_z_ch('.$i.')" /></td><td id="idtdK'.$i.'">0</td><td id="idtdC'.$i.'">0</td><td id="idtdS'.$i.'">0</td></tr>';
 }

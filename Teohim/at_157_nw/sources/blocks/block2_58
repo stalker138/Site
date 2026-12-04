@@ -22,7 +22,7 @@
 <div id="idsal" class="tal" style="float:none;" onclick="f_b(58,'<?php print str_replace('%','',$mtr[58][1]); ?>')">Купить Промышленный Эпоксидный наливной пол</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_4*}
+{*text4_5*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">
@@ -166,11 +166,11 @@
  <td>ГОСТ 31939-2012</td>
 </tr><tr>
  <td class="tdl">Плотность готовой смеси (А+Б), кг/л</td>
- <td>1,63±0,02</td>
+ <td>1,65±0,02</td>
  <td></td>
 </tr><tr>
  <td class="tdl">Расход (А+Б) при толщине слоя 1мм, кг</td>
- <td>1,63</td>
+ <td>1,65</td>
  <td></td>
 </tr><tr>
  <td class="tdl">Жизнеспособность готовой смеси на поверхности бетона при температуре (20±2)°С мин</td>
@@ -188,17 +188,17 @@
 <tr><th>Наименование показателя</th><th>Значение</th><th style="width:180px;">Метод испытаний</th></tr>
 <tr>
  <td class="tdl">Максимальное напряжение при сжатии, МПа<br>«Прочность при сжатии»</td>
- <td>80</td>
+ <td>82</td>
  <td>ГОСТ 4651-2014,<br>ISO 604:2002</td>
 </tr>
 <tr>
  <td class="tdl">Максимальное изгибающее напряжение, МПа<br>«Прочность при изгибе»</td>
- <td>41</td>
+ <td>39</td>
  <td>ГОСТ 4648-2014,<br>ISO 178:2010</td>
 </tr>
 <tr>
  <td class="tdl">Прочность при разрыве, МПа</td>
- <td>22</td>
+ <td>21</td>
  <td>ГОСТ 14236-81</td>
 </tr>
 <tr>
@@ -217,16 +217,6 @@
  <td>ГОСТ 6806</td>
 </tr>
 <tr>
- <td class="tdl">Твердость по Бухгольцу, ед., не менее</td>
- <td>90</td>
- <td>ГОСТ 22233, ISO 2815</td>
-</tr>
-<tr>
- <td class="tdl">Твердость по ТМЛ А, ед.</td>
- <td>0,45</td>
- <td>ГОСТ 5233</td>
-</tr>
-<tr>
  <td class="tdl">Твердость, Шор D, 28дн, ед.</td>
  <td>83-87</td>
  <td>ГОСТ 24621-91, ISO 868-85</td>
@@ -238,7 +228,7 @@
 </tr>
 <tr class="fwb">
  <td class="tdl">Истираемость отвержденной пленки по Таберу, абразив SC-10,<br>масса грузов 1,0кг, 28дн, мг</td>
- <td>29</td>
+ <td>31</td>
  <td></td>
 </tr>
 <tr>
@@ -296,7 +286,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">18сен23</div>
+<div id="dateDoc">29май24</div>
 
 <div class="pb_hidden">
  <img src="/img/labels/epoksidnyj-nalivnoj-pol.jpg" alt="">

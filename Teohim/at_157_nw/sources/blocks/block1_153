@@ -83,14 +83,19 @@
 </ul>
 <div class="px10"></div>
 
-<div class="dph1">Полимерцементные бетонные полы<br>
+<div class="dflc">
+<div class="dph1">Полимерцементные бетонные полы
+<div class="px5"></div>
 <img class="pb_ismall" src="/img/polimercementnoe_pokrytie_pola_s.jpg" onclick="$.zoomImg(this,'/img/polimercementnoe_pokrytie_pola.jpg',200,25,800,600,'Полимерцементные бетонные полы',-25,1,0,1);" title="Полимерцементные бетонные полы" alt="Полимерцементные бетонные полы"/>
 </div>
-<div class="dph1">Полимерцементные полы технология<br>
+<div class="dph1">Полимерцементные полы технология
+<div class="px5"></div>
 <img class="pb_ismall" src="/img/polimercementnye_poly_tehnologija_s.jpg" onclick="$.zoomImg(this,'/img/polimercementnye_poly_tehnologija.jpg',200,25,800,600,'Полимерцементные полы технология',-25,1,0,1);" title="Полимерцементные полы технология" alt="Полимерцементные полы технология"/>
 </div>
-<div class="dph1r0">Полимерцементные полы<br>
+<div class="dph1r0">Полимерцементные полы
+<div class="px5"></div>
 <img class="pb_ismall" src="/img/polimercementnye_poly__s.jpg" onclick="$.zoomImg(this,'/img/polimercementnye_poly_.jpg',200,25,800,600,'Полимерцементные полы',-25,1,0,1);" title="Полимерцементные полы" alt="Полимерцементные полы"/>
+</div>
 </div>
 
 <div class="px10"></div>

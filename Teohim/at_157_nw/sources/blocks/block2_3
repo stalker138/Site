@@ -19,7 +19,7 @@
 <div id="idsal" style="float:left" onclick="f_b(17,'<?php print str_replace('%','',$mtr[17][1]); ?>')">Купить полиуретановую краску</div>
 <div class="px5"></div>
 {*text4_9*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –30°С до +25°С.</p>
+{*text4_15*}
 </div>
 <div class="dmtrr">
 <div class="px5"></div>

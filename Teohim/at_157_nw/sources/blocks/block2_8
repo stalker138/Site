@@ -8,7 +8,7 @@
 <div id="idsal" style="float:left" onclick="f_b(33,'<?php print str_replace('%','',$mtr[33][1]); ?>')">Купить полиуретановую шпаклевку для бетона</div>
 <div class="px7"></div>
 {*text4_2*}
-{*text4_4*}
+{*text4_5*}
 <div class="px0"></div>
 </div>
 <div class="px0n"></div>

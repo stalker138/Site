@@ -23,8 +23,10 @@
 Промышленные полы для производственных цехов и складов с высокой интенсивностью нагрузок.</p>
 <div class="px5"></div>
 
-<img class="pb_ismall" style="width:370px;margin-right:15px;" src="/img/polirovanny-beton_1_s.jpg" onclick="$.zoomImg(this,'/img/polirovanny-beton_1.jpg',200,25,800,600,'Полированный бетон 1',-25,1,0,1);" title="Полированный бетон" alt="Полированный бетон">
+<div class="dflc">
+<img class="pb_ismall" style="width:370px;margin-right:0;" src="/img/polirovanny-beton_1_s.jpg" onclick="$.zoomImg(this,'/img/polirovanny-beton_1.jpg',200,25,800,600,'Полированный бетон 1',-25,1,0,1);" title="Полированный бетон" alt="Полированный бетон">
 <img class="pb_ismall" style="width:370px;margin-right:0;" src="/img/polirovanny-beton_2_s.jpg" onclick="$.zoomImg(this,'/img/polirovanny-beton_2.jpg',200,25,800,600,'Полированный бетон 2',-25,1,0,1);" title="Полированный бетон" alt="Полированный бетон">
+</div>
 <div class="px5"></div>
 
 <h2>Декоративный полированный пол – терраццо</h2>
@@ -34,9 +36,11 @@
 Сочетание цветной основы и различных наполнителей дает практически неограниченные возможности.</p>
 <div class="px5"></div>
 
+<div class="dflc">
 <img class="pb_ismall" src="/img/polirovanny-beton_3_s.jpg" onclick="$.zoomImg(this,'/img/polirovanny-beton_3.jpg',200,25,600,680,'Полированный бетон 3',-25,1,0,1);" title="Полированный бетон" alt="Полированный бетон">
 <img class="pb_ismall" src="/img/polirovanny-beton_4_s.jpg" onclick="$.zoomImg(this,'/img/polirovanny-beton_4.jpg',200,25,600,680,'Полированный бетон 4',-25,1,0,1);" title="Полированный бетон" alt="Полированный бетон">
 <img class="pb_ismall" style="margin-right:0;" src="/img/polirovanny-beton_5_s.jpg" onclick="$.zoomImg(this,'/img/polirovanny-beton_5.jpg',200,25,600,680,'Полированный бетон 5',-25,1,0,1);" title="Полированный бетон" alt="Полированный бетон">
+</div>
 <div class="px5"></div>
 
 <p><span>Важно: полированный бетонный пол, выполненный по технологиям ООО «ТэоХим» имеет высокую прочность по всему объему бетона.</span> Другие распространенные технологии подразумевают применение упрочняющих пропиток (чаще всего литиевые пропитки), за счет которых повышенную прочность имеет только тонкий верхний слой пола.</p>

@@ -8,7 +8,7 @@
 <div class="px5"></div>
 
 <p>Фото наливных полов для складов различного назначения.</p>
-
+<div class="dflc">
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/sklady/photo_001_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/sklady/photo_001.jpg',200,25,800,600,'Синие глянцевые полимерные наливные полы для склада',-25,1,0,1);" title="Синие глянцевые полимерные наливные полы для склада" alt="Синие глянцевые полимерные наливные полы для склада"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/sklady/photo_002_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/sklady/photo_002.jpg',200,25,800,600,'Серый полуматовый наливной пол для склада',-25,1,0,1);" title="Серый полуматовый наливной пол для склада" alt="Серый полуматовый наливной пол склад"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/sklady/photo_003_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/sklady/photo_003.jpg',200,25,800,600,'Фото наливные полы для склада пищевой продукции',-25,1,0,1);" title="Фото наливные полы для склада пищевой продукции" alt="Фото наливные полы для склада пищевой продукции"/>
@@ -17,6 +17,7 @@
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/sklady/photo_006_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/sklady/photo_006.jpg',200,25,800,600,'Полиуретановые наливные полы для склада готовой продукции',-25,1,0,1);" title="Полиуретановые наливные полы для склада готовой продукции" alt="Полиуретановые наливные полы для склада готовой продукции"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/sklady/photo_007_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/sklady/photo_007.jpg',200,25,800,600,'Полимерные наливные полы склада хранения электрокабельной продукции',-25,1,0,1);" title="Полимерные наливные полы склада хранения электрокабельной продукции" alt="Полимерные наливные полы склада хранения электрокабельной продукции"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/sklady/photo_008_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/sklady/photo_008.jpg',200,25,800,600,'Эпоксидный наливной пол на складе фото',-25,1,0,1);" title="Эпоксидный наливной пол на складе фото" alt="Эпоксидный наливной пол на складе фото"/>
+</div>
 <div class="px10"></div>
 
 <div class="dtmp1">Шероховатые антискользящие полы для склада<br><img src="/img/kvarz2.jpg" title="Шероховатые антискользящие полы для склада" alt="Шероховатые антискользящие полы для склада" /></div>

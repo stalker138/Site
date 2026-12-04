@@ -11,7 +11,7 @@
 <div id="idsal" style="float:none" onclick="f_b(105,'<?php print str_replace('%','',$mtr[105][1]); ?>')">Купить Силер</div>
 <div class="px5"></div>
 {*text4_2*}
-<p class="mt5">Хранить и транспортировать<br>при температуре от –40°С до +25°С.</p>
+{*text4_15*}
 </div>
 <div class="px10n"></div>
 <div class="dmtrr">
@@ -95,7 +95,7 @@
 </div>
 
 <div id="mtr_body_3">
-<p class="fwb fs13 c2">Технические  характеристики Силера для бетона Элакор-ПУ.</p>
+<p class="fwb fs13 c2">Технические  характеристики Силера - кюринга для бетона Элакор-ПУ.</p>
 
 <table class="tsrt">
 <tbody>
@@ -146,7 +146,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">25окт23</div>
+<div id="dateDoc">07фев24</div>
 
 <div class="pb_hidden">
  <img src="/img/bottles/sealer.jpg" alt="">

@@ -43,7 +43,7 @@ var pivrc = [2.0, 1.5, 1.2, 1.0, 0.9, 3.0], pivrs = JSON.parse(JSON.stringify(pi
 var mtr=[], pkr=[], v_pageCalc, v_tmp_interval=null, v_tmp_interval2=null;
 var f_NP = 0; /* Флаг для явно указанного pirsk - для наливных полов Полиуретановых и Эпоксидных 51, 52, 53, 54, 65, 66 */
 <?php
-$apkr=array(10,11,13,87,17,23,25,31,33,35,37,39,40,51,52,53,54,55,63,65,71,73,81,83,85,89,93,95,69,70,64,66,67,68);
+$apkr=array(10,11,13,87,17,23,25,31,33,35,37,39,43,40,51,52,53,54,55,63,65,71,73,81,83,85,89,93,95,69,70,64,66,67,68);
 $amtr=array(11,15,17,19,23,26,27,29,33,35,40,41,42,49,51,52,53,57,58,61,65,71,79,83,121,135,139,143,145,221,227,325,329,339,341,347);
 $cnt=count($apkr);
 for($i=0; $i<$cnt; $i++) {
@@ -192,7 +192,7 @@ function f_i_t() {
         pi_kgr = get_kol(gr, pi_rgr*pi_so);
     }
     if (fs) {                            /* Финишный слой */
-        pi_rfs = (typeof(pirfs)=='function')? ((v_page==2231||v_page==2232||v_page==2237) ? pirfs(pi_se, pi_np) : pirfs(pi_se, pi_sh)) : pirfs[pi_mb];
+        pi_rfs = (typeof(pirfs)=='function')? ((v_page==2231||v_page==2232||v_page==2230||v_page==2237) ? pirfs(pi_se, pi_np) : pirfs(pi_se, pi_sh)) : pirfs[pi_mb];
         if (pi_se) {
             var vmrc = pivfs(pi_se);     /* Доп. работы и материалы */
             pi_vrc += vmrc[0];
@@ -299,6 +299,12 @@ function f_i_t() {
         pi_cgk = parseInt(mtr[gk][ip],10);;   /* Цена разбавителя */
         pi_kgk = get_kol(gk, pi_rgk*pi_so);
         if (v_page!=1023 && v_page!=5002) fill_results('gk', [pi_rgk, pi_cgk, pi_kgk], pi_so);
+    }
+    if (v_page==2230) {
+        pi_rsk = pirnk14[pi_np];            /* Расход кварца */
+        pi_csk = parseInt(mtr[339][ip],10); /* Цена кварца */
+        pi_ksk = get_kol(339, pi_rsk*pi_so);
+        fill_results('sk', [pi_rsk, pi_csk, pi_ksk], pi_so);
     }
     if (v_page==2231 || v_page==2232) {
         pi_rsk = pirnk14[pi_np];            /* Расход кварца */

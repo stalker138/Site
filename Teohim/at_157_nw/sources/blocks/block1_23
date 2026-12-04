@@ -49,7 +49,7 @@
 <div class="div_mc">
 <h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 2. ОКРАСОЧНЫЕ полимерные покрытия.</h3>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
-<?php print $tbl1.fcvr3(31).fcvr3(33).fcvr3(35).fcvr3(85).fcvr3(83).fcvr3(81).$tbl2; ?>
+<?php print $tbl1.fcvr3(31).fcvr3(33).fcvr3(35).fcvr3(85).fcvr3(89).fcvr3(83).fcvr3(81).$tbl2; ?>
 </div>
 <div class="px0b"></div>
 
@@ -58,7 +58,7 @@
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
 <p class="fwb fi c3 ls1">Полиуретановые наливные полы</p>
 <div class="px5"></div>
-<?php print $tbl1.fcvr3(53).fcvr3(54).fcvr3(73).fcvr3(40).$tbl2; ?>
+<?php print $tbl1.fcvr3(53).fcvr3(54).fcvr3(73).fcvr3(40).fcvr3(93).$tbl2; ?>
 <p class="mt0 fwb fi c3 ls1">Эпоксидные наливные полы</p>
 <div class="px5"></div>
 <?php print $tbl1.fcvr3(51).fcvr3(52).fcvr3(71).fcvr3(55).$tbl2; ?>
@@ -68,7 +68,7 @@
 <div class="div_mc">
 <h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 4. Покрытия с Кварцем <span>(шероховатые и фактурные)</span></h3>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
-<?php print $tbl1.fcvr3(39).fcvr3(37).$tbl2; ?>
+<?php print $tbl1.fcvr3(39).fcvr3(37).fcvr3(43).$tbl2; ?>
 </div>
 <div class="px0b"></div>
 
@@ -89,9 +89,9 @@ print $tbl2; ?>
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. СПЕЦИАЛЬНЫЕ полимерные полы.</h3>
+<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. Полиуретан - Цементные полы.</h3>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
-<?php print $tbl1.fcvr3(89,'6.1.').fcvr3(93,'6.2.').$tbl2; /*.fcvr3(95,'6.3.')*/?>
+<?php /* print $tbl1.fcvr3(89,'6.1.').fcvr3(93,'6.2.').$tbl2; .fcvr3(95,'6.3.')*/?>
 </div>
 <div class="px0b"></div>
 
@@ -109,7 +109,7 @@ print $tbl2; ?>
 <div class="div_mc">
 <h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 2. ОКРАСОЧНЫЕ полимерные покрытия.</h3>
 <div class="px0"></div><p class="divh3span d3span">Цена с НДС</p><div class="px0"></div>
-<?php print $tblt23.ftbl23(31).ftbl23(33).ftbl23(35).ftbl23(85).ftbl23(83).ftbl23(81).$tblt23end; ?>
+<?php print $tblt23.ftbl23(31).ftbl23(33).ftbl23(35).ftbl23(85).fcvr3(89).ftbl23(83).ftbl23(81).$tblt23end; ?>
 </div>
 <div class="px0b"></div>
 
@@ -118,7 +118,7 @@ print $tbl2; ?>
 <div class="px0"></div><p class="divh3span">Цена с НДС</p><div class="px0"></div>
 <p class="fwb fi c3 ls1">Полиуретановые наливные полы</p>
 <div class="px5"></div>
-<?php print $tblt23.ftbl23(53).ftbl23(54).ftbl23(73).ftbl23(40).$tblt23end; ?>
+<?php print $tblt23.ftbl23(53).ftbl23(54).ftbl23(73).ftbl23(40).fcvr3(93).$tblt23end; ?>
 <div class="px10"></div>
 <p class="mt0 fwb fi c3 ls1">Эпоксидные наливные полы</p>
 <div class="px5"></div>
@@ -150,9 +150,9 @@ print $tblt23end; ?>
 <div class="px0b"></div>
 
 <div class="div_mc">
-<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. СПЕЦИАЛЬНЫЕ полимерные полы.</h3>
+<h3 class="divh3"><span style="font-size:12px">Расчёт&nbsp;</span> 6. Полиуретан - Цементные полы.</h3>
 <div class="px0"></div><p class="divh3span d3span">Цена с НДС</p><div class="px0"></div>
-<?php print $tblt23.ftbl23(89,'6.1.').ftbl23(93,'6.2.').$tblt23end; /*.ftbl23(95,'6.3.','','','m_')*/ ?>
+<?php /* print $tblt23.ftbl23(89,'6.1.').ftbl23(93,'6.2.').$tblt23end; */ ?>
 </div>
 <div class="px0b"></div>
 </div>

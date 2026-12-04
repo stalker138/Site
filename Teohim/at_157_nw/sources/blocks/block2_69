@@ -18,7 +18,7 @@
 </tbody></table>
 <div class="px3"></div>
 {*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от +5° до +25°С.</p>
+{*text4_5*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr" style="width:auto">
@@ -48,7 +48,7 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="/downloads/rezinovyj-nalivnoj-pol.pdf?'.filemtime($pb_root.'downloads/rezinovyj-nalivnoj-pol').'" title="Элакор-ПУ Эластичный наливной пол. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+<?php print '<a class="pdf1" href="/downloads/rezinovyj-nalivnoj-pol.pdf?'.filemtime($pb_root.'downloads/rezinovyj-nalivnoj-pol.pdf').'" title="Элакор-ПУ Эластичный наливной пол. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p><span>Резиновый наливной пол Элакор-ПУ</span> – полиуретановый двухкомпонентный наливной состав.<br>После полимеризации (твердения) образует высокопрочное эластичное покрытие.</p>
 <p class="mt5">Выбор цвета – по каталогу RAL. </p>

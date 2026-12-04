@@ -1245,15 +1245,15 @@
 *end*207
 
 *number*208
-*options*		0000000000
+*options*		1000000000
 *file*			block0_208
-*name*			empty208
+*name*			Мягкие носилки бескаркасные
 *end*208
 
 *number*209
-*options*		0000000000
+*options*		1000000000
 *file*			block0_209
-*name*			empty209
+*name*			Антидроновое одеяло
 *end*209
 
 *number*210

@@ -25,7 +25,11 @@
 <tr><td class="fwb">Итого Комплект</td><td class="tar fwb">21кг</td></tr>
 </tbody></table>
 </div>
-<div class="px5"></div>
+<div style="position:relative;float:right">
+<img class="pb_ismall" src="/img/bottles/ed_gr_zink_s.jpg" style="width:82px;height:82px;" onclick="$.zoomImg(this,'/img/bottles/ed_gr_zink.jpg',200,25,1600,1600,'Цинковый грунт эпоксидный',-25);" title="Цинковый грунт эпоксидный" alt="Цинковый грунт эпоксидный"/>
+<div class="plus01"></div>
+</div>
+<div class="px0"></div>
 {*text5_4*}
 <div class="px3"></div>
 </div>
@@ -253,7 +257,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">20сен23</div><div class="px0"></div>
+<div id="dateDoc">10апр24</div><div class="px0"></div>
 
 <div class="pb_hidden">
 </div>

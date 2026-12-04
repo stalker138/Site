@@ -8,7 +8,7 @@
 <div id="idsal" style="float:none" onclick="f_b(169,'<?php print str_replace('%','',$mtr[169][1]); ?>')">Купить Лак для Металла</div>
 <div class="px5"></div>
 {*text4_9*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от –30°С до +25°С.</p>
+{*text4_15*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">

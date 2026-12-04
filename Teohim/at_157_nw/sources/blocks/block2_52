@@ -12,7 +12,7 @@
 <div id="idsal" style="float:none" onclick="f_b(223,'<?php print str_replace('%','',$mtr[223][1]); ?>')">Купить акриловую краску</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_4*}
+{*text4_16*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr">

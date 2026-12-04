@@ -15,7 +15,8 @@
  <li>выполняет устройство наливных полов по металлическим поверхностям;</li>
  <li>поставляет материалы для самостоятельного выполнения работ. </li>
 </ul>
-<a class="pdf1" href="/instructions/antikorrozionnoe-pokrytie-metallicheskih-polov-240521_.pdf" title="Наливной пол по металлу инструкция" target="_blank" rel="nofollow">Инструкция</a>
+<?php print '<a class="pdf1" href="https://teohim.ru/instructions/antikorrozionnoe-pokrytie-metallicheskih-polov.pdf?'.filemtime($pb_root.'instructions/antikorrozionnoe-pokrytie-metallicheskih-polov.pdf').'" title="Наливной пол по металлу инструкция" target="_blank" rel="nofollow">Инструкция</a>'; ?>
+
 <p class="fright fwb">Подробная технология наливного пола по металлу: &nbsp;</p>
 <div class="px0"></div>
 

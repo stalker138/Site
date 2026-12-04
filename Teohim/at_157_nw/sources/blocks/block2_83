@@ -1,6 +1,16 @@
 <h1>Полимерные добавки в бетон</h1>
+<div class="px5"></div>
+<div class="fleft">
+<p><strong>Полимерная добавка в бетон</strong> <span>Эластобетон-Б поставляется в жидком виде.</span><br>
+Вводится при изготовлении бетона, из расчета 20кг добавки на 100кг цемента.</p>
+</div>
+<div class="fright">
+<div class="px5"></div>
+<?php print '<a class="tpdf" href="/instructions/elastobeton-b.pdf?'.filemtime($pb_root.'instructions/elastobeton-b.pdf').'" target="_blank" title="Добавка для бетона «Эластобетон-Б» ТЕХНОЛОГИЯ" style="font-family:arial;font-weight:bold;font-size:12px;letter-spacing:0.5px;">Инструкция</a>'; ?>
+<p class="fwb fs13 tar">Все <l1 id="152">добавки в бетон</l1></p>
+</div>
+<div class="px10b"></div>
 <div class="px10"></div>
-
 <div class="dmtrl">
 <p class="mt0 fwb">Эластобетон-Б - <strong>полимерная добавка для бетона – цена</strong></p>
 <?php print fmtr2(247); ?>
@@ -29,16 +39,11 @@
 <div class="px5"></div>
 </div>
 <div class="px10b"></div>
-<div class="px3"></div>
-<p class="fwb fs13 tar">Все <l1 id="152">добавки в бетон</l1></p>
 
 <p><span>На основе полимерной добавка для бетона Эластобетон-Б</span> изготавливается сверхпрочный <strong>полимерцементный бетон</strong>.<br>
 Прочность: на доломитном щебне – М600-М800; на гранитном щебне – М800-М1000 и более.</p>
 <div class="dm-14"></div>
 <p class="fwb tar">Ввод в эксплуатацию на 5-6 день.</p>
-
-<p><strong>Полимерные добавки в бетон</strong> <span>Эластобетон-Б поставляется в жидком виде.</span><br>
-Вводятся при изготовлении бетона, из расчета 20кг добавки на 100кг цемента.</p>
 
 <p><span>Толщина полимерцементного пола Эластобетон-Б:</span><br>
 для умеренных нагрузок - 20мм, для значительных нагрузок - 30мм, минимальная толщина - 15мм.</p>
@@ -158,6 +163,7 @@
 <p class="tal"><span>Полимерные добавки в бетон «Эластобетон-Б» выпускаются следующих цветов:</span> «без цвета», коричневая, желтая, зеленая, голубая, темно-серая. Кроме того Вы самостоятельно можете регулировать насыщенность цвета меняя количество добавки, можете получать смесевые цвета.</p>
 <div class="px10"></div>
 
+<div class="dflc">
 <div class="dph1">Полимерцементные полы<div class="px5"></div>
 <img class="pb_ismall" src="/img/polimercementnye_poly_s.jpg" onclick="$.zoomImg(this,'/img/polimercementnye_poly.jpg',200,25,800,600,'Полимерцементные полы',-25,1,0,1);" title="Полимерцементные полы" alt="Полимерцементные полы"/>
 </div>
@@ -166,6 +172,7 @@
 </div>
 <div class="dph1r0">Полимерцементный пол<div class="px5"></div>
 <img class="pb_ismall" src="/img/polimercementnyj_pol_s.jpg" onclick="$.zoomImg(this,'/img/polimercementnyj_pol.jpg',200,25,800,600,'Полимерцементный пол',-25,1,0,1);" title="Полимерцементный пол" alt="Полимерцементный пол"/>
+</div>
 </div>
 
 <div class="px5"></div>

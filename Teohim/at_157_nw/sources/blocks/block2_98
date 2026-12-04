@@ -136,6 +136,7 @@
 <p>Уточнить цену краски для дерева и купить краску по дереву Элакор Вы можете непосредственно на нашем сайте или сделав заказ по телефону. Внимание, цена краски по дереву зависит от цвета.</p>
 <div class="px10b"></div>
 
+<div class="dflc">
 <div class="dph1">Краска для дерева – разметка<div class="px5"></div>
 <img class="pb_ismall" src="/img/kraska_dlja_dereva_razmetka_s.jpg" onclick="$.zoomImg(this,'/img/kraska_dlja_dereva_razmetka.jpg',200,25,800,600,'Краска для дерева – разметка',-25,1,0,1);" title="Краска для дерева – разметка" alt="Краска для дерева – разметка">
 </div>
@@ -144,6 +145,7 @@
 </div>
 <div class="dph1r0">Краска по дереву – однотонное покрытие<div class="px5"></div>
 <img class="pb_ismall" src="/img/kraska_po_derevu_odnotonnoe_pokrytie_s.jpg" onclick="$.zoomImg(this,'/img/kraska_po_derevu_odnotonnoe_pokrytie.jpg',200,25,533,400,'Краска по дереву – однотонное покрытие',-25,1,0,1);" title="Краска по дереву – однотонное покрытие" alt="Краска по дереву – однотонное покрытие">
+</div>
 </div>
 
 <div class="px10"></div>

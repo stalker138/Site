@@ -4,6 +4,7 @@
 <div class="px5"></div>
 
 <p>Фото наливных полов Элакор в магазинах, торговых центрах.</p>
+<div class="dflc">
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/magaziny/photo_001_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/magaziny/photo_001.jpg',200,25,600,800,'Наливные полы Элакор - магазин «Луук Design market»',-25,1,0,1);" title="Наливные полы Элакор, магазин 'Луук Design market'" alt="Наливные полы, магазин 'Луук Design market'"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/magaziny/photo_002_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/magaziny/photo_002.jpg',200,25,800,600,'Полиуретановые наливные полы - магазин в Санкт-Петербурге',-25,1,0,1);" title="Полиуретановые наливные полы, магазин в Санкт-Петербурге" alt="Полиуретановые наливные полы магазин в Санкт-Петербурге"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/magaziny/photo_003_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/magaziny/photo_003.jpg',200,25,800,600,'Глянцевые полимерные наливные полы - фото магазина наб. канала Грибоедова 74',-25,1,0,1);" title="Глянцевые полимерные наливные полы, фото магазина наб. канала Грибоедова 74" alt="Глянцевые наливные полы фото магазин наб. канала Грибоедова 74"/>
@@ -18,6 +19,7 @@
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/magaziny/photo_013_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/magaziny/photo_013.jpg',200,25,800,600,'Полиуретановое окрасочное покрытие в магазине запчастей',-25,1,0,1);" title="Полиуретановое окрасочное покрытие в магазине" alt="Полиуретановое окрасочное покрытие в магазине"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/magaziny/photo_014_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/magaziny/photo_014.jpg',200,25,800,600,'Эпоксидные наливные полы Элакор в магазине',-25,1,0,1);" title="Эпоксидные наливные полы Элакор в магазине" alt="Эпоксидные наливные полы Элакор в магазине"/>
 <img class="pb_ismall" src="/img/obj/nalivnye_poly/magaziny/photo_015_s.jpg" onclick="$.zoomImg(this,'/img/obj/nalivnye_poly/magaziny/photo_015.jpg',200,25,876,400,'Полимерные полы Элакор в магазине',-25,1,0,1);" title="Полимерные полы Элакор в магазине" alt="Полимерные полы Элакор в магазине"/>
+</div>
 <div class="px10"></div>
 
 <p class="fwb tar">Все <l1 id="323">наливные полы фото</l1></p>

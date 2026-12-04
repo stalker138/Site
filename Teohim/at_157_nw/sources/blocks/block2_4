@@ -8,7 +8,7 @@
 <div id="idsal" style="float:left" onclick="f_b(19,'<?php print str_replace('%','',$mtr[19][1]); ?>')">Купить краску для асфальта</div>
 <div class="px5"></div>
 {*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от +5°С до +25°С.</p>
+{*text4_5*}
 <div class="px0"></div>
 <p class="fwb fs13 tal">Все <l1 id="108">полиуретановые краски и эмали</l1></p>
 </div>
@@ -42,7 +42,7 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
-<?php print '<a class="pdf1" href="https://teohim.ru/downloads/kraska-asfalta.pdf?'.filemtime($pb_root.'downloads/kraska-asfalta.pdf').'" title="лакор-ПУ Эмаль-2К - краска для асфальта. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
+<?php print '<a class="pdf1" href="https://teohim.ru/downloads/kraska-asfalta.pdf?'.filemtime($pb_root.'downloads/kraska-asfalta.pdf').'" title="Элакор-ПУ Эмаль-2К - краска для асфальта. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p><strong>Краска для асфальта</strong> Элакор-ПУ Эмаль-2К – цветная двухкомпонентная полиуретановая эмаль.</p>
 

@@ -21,7 +21,7 @@
 <div id="idsal" style="float:left" onclick="f_b(57,'<?php print str_replace('%','',$mtr[57][1]); ?>')">Купить Самовыравнивающийся<br>эпоксидный наливной пол</div>
 <div class="px5"></div>
 {*text4_6*}
-{*text4_4*}
+{*text4_5*}
 <div class="px5"></div>
 <table style="color:#555555"><tbody><tr><th class="fs11 fwb" colspan="2">Стоимость за м2 за 1мм толщины покрытия:</th></tr>
 <tr><td class="fs11">- Кварцнаполненное покрытие –</td><td class="fs11 fwb">от <?php print ceil(((int)$mtr[57][8])*0.657+17.238);?>р</td></tr>
@@ -62,6 +62,7 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
+<?php print '<a class="pdf1" href="/downloads/elakor-ed-nalivnoj-pol-classic.pdf?'.filemtime($pb_root.'downloads/elakor-ed-nalivnoj-pol-classic.pdf').'" style="margin-left:10px" title="Эпоксидный наливной пол классик. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p class="fwb fs13 c2">Назначение</p>
 <ul class="mt5">
@@ -134,7 +135,7 @@
 </div>
 
 <div id="mtr_body_3">
-<p class="fwb"><span class="fs13 c2">Технические характеристики:</span> эпоксидный наливной пол Элакор-ЭД</p>
+<p class="fwb"><span class="fs13 c2">Технические характеристики:</span> эпоксидный наливной пол Элакор-ЭД Классик</p>
 <!--noindex-->
 <p class="fwb">До отверждения.</p>
 <table class="tsrt"><tbody>
@@ -236,6 +237,16 @@
 
 <p>- При устройстве эпоксидных наливных полов температура воздуха и бетонной поверхности должна быть в пределах от + 5 до + 25°С.<br>
 - После окончания работ пешеходная нагрузка возможна через 3 дня, полная механическая нагрузка - через 7 дней.</p>
+<p class="fs13 fwb c2">Химическая стойкость.</p>
+<p class="mt5">Отвержденный эпоксидный наливной пол Элакор-ЭД стоек к постоянному и переменному контакту с веществами:</p>
+<ul class="mt5">
+ <li>вода; растворы солей и щелочей любой концентрации;</li>
+ <li>растворы кислот с концентрацией до 10-20%;</li>
+ <li>масла и жиры всех видов - минеральные, синтетические, органические;</li>
+ <li>органические растворители, бензин, дизтопливо и т.п.</li>
+</ul>
+<p class="fright fwb fi">Более подробные данные по хим. стойкости – по запросу.</p>
+
 </div>
 
 <div id="mtr_body_4">
@@ -255,7 +266,7 @@
 <div class="px10b"></div>
 <div class="px10"></div>
 
-<div id="dateDoc">18сен23</div>
+<div id="dateDoc">27мар24</div>
 
 <div class="pb_hidden">
  <img src="/img/labels/epoksidnyj-nalivnoj-pol.jpg" alt="">

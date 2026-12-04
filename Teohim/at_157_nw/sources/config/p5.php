@@ -1555,8 +1555,8 @@
 *number*156
 *options*		1100000000
 *file*			page5_156
-*name*			Барабан с фрезами TSS MS200
-*link*			/oborudovanie/frezerovalnye_mashiny/baraban_s_frezami_tss_ms200_207591/
+*name*			Барабан с фрезами TSS MS200 (/oborudovanie/frezerovalnye_mashiny/baraban_s_frezami_tss_ms200_207591/)
+*link*			empty
 *title*			Барабан для фрезеровальной машины - купить, цена - Москва - TSS MS200
 *keyw*			цена барабан для фрезеровальной машины купить
 *desc*			Купить барабан для фрезеровальной машины по цене Производителя - барабан с фрезами TSS MS200
@@ -2203,7 +2203,7 @@
 *end*220
 
 *number*221
-*options*		1000000000
+*options*		1100000000
 *file*			page5_221
 *name*			Нож для резчика арматуры ТСС GQ-40 (к-т из 2-х деталей, один сплошной, второй с 2-мя отверстиями М14х2, 84х84х26мм)
 *link*			/oborudovanie/nozhi_dlya_stankov_dlya_rezki_armatury/nozh_dlya_rezchika_armatury_tss_gq_40_k_t_iz_2_kh_detaley_odin_sploshnoy_vtoroy_s_2_mya_otverstiyami_490422/
@@ -2213,7 +2213,7 @@
 *end*221
 
 *number*222
-*options*		1000000000
+*options*		1100000000
 *file*			page5_222
 *name*			Нож для резчика арматуры ТСС-GQ 40A, GQ 42A (к-т из 2-х деталей, 2 отверстия М14, 84х84х26мм)
 *link*			/oborudovanie/nozhi_dlya_stankov_dlya_rezki_armatury/nozh_dlya_rezchika_armatury_tss_gq_40a_gq_42a_k_t_iz_2_kh_detaley_2_otverstiya_m14_84kh84kh26mm_490449/
@@ -2223,7 +2223,7 @@
 *end*222
 
 *number*223
-*options*		1000000000
+*options*		1100000000
 *file*			page5_223
 *name*			Нож для резчика арматуры ТСС GQ-50 (к-т из 2-х деталей с 2 отверстиями, 90х90х26 мм, 2 М16)
 *link*			/oborudovanie/nozhi_dlya_stankov_dlya_rezki_armatury/nozh_dlya_rezchika_armatury_tss_gq_50_k_t_iz_2_kh_detaley_s_2_otverstiyami_90kh90kh26_mm_2_m16_490489/
@@ -3505,8 +3505,8 @@
 *number*351
 *options*		1100000000
 *file*			page5_351
-*name*			Машина мозаичная GROST PM-3
-*link*			/oborudovanie/mozaichno_shlifovalnye_mashiny/mashina_mozaichnaya_grost_pm_3/
+*name*			Машина мозаичная GROST PM-3 (/oborudovanie/mozaichno_shlifovalnye_mashiny/mashina_mozaichnaya_grost_pm_3/)
+*link*			empty
 *title*			Мозаичная машина по бетону - купить, цена - Москва - GROST PM-3
 *keyw*			цена мозаичная машина по бетону купить
 *desc*			Купить мозаичную машину для бетона по цене Производителяая - GROST PM-3

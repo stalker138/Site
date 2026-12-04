@@ -11,7 +11,7 @@
 {*text0_12*}
 <?php if($pb_page==5006 || $pb_page==5015) { ?><script src="/cssjs/vcorp_js_0003.js"></script><?php } else { ?><script src="/cssjs/vcorp_js_0002.js"></script><?php } ?>
 <?php if($pb_page==223 || $pb_page==224 || $pb_page==225) { ?><script src="/cssjs/js_019z.js"></script><?php } else {
-if($pb_page==5015) print '<script src="/cssjs/js_024_.js"></script>'; else print '<script src="/cssjs/js_024_.js"></script>';
+if($pb_page==5015) print '<script src="/cssjs/js_025_0.js"></script>'; else print '<script src="/cssjs/js_027.js"></script>';
 }
 ?>
 <script>{*text0_50*}

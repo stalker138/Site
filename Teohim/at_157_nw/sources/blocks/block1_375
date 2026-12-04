@@ -13,7 +13,7 @@
 </p>
 <p>Представители кондитерской фабрике «Слада» решили производить ремонт пола своими силами с использованием материалов Элакор-ПУ. Ремонт проводится небольшими участками, без остановки производственного процесса.</p>
 <p><span>Дефекты Топпинга:</span> трещинообразование, разрушение покрытия возле компенсационных швов, выбоины, пыление, отслоение.</p>
-
+<div class="dflc">
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/15/001.jpg" onclick="$.zoomImg(this,'/img/obj/topping/15/1.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/15/002.jpg" onclick="$.zoomImg(this,'/img/obj/topping/15/2.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/15/003.jpg" onclick="$.zoomImg(this,'/img/obj/topping/15/3.jpg',200,25,800,543,'',-25,1,0,1);" title="" alt=""/>
@@ -26,7 +26,7 @@
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/15/010.jpg" onclick="$.zoomImg(this,'/img/obj/topping/15/10.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/15/011.jpg" onclick="$.zoomImg(this,'/img/obj/topping/15/11.jpg',200,25,800,531,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/15/012.jpg" onclick="$.zoomImg(this,'/img/obj/topping/15/12.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
-
+</div>
 <div class="px10"></div>
 {*text5_3*}
 <div class="px10"></div>

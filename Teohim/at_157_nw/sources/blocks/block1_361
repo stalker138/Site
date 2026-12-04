@@ -8,6 +8,7 @@
 В настоящее время владелец пытается найти средства для замены топпинга на полимерное покрытие.</p>
 <p><span>Дефекты Топпинга:</span> отслоение, рыхлость, трещинообразование, сколы, выбоины</p>
 
+<div class="dflc">
 <a target="_blank" href="/img/obj/topping/01/0.jpg"><img class="pb_ismall" style="height:133px;" src="/img/obj/topping/01/0.jpg" title="" alt=""/></a>
 <img class="pb_ismall" src="/img/obj/topping/01/1.jpg" onclick="$.zoomImg(this,'/img/obj/topping/01/1.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" src="/img/obj/topping/01/2.jpg" onclick="$.zoomImg(this,'/img/obj/topping/01/2.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
@@ -16,7 +17,7 @@
 <img class="pb_ismall" src="/img/obj/topping/01/5.jpg" onclick="$.zoomImg(this,'/img/obj/topping/01/5.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" src="/img/obj/topping/01/6.jpg" onclick="$.zoomImg(this,'/img/obj/topping/01/6.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" src="/img/obj/topping/01/7.jpg" onclick="$.zoomImg(this,'/img/obj/topping/01/7.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
-
+</div>
 <div class="px10"></div>
 {*text5_3*}
 <div class="px10"></div>

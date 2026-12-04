@@ -26,7 +26,7 @@
 </tbody></table>
 <div class="px5"></div>
 {*text4_2*}
-<p class="mt0">Хранить и транспортировать<br>при температуре от +5°С до +25°С.</p>
+{*text4_5*}
 </div>
 <div class="px0n"></div>
 <div class="dmtrr" style="width:auto">
@@ -57,6 +57,8 @@
 <div id="mtr_body">
 
 <div id="mtr_body_1" class="active">
+
+<?php print '<a class="pdf1" style="margin-left:10px;" href="https://teohim.ru/downloads/poliuretan-naliv-pol-classic.pdf?'.filemtime($pb_root.'downloads/poliuretan-naliv-pol-classic.pdf').'" title="Полиуретановый наливной пол Классик. Техническое описание" target="_blank" rel="nofollow">Описание</a>'; ?>
 
 <p><span>Самовыравнивающиеся (самонивелирующиеся) полиуретановые наливные полы Элакор-ПУ Классик могут наноситься на следующие поверхности</span> (подготовленные и загрунтованные полиуретановыми грунтами «Элакор-ПУ»):</p>
 <ul class="mt5">

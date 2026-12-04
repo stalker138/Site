@@ -4,7 +4,7 @@
 
 .tsrt { margin-top:0; } .tsrt th, .tsrt td { padding:3px; border:solid 1px #808080; } .tsrt tr:nth-child(odd) { background:#f8f8f8; } .tsrt tr:hover { background:#eeeeee; }
 .tsrt th { font-size:13px; font-weight:bold; color:#004f92; background:#eeeeee; border:solid 1px #808080; } .tsrt td { font-size:13px; border:solid 1px #c8c8c8; }
-.phtd1 { cursor:pointer; text-align:center; background:#eeeeee url(/img/css/i.gif) center no-repeat; }
+.phtd1 { cursor:pointer; text-align:center; background:#eeeeee url(/img/css/i.png) center no-repeat; } .phtd1 { background-size:16px 16px; }
 .phtd1:hover { background-color:#ffcc6c; }
 .prtd1 { text-align:right; }
 @media screen and (max-width:570px) { .divh3 span, .divh4 .span { visibility:hidden; } }

@@ -17,7 +17,7 @@
 *number*3
 *options*		1000000000
 *file*			text5_3
-*name*			На сегодняшний день Элакор успешно эксплуатируется на площадях более 32 млн. м2
+*name*			На сегодняшний день Элакор успешно эксплуатируется на площадях более 34 млн. м2
 *end*3
 
 *number*4
@@ -29,13 +29,13 @@
 *number*5
 *options*		1000000000
 *file*			text5_5
-*name*			32 000 000
+*name*			34 000 000
 *end*5
 
 *number*6
 *options*		1000000000
 *file*			text5_6
-*name*			более 27 лет
+*name*			более 28 лет
 *end*6
 
 *number*7
@@ -89,7 +89,7 @@
 *number*15
 *options*		1000000000
 *file*			text5_15
-*name*			banner MosBuild 2023 (используется в  page0_11  и page0_14)
+*name*			banner MosBuild  (используется в  page0_11  и page0_14)
 *end*15
 
 *number*16
@@ -173,7 +173,7 @@
 *number*29
 *options*		1000000000
 *file*			text5_29
-*name*			95.26.126.15
+*name*			95.26.130.168
 *end*29
 
 *number*30
@@ -183,15 +183,15 @@
 *end*30
 
 *number*31
-*options*		0000000000
+*options*		1000000000
 *file*			text5_31
-*name*			empty31
+*name*			QR ОБЩИЙ БЛОК
 *end*31
 
 *number*32
-*options*		0000000000
+*options*		1000000000
 *file*			text5_32
-*name*			empty32
+*name*			QR p { font-size:13px; }
 *end*32
 
 *number*33

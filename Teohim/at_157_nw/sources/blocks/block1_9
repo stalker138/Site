@@ -9,7 +9,7 @@
 <p class="fright mt5 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th.fmtr1(181,'1').fmtr1(185,'2').fmtr1(189,'3','','(прозрачный, светостойкий)').fmtr1(193,'4');
+print $th.fmtr1(181,'1.').fmtr1(185,'2.').fmtr1(189,'3.','','(прозрачный, светостойкий)').fmtr1(193,'4.').fmtr1(195,'5.');
 ?></tbody></table>
 <div class="px5"></div>
 </div>

@@ -29,6 +29,7 @@
 
 <div class="px5b"></div><div class="px5"></div>
 
+<div class="dflc">
 <img class="pb_ismall pb_ismall1" src="/pub/images/svideteljstvo_tovarnyy_znak_teohim_s.jpg" onclick="$.zoomImg(this,'/pub/images/svideteljstvo_tovarnyy_znak_teohim.jpg',200,25,581,800,'Свидетельство на товарный знак Тэохим',-25,1,0,1);" title="Свидетельство на товарный знак Тэохим" alt="Свидетельство на товарный знак Тэохим"/>
 
 <img class="pb_ismall" src="/pub/images/tov_znak_s.jpg" onclick="$.zoomImg(this,'/pub/images/tov_znak.jpg',200,25,531,800,'Свидетельство на товарный знак Элакор',-25,1,0,1);" title="Свидетельство на товарный знак Элакор" alt="Свидетельство на товарный знак Элакор"/>
@@ -38,6 +39,7 @@
 <img class="pb_ismall" src="/pub/images/svideteljstvo_tovarnyy_znak_elastobeton_s.jpg" onclick="$.zoomImg(this,'/pub/images/svideteljstvo_tovarnyy_znak_elastobeton.jpg',200,25,581,800,'Свидетельство на товарный знак Элакор-Эластобетон',-25,1,0,1);" title="Свидетельство на товарный знак Элакор-Эластобетон" alt="Свидетельство на товарный знак Элакор-Эластобетон"/>
 
 <img class="pb_ismall" src="/pub/images/sertifikat_iso_s.jpg" onclick="$.zoomImg(this,'/pub/images/sertifikat_iso.jpg',200,25,555,767,'Сертификат ISO',-25,1,0,1);" title="Сертификат ISO" alt="Сертификат ISO"/>
+</div>
 
 <div class="px0"></div>
 

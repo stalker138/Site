@@ -8,7 +8,7 @@
 <p>В 2017г специалисты торгового подразделения Ленты обращались к представителям ООО «ТэоХим» в Тюмени компании ООО «ПОЛИМЕРНЫЕ ТЕХНОЛОГИИ» с просьбой о ремонте топпинга в складской зоне. Был выполнен ремонт небольшого участка пола на складе.<br>
 Качество ремонта покрытия заказчика устроило. Решение о ремонте больших площадей (основные торговые площади) принимает руководство всей торговой сети, расположенное в Санкт-Петербурге.</p>
 <p><span>Дефекты Топпинга:</span> растрескивание поверхности, локальное полное разрушение топпинга, сколы, выбоины, пыление, отслоение.</p>
-
+<div class="dflc">
 <img class="pb_ismall" src="/img/obj/topping/09/1.jpg" onclick="$.zoomImg(this,'/img/obj/topping/09/1.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" src="/img/obj/topping/09/2.jpg" onclick="$.zoomImg(this,'/img/obj/topping/09/2.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" src="/img/obj/topping/09/3.jpg" onclick="$.zoomImg(this,'/img/obj/topping/09/3.jpg',200,25,800,600,'',-25,1,0,1);" title="" alt=""/>
@@ -22,7 +22,7 @@
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/09/11.jpg" onclick="$.zoomImg(this,'/img/obj/topping/09/11.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/09/12.jpg" onclick="$.zoomImg(this,'/img/obj/topping/09/12.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
 <img class="pb_ismall" style="height:133px;" src="/img/obj/topping/09/13.jpg" onclick="$.zoomImg(this,'/img/obj/topping/09/13.jpg',200,25,600,800,'',-25,1,0,1);" title="" alt=""/>
-
+</div>
 <div class="px10"></div>
 {*text5_3*}
 <div class="px10"></div>

@@ -1,5 +1,5 @@
 <h1 class="calcH1">Полиуретановое покрытие с песком гладкое ЦЕНА</h1>
-<div class="dCalcH1">3.4.</div><div class="px0"></div>
+<div class="dCalcH1">3.4.</div><div class="px5"></div>
 <div class="px7"></div>
 <!--<a class="pdf1" href="/instructions/pu-pokrytie-peskom-gladkoe.pdf" title="Полиуретановое покрытие с песком гладкое инструкция" target="_blank" rel="nofollow">Инструкция</a>-->
 <?php print(ftech3(40)); ?>
