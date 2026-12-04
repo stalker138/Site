@@ -206,7 +206,7 @@
 *options*		0000000000
 *file*			page5_21
 *name*			Контакты старая версия сохранена 15.10.24
-*link*			/contacts/2/
+*link*			/contacts/old/
 *title*			Контакты старая версия сохранена 15.10.24
 *keyw*			empty
 *desc*			empty
@@ -245,9 +245,9 @@
 *number*25
 *options*		0000000000
 *file*			page5_25
-*name*			empty25
-*link*			empty
-*title*			empty
+*name*			Тест вызова страницы реклама
+*link*			/test/utmcall/
+*title*			Тест вызова страницы реклама
 *keyw*			empty
 *desc*			empty
 *end*25
@@ -255,9 +255,9 @@
 *number*26
 *options*		0000000000
 *file*			page5_26
-*name*			empty26
-*link*			empty
-*title*			empty
+*name*			Тест рекламной страницы
+*link*			/test/utm/
+*title*			Test callable page
 *keyw*			empty
 *desc*			empty
 *end*26
@@ -265,29 +265,29 @@
 *number*27
 *options*		0000000000
 *file*			page5_27
-*name*			empty27
-*link*			empty
-*title*			empty
-*keyw*			empty
-*desc*			empty
+*name*			КОПИЯ РАСЧЕТЫ - 4.5. Рассеивающий пол наливной Полиуретан-цементный (без лент)
+*link*			/test/antistat/cena-er-pс-pol/
+*title*			test Рассеивающий полиуретан цементный наливной пол цена - расчет материалов и стоимость работ.
+*keyw*			цена полиуретан цементный наливной пол рассеивающий стоимость
+*desc*			Калькулятор расчета цены материалов и стоимости работ Рассеивающего полиуретан цементного наливной пола.
 *end*27
 
 *number*28
 *options*		0000000000
 *file*			page5_28
-*name*			empty28
-*link*			empty
-*title*			empty
+*name*			ДУБЛЬ НАЛИВНЫЕ ПОЛЫ - ЗАГЛАВНАЯ
+*link*			/test/nalivnye/
+*title*			ДУБЛЬ Полимерные Наливные Полы в Москве - Цена Производителя
 *keyw*			empty
 *desc*			empty
 *end*28
 
 *number*29
-*options*		0000000000
+*options*		1100000000
 *file*			page5_29
-*name*			empty29
-*link*			empty
-*title*			empty
+*name*			Тестовое покрытие
+*link*			/test/cover/
+*title*			Тестовое покрытие
 *keyw*			empty
 *desc*			empty
 *end*29
@@ -295,9 +295,9 @@
 *number*30
 *options*		0000000000
 *file*			page5_30
-*name*			empty30
-*link*			empty
-*title*			empty
+*name*			Контакты копия 2
+*link*			/contacts/2/
+*title*			Контакты копия 2
 *keyw*			empty
 *desc*			empty
 *end*30
@@ -1233,10 +1233,10 @@
 *end*123
 
 *number*124
-*options*		1150000000
+*options*		1000000000
 *file*			page5_124
-*name*			Дастпром ПП-220/15.1-1,5
-*link*			/oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-15-1-1-5/
+*name*			Дастпром ПП-220/15.1-1,5 url /oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-15-1-1-5/
+*link*			empty
 *title*			Пылесос промышленный Дастпром ПП-220/15.1-1,5
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос ПП-220/15.1-1,5 по низкой цене от производителя.
@@ -1303,10 +1303,10 @@
 *end*130
 
 *number*131
-*options*		1150000000
+*options*		1000000000
 *file*			page5_131
-*name*			Дастпром ПП-220/40.3-2,8
-*link*			/oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-40-3-2-8/
+*name*			Дастпром ПП-220/40.3-2,8 url /oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-40-3-2-8/
+*link*			empty
 *title*			Дастпром ПП-220/40.3-2,8 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/40.3-2,8 (мощность 2,8 кВт, бак 40 л) по низкой цене от производителя.
@@ -1363,10 +1363,10 @@
 *end*136
 
 *number*137
-*options*		1150000000
+*options*		1000000000
 *file*			page5_137
-*name*			Дастпром ПП-220/60.3-2,8
-*link*			/oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-60-3-2-8/
+*name*			Дастпром ПП-220/60.3-2,8 /oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-60-3-2-8/
+*link*			empty
 *title*			Дастпром ПП-220/60.3-2,8 | Описание, фото, видео работы
 *keyw*			
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/60.3-2,8 (мощность 2,8 кВт, бак 60 л) по низкой цене от производителя.
@@ -1383,10 +1383,10 @@
 *end*138
 
 *number*139
-*options*		1150000000
+*options*		1000000000
 *file*			page5_139
-*name*			Дастпром ПП-220/52.3-2,8
-*link*			/oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-52-3-2-8/
+*name*			Дастпром ПП-220/52.3-2,8 url /oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-52-3-2-8/
+*link*			empty
 *title*			Дастпром ПП-220/52.3-2,8 | Описание, фото, видео работы
 *keyw*			empty
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/52.3-2,8 (мощность 2,8 кВт, 2 бака на 50 и 12 литров) по низкой цене от производителя.
@@ -1413,10 +1413,10 @@
 *end*141
 
 *number*142
-*options*		1150000000
+*options*		1000000000
 *file*			page5_142
-*name*			Дастпром ПП-220/75.3-2,8
-*link*			/oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-75-3-2-8/
+*name*			Дастпром ПП-220/75.3-2,8 url /oborudovanie/promyshlennye_pylesosy/dastprom-pp-220-75-3-2-8/
+*link*			empty
 *title*			Дастпром ПП-220/75.3-2,8 | Описание, фото, видео работы
 *keyw*			промышленный пылесос дастпром купить
 *desc*			Предлагаем купить промышленный пылесос Дастпром ПП-220/75.3-2,8 (мощность 2,8 кВт, бак 75 л) по низкой цене от производителя.
@@ -9606,5 +9606,15 @@
 *keyw*			Установка T MAX 506 , купить установка t max 506 , приобрести установка t max 506 , установка t max 506  от производителя, окрасочный аппарат, окрасочное оборудование, окрасочный агрегат, 
 *desc*			Хотите купить установка t max 506  -по цене производителя. Гарантия от 1 года. Доставка РФ.
 *end*959
+
+*number*960
+*options*		0000000000
+*file*			page5_960
+*name*			empty960
+*link*			empty
+*title*			empty
+*keyw*			empty
+*desc*			empty
+*end*960
 
 [END LIST]

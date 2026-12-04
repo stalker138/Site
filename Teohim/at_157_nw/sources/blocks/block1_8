@@ -29,7 +29,12 @@ print $thp8.fmtr8(161).fmtr8(164).fmtr8(167).fmtr8(163).fmtr8(168).fmtr8(165).fm
 <div class="div_itstr_tmp">
 <?php
 print $tblt1;
-for ($i=181; $i<=200; $i++) print ftech18($i);
+print ftech18(181);
+print ftech18(183);
+print ftech18(191);
+print ftech18(193);
+print ftech18(195);
+print ftech18(197);
 print $tblt2;
 ?>
 </div>
@@ -109,3 +114,5 @@ print $tblt2;
 {*text5_4*}
 
 <div id="dateDoc" style="margin-top:7px">10авг24</div><div class="px0"></div>
+<?php fmtr_micro_cat('Материалы для для антикоррозионной защиты Элакор', 'Антикоррозионные покрытия предназначены для защиты следующих поверхностей: сталь углеродистая и низколегированная, сталь оцинкованная. Защитные покрытия для металла отличаются высокой долговечностью', '/img/mtr/p161.png', $arr_mtr_micro);
+?>

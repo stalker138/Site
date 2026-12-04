@@ -41,6 +41,13 @@ $id=$f;
 <script src="/cssjs/apb_0077_.js"></script>
 <?php if (1==2) print '<script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU" type="text/javascript"></script>'; ?>
 <script type="text/javascript" charset="UTF-8" src="/setpred01/map_018.js"></script>
+<script>
+function f_cb_close() {
+fpb_BI('id_bg').style.display='none';
+fpb_BI('id_font').style.display='none';
+}
+</script>
+
 </head><body><!--page85--><div id="main">
 <!--<div class="sheader"></div>--><div class="content">
 <div id="diarea0"><?php if(!$pos) print '<a style="font:bold 13px arial; color:#ed4543; text-decoration:underline; line-height:30px;" href="javascript:void(f_testSS())">Вернуться на сайт</a>'; ?>
@@ -242,6 +249,30 @@ $id=$f;
 </div></div>
 </div><div id="div_map"></div><!--<div class="sfooter"></div>-->
 <div id="id_load"><table><tbody><tr><td><div>Страница загружается...</div></td></tr></tbody></table></div>
+
+<div id="id_bg" onclick="f_cb_close()" style="position:absolute; z-index: 99; background: rgb(0, 0, 0); opacity:0.4; width:100%; height:100%">
+</div>
+<div id="id_font" onclick="f_cb_close()" style="position:absolute; top: 25%; left: 50%; transform: translate(-50%, -50%); z-index: 100; opacity:0.9; margin:auto; padding:15px; border-radius: 12px;  box-shadow: 0 4px 20px 0 rgba(0,0,0,.24),0 0 2px 0 rgba(0,0,0,.24); background-color:white;">
+<p style="text-align:center;">На Карте представлены объекты, выполненные Представителями ТэоХим</p>
+<p style="text-align:center; font-size:11px;">Объекты, выполненные покупателями материалов – на Карте не представлены,<br>
+но их как минимум в 5 (пять!) раз больше</p>
+<p style="font-weight:bold; font-size:12px; color:#004f92;">Для Вашего удобства:</p>
+<p style="font=weight:bold;">Вы можете выбрать (отфильтровать) объекты по трём признакам:<br>
+«Регион», «Тип Объекта», «Тип Покрытия»</p>
+<p style="font-size:11px;">Для каждого объекта указаны: Площадь, Тип покрытия, Назначение объекта, Описание объекта, год производства, Адрес</p>
+<p style="font-weight:bold; font-size:12px; color:#004f92; cursor:pointer; text-decoration:underline;">Продолжить...</p>
+
+<div id="cbclose" style="cursor: pointer;
+    position: absolute;
+    top: 3px;
+    right: 5px;
+    z-index: 101;
+    display: block;
+    width: 40px;
+    height: 40px;"><svg xmlns="http://www.w3.org/2000/svg" id="svg_cbclose" viewBox="0 0 51 51" style="fill: rgba(255,255,255,1);"><g transform="translate(-49 -32)">  <circle cx="25.5" cy="25.5" r="25.5" transform="translate(49 32)"></circle><g transform="translate(-27 -30)"><rect width="22" height="3" rx="1.5" transform="translate(95.282 78.661) rotate(45)" fill="#272727"></rect><rect width="22" height="3" rx="1.5" transform="translate(110.839 80.782) rotate(135)" fill="#272727"></rect></g></g></svg></div>
+
+</div>
+
 <?php
 print '<div class="pb_hidden"><div id="idNpos">'.$pos.'</div><div id="idNpred">'.$id.'</div>';
 /* Список координат для всех представителей */

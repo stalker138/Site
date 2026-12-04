@@ -1,14 +1,10 @@
 <h1>Цинковый грунт эпоксидный</h1>
 <div class="px5"></div>
-<div itemscope itemtype="http://schema.org/Product">
-<?php 
-$ndx_mtr=163;
-fmtr_micro($ndx_mtr); ?>
-<div class="fleft" itemprop="description">
-<p><strong>Цинковый грунт эпоксидный</strong> <span>Элакор-ЭД Грунт-Цинк</span><br>
+
+<div class="fleft">
+<p><strong>Цинковый грунт эпоксидный</strong> <span class="c2 fs13">Элакор-ЭД Грунт-Цинк</span><br>
 Антикоррозионная цинковая грунтовка с высоким содержанием цинка.</p>
 <p>Цвет - серый. Блеск - матовый</p>
-</div>
 </div>
 
 <?php 
@@ -20,7 +16,7 @@ fmtr_micro($ndx_mtr); ?>
 <div class="matflex">
 <div class="matf1">
 <?php 
-fmtr_name($ndx_mtr, "", "Цинковый грунт эпоксидный");
+fmtr_name_pr($ndx_mtr,"эпоксидный");
 print fmtr2($ndx_mtr); 
 fmtr_guar($ndx_mtr);
 ?>
@@ -122,6 +118,7 @@ fmtr_descr($ndx_mtr, ' - цинковый грунт');
 
 <p><span>Очистка инструмента.</span> Не отвержденный Грунт можно удалить при помощи растворителей (646, ксилол, сольвент и т.п).<br>
 Отвержденный - можно удалить только механическим способом.</p>
+{*text5_19*}
 
 </div>
 

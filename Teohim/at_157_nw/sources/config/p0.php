@@ -903,40 +903,40 @@
 *end*90
 
 *number*91
-*options*		0000000000
+*options*		1000000000
 *file*			page0_91
-*name*			empty91
-*link*			empty
-*title*			empty
-*keyw*			empty
-*desc*			empty
+*name*			/setpred01/photolist_tst.php - ТЕСТ ФОТО хранилище всех фото всех представителей
+*link*			/setpred01/photolist_tst.php
+*title*			ТЕСТ ФОТО хранилище всех фото всех представителей
+*keyw*			ТЕСТ ФОТО хранилище всех фото всех представителей
+*desc*			ТЕСТ ФОТО хранилище всех фото всех представителей
 *end*91
 
 *number*92
 *options*		0000000000
 *file*			page0_92
-*name*			empty92
-*link*			empty
-*title*			empty
+*name*			Тест Карта объектов
+*link*			/objlist-test.php
+*title*			Тест Карта объектов
 *keyw*			empty
 *desc*			empty
 *end*92
 
 *number*93
-*options*		0000000000
+*options*		1000000000
 *file*			page0_93
-*name*			empty93
-*link*			empty
+*name*			ALL FOOTER test
+*link*			/inc/afootertst.php
 *title*			empty
 *keyw*			empty
 *desc*			empty
 *end*93
 
 *number*94
-*options*		0000000000
+*options*		1000000000
 *file*			page0_94
-*name*			empty94
-*link*			empty
+*name*			ALL FOOTER test 2
+*link*			/inc/afootertst2.php
 *title*			empty
 *keyw*			empty
 *desc*			empty
@@ -2089,7 +2089,7 @@
 *link*			/price/antidron-odejalo/
 *title*			Антидроновое одеяло – цена от 1300р купить покрывало защита от тепловизора, антитепловизионное одеяло невидимка
 *keyw*			одеяло антидроновое покрывало, защита от тепловизора одеяло невидимка антитепловизионное
-*desc*			От 1300р. Антидроновые одеяла от тепловизора защита - цена, описание, купить у производителя – антитепловизионные покрывала.
+*desc*			От 1400р. Антидроновые одеяла от тепловизора защита - цена, описание, купить у производителя – антитепловизионные покрывала.
 *end*209
 
 *number*210

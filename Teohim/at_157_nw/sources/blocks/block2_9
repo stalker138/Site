@@ -1,10 +1,5 @@
 <h1>Полиуретановый герметик для швов</h1>
 <div class="px5"></div>
-<div itemscope itemtype="http://schema.org/Product">
-<?php 
-$ndx_mtr=37;
-fmtr_micro($ndx_mtr); ?>
-</div>
 
 <?php 
 //fmtr_links($a_lnk_pz);
@@ -15,7 +10,7 @@ fmtr_micro($ndx_mtr); ?>
 <div class="matflex">
 <div class="matf1">
 <?php 
-fmtr_name($ndx_mtr, "", "полиуретановый герметик");
+fmtr_name_pr($ndx_mtr, "полиуретановый");
 print fmtr2($ndx_mtr); 
 fmtr_guar($ndx_mtr);
 ?>
@@ -112,6 +107,7 @@ fmtr_descr($ndx_mtr, ' - полиуретановый герметик для п
  <li>Заполнение герметиком «Элакор-ПУ».</li>
 </ol>
 <p class="mt0 fwb tar"><l1 id="175">Герметик для швов ТЕХНОЛОГИЯ</l1></p>
+{*text5_19*}
 
 </div>
 

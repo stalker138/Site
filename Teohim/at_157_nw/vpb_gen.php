@@ -53,7 +53,7 @@ for ($j=0; $j<8; $j++) {
 	$pos2=strpos($txt,'*keyw*'.$t3,$pos); $pos2+=9; $pos3=strpos($txt,chr(10),$pos2); if ($pos2==false || $pos3==false || $pos2<$pos || $pos3<$pos2) { print $tmt1.$pba_files[$j].'.php'; exit; }
 	$v_keyw=trim(substr($txt,$pos2,$pos3-$pos2)); $v_keyw = (empty($v_keyw)||$v_keyw=='empty') ? ' ' : htmlspecialchars($v_keyw);
 	$pos2=strpos($txt,'*desc*'.$t3,$pos); $pos2+=9; $pos3=strpos($txt,chr(10),$pos2); if ($pos2==false || $pos3==false || $pos2<$pos || $pos3<$pos2) { print $tmt1.$pba_files[$j].'.php'; exit; }
-	$v_desc=trim(substr($txt,$pos2,$pos3-$pos2)); $v_desc = (empty($v_desc)||$v_desc=='empty') ? ' ' : htmlspecialchars($v_desc);	$v_desc=str_replace('{1}','Опыт 29 лет, более 10000 объектов.',$v_desc);
+	$v_desc=trim(substr($txt,$pos2,$pos3-$pos2)); $v_desc = (empty($v_desc)||$v_desc=='empty') ? ' ' : htmlspecialchars($v_desc);	$v_desc=str_replace('{1}','Опыт 30 лет, более 10000 объектов.',$v_desc);
 
 		$t=preg_replace('/\t/',$pb_replace_tab,$t);
 		$t=preg_replace('/\r/','',$t);

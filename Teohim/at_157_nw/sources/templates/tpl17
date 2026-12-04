@@ -1,1 +1,5 @@
-<?php include_once $pb_root."inc/afooter.php"; // page0_17 - ALL FOOTER ?>
+<?php 
+if ($pb_page==5020) include_once $pb_root."inc/afootertst.php"; // page0_93 - ALL FOOTER tst
+else if ($pb_page==5030) include_once $pb_root."inc/afootertst2.php"; // page0_93 - ALL FOOTER tst2
+else include_once $pb_root."inc/afooter.php"; // page0_17 - ALL FOOTER 
+?>

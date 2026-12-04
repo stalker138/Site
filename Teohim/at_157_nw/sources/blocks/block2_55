@@ -1,14 +1,9 @@
 <h1>Антистатическая краска</h1>
-<div class="px10"></div>
-<div itemscope itemtype="http://schema.org/Product">
-<?php 
-$ndx_mtr=52;
-$ndx_mtr2=91;
-fmtr_micro($ndx_mtr); ?>
-<div class="fleft" style="max-width:500px" itemprop="description">
-<p><span>Полиуретановая Люкс Антистатическая краска Элакор-ПУ</span><br>
+<div class="px5"></div>
+
+<div class="fleft" style="max-width:500px">
+<p><span class="c2 fs13">Полиуретановая Люкс Антистатическая краска Элакор-ПУ</span><br>
 Цветной электропроводящий полиуретановый двухкомпонентный состав.</p>
-</div>
 </div>
 
 <?php 
@@ -23,10 +18,10 @@ fmtr_links(array(1005), array('%все Антистатические полы%'
 
 <div class="matflex">
 <div class="matf1">
-<p class="mt0 fwb">Люкс Антистатическая краска АСТ-6, АСТ-7 цена.</p>
+<p class="mt0 fwb"><span class="fs13 c2">Элакор ПУ Люкс Антистатическая краска АСТ-6, АСТ-7.</span></p>
 <div class="px5"></div>
 <?php 
-fmtr_name($ndx_mtr, "Модификация: АСТ-7", "", "", 1);
+fmtr_name($ndx_mtr, "Модификация: АСТ-7");
 print fmtr2($ndx_mtr); 
 fmtr_ord_link($ndx_mtr, 'Купить Антистатическую краску АСТ-7',' Люкс</span> (светостойкая)<br>Модификация: <span>АСТ-7');
 ?>
@@ -140,6 +135,7 @@ fmtr_repair($ndx_mtr2);
 <p><span>После нанесения</span> при +15…25°С: пешеходная нагрузка - 3сут; полная механическая - 7сут; полная химическая - 14сут.</p>
 
 <p><span>Очистка инструмента</span>. Не отвержденный материал можно удалить при помощи растворителей: ксилол, сольвент, бутилацетат и т.п. Отвержденный материал можно удалить только механическим способом.</p>
+{*text5_19*}
 
 </div>
 

@@ -201,3 +201,37 @@ $.createDialog('<div class="pb_ah0">Оформление заказа на об�
 </script>{*text0_13*}{*text0_16*}
 {*text5_16*}
 <script>{*text0_61*}</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ТэоХим",
+  "alternateName": "TeoHim",
+  "url": "https://teohim.ru",
+  "logo": "https://teohim.ru/img/css/teohim2023.png",
+  "description": "Производитель промышленных полов марки Элакор.",
+  "vatID": "1037739543126",
+  "legalName": "ООО «ТэоХим»",
+  "brand": "Элакор",
+  "telephone": "+74952212252",
+  "email": "teohim@teohim.ru",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Суворовская 10, офис 15",
+    "addressLocality": "Москва",
+    "postalCode": "620014",
+    "addressCountry": "RU",
+    "addressRegion": "Москва"
+  },
+  "foundingLocation": "Москва, Россия"
+}
+</script>
+
+<!-- calltouch -->
+<?php if (1==1) { ?>
+<script>
+(function(w,d,n,c){w.CalltouchDataObject=n;w[n]=function(){w[n]["callbacks"].push(arguments)};if(!w[n]["callbacks"]){w[n]["callbacks"]=[]}w[n]["loaded"]=false;if(typeof c!=="object"){c=[c]}w[n]["counters"]=c;for(var i=0;i<c.length;i+=1){p(c[i])}function p(cId){var a=d.getElementsByTagName("script")[0],s=d.createElement("script"),i=function(){a.parentNode.insertBefore(s,a)},m=typeof Array.prototype.find === 'function',n=m?"init-min.js":"init.js";s.async=true;s.src="https://mod.calltouch.ru/"+n+"?id="+cId;if(w.opera=="[object Opera]"){d.addEventListener("DOMContentLoaded",i,false)}else{i()}}})(window,document,"ct","dccvdxdf");
+</script>
+<?php } ?>
+<!-- calltouch -->

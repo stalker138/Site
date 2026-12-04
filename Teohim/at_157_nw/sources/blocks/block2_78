@@ -1,13 +1,9 @@
 <h1>Средство для химической очистки</h1>
 <div class="px5"></div>
-<div itemscope itemtype="http://schema.org/Product">
-<?php 
-$ndx_mtr=231;
-fmtr_micro($ndx_mtr); ?>
-<div class="fleft" itemprop="description">
-<p class="fwb fs13">Элакор-МБ3 – Средство для очистки бетона и металла – химическая очистка поверхности.</p>
+
+<div class="fleft">
+<p class="fwb fs13"><span class="c2 fs13">Элакор-МБ3</span> – Средство для очистки бетона и металла – химическая очистка поверхности.</p>
 <p>Поставляется в виде концентрата, перед применением разводится водой (по объему: 1 часть Концентрат + 3 части воды).</p>
-</div>
 </div>
 
 <?php 
@@ -19,7 +15,7 @@ fmtr_micro($ndx_mtr); ?>
 <div class="matflex">
 <div class="matf1">
 <?php 
-fmtr_name($ndx_mtr, "", "Средство для очистки", "КОНЦЕНТРАТ");
+fmtr_name_pr($ndx_mtr,"Средство для очистки", "КОНЦЕНТРАТ");
 print fmtr2($ndx_mtr); 
 fmtr_guar($ndx_mtr);
 ?>
@@ -47,7 +43,7 @@ fmtr_descr($ndx_mtr, '');
 <div class="px12"></div>
 
 
-<p class="fwb fs13">Назначение.</p>
+<p class="fwb fs13 c2">Назначение.</p>
 
 <p><span>1. Химическая очистка бетона.</span><br>
 Очистка поверхностей бетонных полов, конструкций, изделий для дальнейшего нанесения полимерных покрытий и пропиток.<br>
@@ -71,6 +67,8 @@ fmtr_descr($ndx_mtr, '');
 <li>В составе используются исключительно водные системы.</li>
 <li>Не содержит органических растворителей.</li>
 </ul>
+
+{*text5_22*}
 
 <div id="dateDoc">21сен23</div>
 

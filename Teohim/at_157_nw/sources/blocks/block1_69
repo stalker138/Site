@@ -1,25 +1,53 @@
 <h1>Полиуретан цементные полы</h1>
-<div class="px5"></div>
+<div class="px3"></div>
 <p><strong>Полиуретан цементные полы</strong> – трехкомпонентные наливные покрытия на основе связующих из полиуретана и цемента.</p>
-<p class="mt15 fwb">ЦЕНЫ материалов Элакор-ПЦ, производства ТЭОХИМ, для устройства Полиуретан Цементных покрытий полов.</p>
-<div class="px0"></div>
+<p class="fs13 tal" style="margin-top:15px;line-height: 18px;margin-bottom:5px;"><span class="fs13 fwb" style="color:#004f92;">Полиуретан цементные полы Элакор  </span> – производство и  поставка материалов, выполнение работ. <span style="white-space:nowrap">Опыт {*text5_6*}.</span><br>
+{*text5_14*} Покрытия Элакор выполнены на площадях <span style="white-space:nowrap">свыше {*text5_5*} м². </span>
+
+{*text5_12*}
+
+<h2 class="h2_orange">Варианты Полиуретан-цементных покрытий</h2>
+<div class="px10"></div>
+
+<?php print '<div class="px0"></div>';
+print $tblt1;
+print ftech18(171,'');
+print ftech18(172,'');
+print ftech18(173,'');
+print ftech18(98,'');
+print ftech18(99,'');
+print ftech18(94,'');
+print ftech18(174,'');
+print ftech18(75,'');
+print ftech18(90,'');
+print ftech18(92,'');
+print $tblt2; ?>
+
+<div class="px10"></div>
+<h2 class="h2_orange">МАТЕРИАЛЫ для полиуретан-цементных покрытий</h2>
+<div class="px5"></div>
 <div class="divPriceD">
 <p class="fright mt5 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr mtrls"><tbody><?php
-print $th7.fmtr7(125).fmtr7(126).fmtr7(127).fmtr7(122).fmtr7(123).fmtr7(128).fmtr7(129);
-?></tbody></table>
+print ($th7);
+for ($i=1; $i<count($catmat[15]); $i++) { print fmtr7($catmat[15][$i]); }?></tbody></table>
 <div class="px5"></div>
 </div>
 <div class="divPriceM">
 <p class="fright mt5 fs11">Цена за кг, с учётом НДС.</p>
 <div class="px3"></div>
 <table class="tmtr"><tbody><?php
-print $thp8.fmtr4(125).fmtr8(126).fmtr8(127).fmtr8(122).fmtr8(123).fmtr8(128).fmtr8(129);
+print ($thp8);
+for ($i=1; $i<count($catmat[15]); $i++) { print fmtr8($catmat[15][$i]); }
 ?></tbody></table>
 <div class="px5"></div>
 </div>
+
+
 <div class="px10b"></div>
+<div class="px5"></div>
+
 <p>За счет отличного сочетания эластичной полимерной матрицы с портландцементом и минеральными наполнителями полиуретан-цементные покрытия совмещают все положительные качества цементных стяжек и полимерных <l2 id="61">полиуретановых наливных полов</l2>:</p>
 <ul class="mt5">
 <li>Высокая стойкость к ударным и истирающим нагрузкам.</li>
@@ -53,3 +81,5 @@ print $thp8.fmtr4(125).fmtr8(126).fmtr8(127).fmtr8(122).fmtr8(123).fmtr8(128).fm
 <li>Холодильники, морозильные камеры.</li>
 </ul>
 <div id="dateDoc">15янв25</div>
+<?php fmtr_micro_cat('Материалы для устройства полиуретан-цементных покрытий Элакор', 'Полиуретан цементные полы – трехкомпонентные наливные покрытия на основе связующих из полиуретана и цемента.За счет отличного сочетания эластичной полимерной матрицы с портландцементом и минеральными наполнителями полиуретан-цементные покрытия совмещают все положительные качества цементных стяжек и полимерных полиуретановых наливных полов.', '/img/mtr/p125.png', $arr_mtr_micro);
+?>

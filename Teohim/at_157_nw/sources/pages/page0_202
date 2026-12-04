@@ -22,9 +22,15 @@
 }
 @media screen and (max-width:770px) { .dboxtel { width:500px; } #id_zvonok { float:left; margin-left:7px; }
 .dbox2,.item_mktel, .dflex_left, .dflex_right, .dflex_item_left {width:100%}
-.dflex_item_contain, .dflex_contain {padding-top:5px;}
+.dflex_contain {padding-top:5px;}
 .dbox2 {margin-top:5px;}
 }
+<?php if ($cookie_utm=='') { ?>
+@media screen and (max-width:770px) {
+.dflex_item_contain {padding-top:5px;}
+}
+<?php } ?>
+
 {*tpl6*}{*tpl7*}{*tpl8*}{*tpl9*}
 <?php /* Включение произвольных JS-скриптов (блоки от text0_201 до text0_299) */ ?>
 {*tpl10*}</head><body>

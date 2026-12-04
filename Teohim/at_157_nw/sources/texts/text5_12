@@ -1,14 +1,27 @@
 <!--noindex-->
 <div class="px10b"></div>
-<div class="macb1l mt10 fs13 bg3 br5 fi tac" style="margin-right:10px;padding:5px 3px;width:255px"><span class="c2">Купить МАТЕРИАЛЫ</span><span class="fwb c4"> +Консультация</span>
+
+<div style="display:flex; flex-wrap: wrap;">
+<div class="macb1l mt10 bg3 br5 fi tac" style="margin-right:8px;padding:6px 3px;width:257px"><span class="c2">Купить МАТЕРИАЛЫ</span><span class="fwb c4 fs11"> + Консультация</span>
 <div class="px3"></div>
-<a class="consult fwb" href="tel:+74959568596">+7 (495) 956-85-96</a>, &nbsp;<a class="consult fwb" href="tel:+74952212252">+7 (495) 221-22-52</a></div>
-<div class="macb1l mt10 fs13 bg3 br5 fi tac" style="margin-right:10px;padding:5px 0;width:260px"><span class="c2">Заказать РАБОТЫ</span><span class="fwb c4"> + Консультация</span>
+<?php if ($cookie_utm=='') { ?>
+<a class="consult fwb" href="tel:+74959568596">+7 (495) 956-8596</a>, <a class="consult fwb" href="tel:+79851442162">+7-985-144-2162</a> <a class="consult" href="https://max.ru/u/f9LHodD0cOL0rk1LG9QzXrCz4bPZtDBTgSrBpaG2OhPtSShdMAMlIzoAJgI"><img src="/img/css/max-logo.png" style="width:14px; vertical-align: text-bottom;"></a>
+<?php } else { ?>
+<a class="consult fwb" href="tel:+74952212252">+7 (495) 221-22-52</a>
+<?php } ?>
+</div>
+<l1 id="23" class="mpls01 mt10 tac" style="display:block;float:left;padding:7px 7px; margin-right:8px; font-size:12px; width:104px;" title="Моментальный расчет материалов и работ.&#013;Без отсылок и ожиданий ответа.">КАЛЬКУЛЯТОР<div class="px1"></div>полов</l1>
+
+<div class="macb1l mt10 bg3 br5 fi tac" style="margin-right:8px;padding:6px 0;width:263px"><span class="c2">Заказать РАБОТЫ</span><span class="fwb c4 fs11"> + Консультация</span>
 <div class="px3"></div>
-<a class="consult fwb" href="tel:+74955184378">+7 (495) 518-4378</a>, &nbsp;<span>WA:</span> <a class="consult fwb" href="https://api.whatsapp.com/send?phone=79262940395">+7-926-294-0395</a></div>
-<div class="dcalc_cb">
-<l1 id="23" class="mpls01 mt10 tac" style="display:block;float:left;padding:5px 7px;">КАЛЬКУЛЯТОР<div class="px1"></div>полов</l1>
-<div class="callback macb1r mt10 fs13 bg3 br5 fi c2 tac" style="clear:none;float:right;padding:5px 8px;"><span class="c2">ОБРАТНЫЙ<div class="px3"></div>звонок</span></div>
+<?php if ($cookie_utm=='') { ?>
+<a class="consult fwb" href="tel:+74955184378">+7 (495) 518-4378</a>, <a class="consult fwb" href="tel:+79262940395">+7-926-294-0395</a> <a class="consult" href="https://max.ru/u/f9LHodD0cOIWT5ik7R_A3I994chhLcucvYC4n116l6z6Dk0vhFZNRprQqdM"><img src="/img/css/max-logo.png" style="width:14px; vertical-align: text-bottom;"></a>
+<?php } else { ?>
+<a class="consult fwb" href="tel:+74955184378">+7 (495) 518-43-78</a>
+<?php } ?>
+</div>
+
+<div class="callback macb1r mt10 bg3 br5 fi c2 tac" style="clear:none;float:right;padding:7px 8px; font-size:11px; width:75px;"><span class="c2">ОБРАТНЫЙ<div class="px3"></div>звонок</span></div>
 </div>
 <div class="px10b"></div>
 <div class="px10"></div>

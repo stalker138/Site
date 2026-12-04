@@ -1,13 +1,9 @@
 <h1>Эпоксидная шпатлевка</h1>
 <div class="px5"></div>
-<div itemscope itemtype="http://schema.org/Product">
-<?php 
-$ndx_mtr=72;
-fmtr_micro($ndx_mtr); ?>
-<div class="fleft" itemprop="description">
-<p><span class="fs13">Эпоксидная шпатлевка</span> - «Элакор-ЭД» Шпатлевка-2К БП - двухкомпонентный эпоксидный состав, не пигментированный.</p>
+
+<div class="fleft">
+<p><span>Эпоксидная шпатлевка</span> - <span class="c2 fs13">«Элакор-ЭД» Шпатлевка-2К БП</span> - двухкомпонентный эпоксидный состав, не пигментированный.</p>
 <p>Естественный цвет – около RAL 1013. Без растворителей, без запаха при нанесении.</p>
-</div>
 </div>
 
 <?php 
@@ -19,7 +15,7 @@ fmtr_micro($ndx_mtr); ?>
 <div class="matflex">
 <div class="matf1">
 <?php 
-fmtr_name($ndx_mtr, "", "эпоксидная шпатлевка<br>");
+fmtr_name_pr($ndx_mtr,"эпоксидная");
 print fmtr2($ndx_mtr); 
 fmtr_guar($ndx_mtr);
 ?>
@@ -93,6 +89,9 @@ fmtr_descr($ndx_mtr, '');
  <li>для выглаживания поверхности - 0,5-1,0 части песка на 1 часть Шпатлевки.</li>
  <li>для заделки дефектов – 2-4 части песка на 1 часть Шпатлевки.</li>
 </ul>
+
+{*text5_21*}
+
 </div>
 
 <div id="mtr_body_3">
