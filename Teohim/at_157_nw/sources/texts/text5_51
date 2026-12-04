@@ -1,0 +1,10 @@
+<h2 class="h14p">ООО «Крым Пол»</h2>
+<table class="tbl2">
+<tbody>
+<tr><td class="tdpred"><span>Руководитель:</span></td><td><div>Данилов Андрей Валентинович</div></td></tr>
+<tr><td><span>Сотовый:</span></td><td><div><a href="tel:+79788880747">+7 (978) 888-07-47</a></div><div><a href="tel:+79785865825">+7 (978) 586-58-25</a></div></td></tr>
+<tr><td><span>E-mail:</span></td><td><div><span id="dpIDmail">&nbsp;</span></div></td></tr>
+<tr><td><span>Сайт:</span></td><td id="dpIDsite"><div><a href="https://krympol.ru" target="_blank"><span>Полимерные наливные полы 
+<?php if($pb_page==3042) { ?>Евпатория<?php } else if($pb_page==3053) { ?>Керчь<?php } else if($pb_page==3060) { ?>Крым<?php } else if($pb_page==3107) { ?>Севастополь<?php } else if($pb_page==3108) { ?>Симферополь<?php } ?></span></a></div></td></tr>
+</tbody>
+</table>
