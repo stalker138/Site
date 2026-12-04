@@ -1,0 +1,96 @@
+<h1>Акриловая краска</h1>
+<div class="px5"></div>
+
+<p><strong>Акриловая краска</strong> для бетона, кирпича, камня; дерева, фанеры, ЦСП, ДСП и т.п.</p>
+<div class="px10b"></div>
+<div class="px10"></div>
+
+<div class="dmtrl">
+<p class="mt0 fwb">Элакор-МБ2 Акриловая краска цена КОНЦЕНТРАТ.</p>
+<?php print fmtr2(223); ?>
+<div class="px5"></div>
+<div id="idsal" style="float:none" onclick="f_b(223,'<?php print str_replace('%','',$mtr[223][1]); ?>')">Купить акриловую краску</div>
+<div class="px5"></div>
+{*text4_6*}
+{*text4_4*}
+</div>
+<div class="px0n"></div>
+<div class="dmtrr">
+<div class="dfas">
+<table class="tfas" style="padding:3px 5px"><tbody>
+<tr><td class="fwb">Фасовка:</td></tr>
+<tr><td><div class="px5"></div>П/п тара:<br>10кг, 40кг
+<div class="px5"></div>
+<span>Образец-пробник:</span><br>1кг – цена <?php print fc50(223,1,150); ?>р.</td></tr>
+</tbody></table>
+</div>
+<div style="position:relative;float:right">
+<img class="pb_ismall" src="/img/bottles/akrilovaja-kraska_s.jpg" style="width:80px;height:80px;" onclick="$.zoomImg(this,'/img/bottles/akrilovaja-kraska.jpg',200,25,800,1000,'Акриловая краска',-25);" title="Акриловая краска" alt="Акриловая краска"/>
+<div class="plus01"></div>
+</div>
+<div class="px5"></div>
+{*text5_4*}
+<div class="px5"></div>
+</div>
+<div class="px2"></div>
+<p><span>Поставляется в виде Концентрата.</span> Перед применением разводится водой.</p>
+<div class="px12"></div>
+
+{*text4_12*}
+<div class="px7"></div>
+
+<div id="mtr_body">
+
+<div id="mtr_body_1" class="active">
+<p class="fwb fs13">Элакор-МБ2 – Акриловая краска - водно дисперсионная, однокомпонентная, атмосферостойкая, УФ-стойкая.</p>
+<p>Цвета: белый, серый, черный; другие – по согласованию.</p>
+<p class="fwb">Для покрытий, эксплуатируемых в помещениях и на открытом воздухе.</p>
+<p class="fwb">Назначение.</p>
+<ul>
+ <li>Устройство защитно-декоративных акриловых покрытий стен, потолков, конструкций, изделий и т.п.</li>
+ <li>Устройство покрытий полов в помещениях для эксплуатации при слабых механических воздействиях (СП 29.13330.2011).</li>
+</ul>
+<p class="fwb">Ограничения.</p>
+<p>Покрытия на основе акриловой краски Элакор-МБ2 имеют ограниченную водостойкость, НЕ предназначены для эксплуатации:<br>
+- на горизонтальных поверхностях (полы, кровли) на открытом воздухе;<br>
+- на полах в помещениях, где присутствует воздействие воды более 2 часов в сутки.</p>
+</div>
+
+<div id="mtr_body_2">
+<p class="fleft fwb">Технология нанесения Акрилового покрытия на бетонные и пескобетонные поверхности –</p>
+<!--<a class="pdf1" href="/instructions/akrilovje-pokrytie.pdf?<?php print filemtime($pb_root.'instructions/akrilovje-pokrytie.pdf'); ?>" title="Акриловое покрытие инструкция" target="_blank" rel="nofollow">Инструкция</a>-->
+<?php print ftech3(41); ?>
+<div class="px0"></div>
+<p>Акриловая краска наносится на очищенные поверхности, грунтованные составом Элакор-МБ2 Акриловый лак.<br>
+Допускается грунтовать поверхность непосредственно акриловой краской, для грунтования добавить в краску воды 30-50% в зависимости от впитывающей способности поверхности.</p>
+
+<p><span>Способ нанесения:</span> кисть, валик, безвоздушное или воздушное распыление.<br>
+Перед применением в краску добавить 10-30% воды, тщательно перемешать миксером.<br>
+Количество воды зависит от способа нанесения.</p>
+</div>
+
+<div id="mtr_body_3">
+</div>
+
+<div id="mtr_body_4">
+<!--noindex-->
+<ul>
+ <li><l3 id="232">Свидетельство о государственной регистрации «Элакор-МБ2», «Элакор-МБ5». Таможенный союз</l3></li>
+ <li class="mt10"><l3 id="233">Сертификат Гигиенический (СЭЗ) «Элакор-МБ»</l3></li>
+ <li class="mt10"><l3 id="234">Сертификат соответствия (пожарной безопасности) «Элакор-МБ»</l3></li>
+ <li class="mt10"><l3 id="235">Письмо РОСТЕСТ «Элакор-МБ</l3></li>
+</ul>
+<div class="px5"></div>
+<!--/noindex-->
+</div>
+
+</div>
+
+<div class="px10b"></div>
+<div class="px10"></div>
+
+<div id="dateDoc">21сен23</div>
+
+<div class="pb_hidden">
+ <img src="/img/bottles/akrilovaja-kraska.jpg" alt="">
+</div>

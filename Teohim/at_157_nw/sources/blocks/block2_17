@@ -1,0 +1,95 @@
+<h1>Эпоксидная шпатлевка</h1>
+<p><span class="fs13">Эпоксидная шпатлевка</span> - «Элакор-ЭД» Шпатлевка-2К БП - двухкомпонентный эпоксидный состав, не пигментированный.</p>
+<p>Естественный цвет – около RAL 1013. Без растворителей, без запаха при нанесении.</p>
+<div class="px10b"></div><div class="px10"></div>
+<div class="dmtrl">
+<p class="mt0 fwb">Элакор-ЭД Шпатлевка-2К БП - <strong>эпоксидная шпатлевка цена</strong></p>
+<?php print fmtr2(72); ?>
+<div class="px5"></div>
+<div id="idsal" style="float:left" onclick="f_b(72,'<?php print str_replace('%','',$mtr[72][1]); ?>')">Купить эпоксидную шпатлевку</div>
+<div class="px5"></div>
+{*text4_6*}
+{*text4_4*}
+</div>
+<div class="px0n"></div>
+<div class="dmtrr">
+<div class="dfas" style="width:195px">
+<table class="tfas style="padding:2px"><tbody>
+<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
+<tr><td>Комп.«А» &nbsp;</td><td>Комп.«Б» &nbsp;</td><td>= <span>Комплект</span></td></tr>
+<tr><td>25,6кг</td><td>+ 3,2кг</td><td>= <span>28,8кг</span></td></tr>
+<tr><td>60,8кг</td><td>+ 7,6кг</td><td>= <span>68,4кг</span></td></tr>
+<tr><td colspan="3" class="fwb">Фасовка под заказ:</td></tr>
+<tr><td>12,8кг</td><td>+ 1,6кг</td><td>= <span>14,4кг</td></tr>
+<tr><td colspan="3" style="height:1px"></td></tr>
+<tr><td colspan="3"><span>Образец-пробник:</span></td></tr>
+<tr><td colspan="3">1,2 + 0,15 = 1,35кг - цена <?php print fc50(72,1.35,150); ?>р</td></tr>
+</tbody></table>
+</div>
+<div style="position:relative;float:right">
+<img class="pb_ismall" style="width:140px;height:110px" src="/img/bottles/shpaklevka-epoksidnaja_bp_s.jpg" onclick="$.zoomImg(this,'/img/bottles/shpaklevka-epoksidnaja_bp.jpg',200,25,800,650,'Эпоксидная шпатлевка',-25);" title="Эпоксидная шпатлевка" alt="Эпоксидная шпатлевка"/>
+<div class="plus01"></div>
+</div>
+<div class="px0"></div>
+{*text5_4*}
+<div class="px0"></div>
+</div>
+<div class="px10"></div>
+{*text4_11*}
+<div class="px12"></div>
+
+{*text4_12*}
+<div class="px7"></div>
+
+<div id="mtr_body">
+
+<div id="mtr_body_1" class="active">
+
+<p class="fwb fs13 c2">НАЗНАЧЕНИЕ</p>
+<ol>
+<li>Шпаклевание - выравнивание поверхностей из бетона и других минеральных материалов – подготовка под <l1 id="102" class="fwb">эпоксидные полы</l1>.</li>
+<li>Сплошное шпатлевание поверхности или заделка отдельных дефектов (выбоин, раковин, трещин и т.п.).</li>
+<li>Изготовление полимербетонных плинтусов, стыков, примыканий, конструкций.</li>
+<li>Изготовление полимербетонов для покрытий полов.</li>
+</ol>
+<p>Для эксплуатации в помещениях, «под навесом», ограниченно - на открытом воздухе.</p>
+<div class="px5"></div>
+
+<p class="fwb fs13 c2">ПРЕИМУЩЕСТВА</p>
+<ul>
+<li>Эпоксидная шпатлевка при укладке не имеет ограничений по толщине слоя, поэтому можно заделывать как большие дефекты, так и плавные перепады поверхности, сводя слой «на ноль».</li>
+<li>Не имеет усадки при высыхании (полимеризации).</li>
+<li>Может применяться для изготовления полимербетона (наполнение песком, мелким гравием и т.п.).</li>
+<li>При нанесении нет запаха.</li>
+<li>После полимеризации имеет очень высокую прочность на сжатие (не менее 80 МПа) и высокую химическую стойкость.</li>
+</ul>
+
+</div>
+
+<div id="mtr_body_2">
+</div>
+
+<div id="mtr_body_3">
+</div>
+
+<div id="mtr_body_4">
+<!--noindex-->
+<ul>
+ <li><l3 id="221" class="fwb" rel="nofollow">Свидетельство о государственной регистрации «Элакор-ЭД». Таможенный союз</l3> (гигиенический сертификат)</li>
+ <li class="mt10"><l3 id="222" class="fwb" rel="nofollow">Сертификат пожарной безопасности «Элакор-ЭД»</l3></li>
+ <li class="mt10"><l3 id="228" class="fwb" rel="nofollow">Письмо РОСТЕСТ «Элакор-ЭД»</l3></li>
+</ul>
+<div class="px5"></div>
+<!--/noindex-->
+</div>
+
+</div>
+
+<div class="px10b"></div>
+<div class="px10"></div>
+
+<div id="dateDoc">18сен23</div>
+
+<div class="pb_hidden">
+ <img src="/img/bottles/shpaklevka-epoksidnaja_bp.jpg" alt="">
+</div>

@@ -1,0 +1,460 @@
+<h1>Прайс-лист материалов «Элакор», описания</h1>
+<div id="datePrice"></div>
+<div class="px5"></div>
+<p class="fs13">Цены в Москве и Московской области</span> на условиях самовывоза со складов ООО «ТэоХим». </p>
+<p class="fwb fs13">В регионах приобретайте «Элакор» только у <!-- noindex --><a href="/pred/">официальных представителей</a></!-- noindex --> «ТэоХим». <span class="cf00 fs14">&nbsp;Опасайтесь подделок!</span></p>
+<div class="px10b"></div><div class="px5"></div>
+<div class="fleft" style="min-width:300px">
+<div class="px5"></div>
+<span>Цены с НДС</span>, в зависимости от общего количества покупаемых материалов.<br>
+Позиции * - цена для фасовки в бочки по 200кг, в другой таре - дороже.
+</div>
+<div class="temp1 temp1_price">
+<p class="temp2 p1 mt5 fwb fs13 bg3 b1 br5" style="padding:5px 10px;box-shadow:4px 4px 7px 0 #999999;"><a href="javascript:void(f_clz(4))" class="a1 fwb fs14 ti" onclick="gtag('event', 'click', {'event_category': 'button-order'});">Заказать работы</a></p>
+<!--<p class="temp2 p1 mt7 fwb fs13 bg3 b1 br5" style="padding:5px 10px;box-shadow:4px 4px 7px 0 #999999;"><l1 id="11" class="a1 fwb fs14 ti" style="text-decoration:none">Цены - ИНСТРУМЕНТ</l1></p>-->
+</div>
+
+<div class="px20"></div>
+<l1 id="11" class="divcidm"><span>Цены – ИНСТРУМЕНТ</span> &nbsp; и  дополнительные материалы для устройства Полимерных полов</l1>
+<div class="px5"></div>
+<div class="px5n"></div>
+{*text5_9*}
+<p class="h14l">&nbsp; <span class="c0">–</span>&nbsp; 1. Полиуретановые материалы <span class="fs11 fwn c0">(Элакор-ПУ)</span></p>
+<div class="px5"></div>
+
+<!-- ДЕСКТОП 800 и более -->
+<div class="divPriceD">
+
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.1.</span> Грунты, Пропитки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=11; $i<=17; $i++) { if ($i==16) print fmtr1(131,'1.1.6.','%Люкс Грунт% - полиуретановый',' светостойкий'); print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.2.</span> Эмали, Краски</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=18; $i<=23; $i++) { if ($i==21) print fmtr1(135,'4.2.1.','%Люкс Эмаль Светостойкая Глянцевая%',' ').fmtr1(136,'4.2.2.','%Люкс Эмаль Светостойкая Полуматовая%',' ').fmtr1(134,'4.3.1.','%Люкс Эмаль Эластичная Светостойкая%',' '); print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<?php // print fmtr1(137,'4.2.4.','%Люкс Эмаль Матовая%',' '); ?>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.3.</span> Лаки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=25; $i<=29; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+<div class="c2 fwb bg3 fs14" style="padding-left:40px">Лаки полиуретановые светостойкие, УФ-стойкие</div>
+<div class="px5"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=87; $i<=93; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+<div class="c2 fwb bg3 fs14" style="padding-left:40px">Лаки Эластичные</div>
+<div class="px5"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; print fmtr1(157).fmtr1(158); ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.4.</span> Полиуретановые наливные полы</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px10"></div>
+<span class="cf00 ml10" style="font-weight:bold">Все составы – самонивелирующиеся (самовыравнивающиеся), искробезопасные.</span>
+<div class="px3"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=30; $i<=35; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.5.</span> Полиуретан-цементные покрытия <span class="fs11 fwn c0">(Элакор-ПЦ)</span></h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=36; $i<=40; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.6.</span> Шпатлевки. &nbsp; <span style="font-weight:bold">1.7.</span> Герметики, Клеи</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=41; $i<=47; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.8.</span> Колоранты. &nbsp; <span style="font-weight:bold">1.9.</span> Добавки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=48; $i<=52; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="px5"></div>
+<p class="h14l">&nbsp; <span class="c0">–</span>&nbsp; 2. Эпоксидные материалы <span class="fs11 fwn c0">(Элакор-ЭД)</span></p><div class="px3"></div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.1.</span> Грунты, Пропитки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=53; $i<=56; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.2.</span> Эмали, Краски. &nbsp; <span style="font-weight:bold">2.3.</span> Лаки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=57; $i<=59; $i++) { if($seq_mtr[$i]!=50) print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.4.</span> Эпоксидные наливные полы</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px10"></div>
+<span class="cf00 ml10" style="font-weight:bold">Все составы – самонивелирующиеся (самовыравнивающиеся), искробезопасные.</span>
+<div class="px3"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=60; $i<=65; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.5.</span> Шпатлёвки, Рем.составы. &nbsp; <span style="font-weight:bold">2.7.</span> Компаунды, Составы для заливки.</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=66; $i<=71; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.9.</span> Водные Эпоксидные материалы <span class="fs11 fwn c0">(Элакор-ЭДВ)</span></h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th;
+print fmtr1($seq_mtr[72],'2.9.1. <span style="font-size:12px; font-weight:bold">Грунт-В</span> - ','%водный эпоксидный грунт%');
+print fmtr1($seq_mtr[73],'2.9.2. <span style="font-size:12px; font-weight:bold">Лак-В</span> - ','%глянцевый эпоксидный лак%');
+print fmtr1($seq_mtr[74],'2.9.3. <span style="font-size:12px; font-weight:bold">Лак-В</span> - ','%матовый эпоксидный лак%');
+print fmtr1($seq_mtr[75],'2.9.4. <span style="font-size:12px; font-weight:bold">Эмаль-В</span> - ','%водоразбавляемая эпоксидная краска%');
+//print fmtr1($seq_mtr[76],'2.9.5. <span style="font-size:12px; font-weight:bold">Наливной пол-В</span> - ','%водный эпоксидный наливной пол%');
+?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="px10b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">3. Антистатические полы и покрытия</h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=76; $i<=82; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">4. Материалы стойкие к ультрафиолету <span class="dh3span">(Элакор-ПУ «Люкс»)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px2"></div>
+<!--span class="cf00" style="font-weight:bold">Внимание! Теперь "Люкс Лаки-Р" можно приобрести в "мелкой" фасовке - 0,8кг и 2кг</span-->
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=83; $i<=95; $i++) print fmtr1($seq_mtr[$i]); ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">5. Покрытия для Металла</h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=96; $i<=103; $i++) {
+if ($seq_mtr[$i]==161) print fmtr1($seq_mtr[$i],'5.1. Элакор-ПУ ','%Грунт для Металла% полиуретановый');
+if ($seq_mtr[$i]==164) print fmtr1($seq_mtr[$i],'5.2. Элакор-ЭД Грунт-АКЗ - ','%Антикоррозионная Грунт-Эмаль%');
+if ($seq_mtr[$i]==167) print fmtr1($seq_mtr[$i],'5.3. Элакор-ПУ ','%Антикоррозионная Грунт-Эмаль% Полиуретановая','');
+if ($seq_mtr[$i]==163) print fmtr1($seq_mtr[$i],'5.4. Элакор-ЭД ','%Грунт-Цинк - цинковый грунт%',' эпоксидный');
+if ($seq_mtr[$i]==168) print fmtr1($seq_mtr[$i],'5.5. Элакор-ПУ ','%Цинковый грунт%',' (полиуретановый, однокомпонентный)');
+if ($seq_mtr[$i]==165) print fmtr1($seq_mtr[$i],'5.6. Элакор-ПУ ','%Эмаль для Металла% полиуретановая');
+if ($seq_mtr[$i]==166) print fmtr1($seq_mtr[$i],'5.7. Элакор-ПУ ','%Люкс Эмаль-Т% - светостойкая краска для металла');
+if ($seq_mtr[$i]==169) print fmtr1($seq_mtr[$i],'5.9. Элакор-ПУ ','%Лак для Металла');
+} ?></tbody></table>
+<p class="ml10 mt5 fs11">Также для металлических поверхностей могут применяться материалы из группы «для бетона»: наливные полы, шпатлевки, герметики и пр.</p>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">6. Материалы для Дерева, Паркета <span class="dh3span">(Элакор-ПУ)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=104; $i<=108; $i++) { print ($seq_mtr[$i]==189) ? fmtr1($seq_mtr[$i],'','%Лак Акриловый для дерева%') : fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<p class="ml10 mt5">Для деревянных поверхностей могут применяться материалы из <span style="font-weight:bold">раздела 1</span>: наливные полы, шпатлевки, герметики и т.д.</p>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">7. Для прямого контакта с питьевой водой и продуктами <span class="dh3span">(Элакор-ПУ «Эко»)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=109; $i<=112; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">8. Флюат, Гидрофобизатор, Акриловые материалы, очистка бетона <span class="dh3span">(Элакор-МБ)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=113; $i<=117; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">9. Добавки для бетона, грунтовка Бетоноконтакт <span class="dh3span">(Эластобетон)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr mtrls"><tbody><?php print $th; for ($i=118; $i<=121; $i++) { print fmtr1($seq_mtr[$i]); } ?></tbody></table>
+<p class="ml10 mt5 fs11">– Добавки для бетона Эластобетон-А2 поставляются в виде КОНЦЕНТРАТА (разводятся водой 1:1).</p>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+</div>
+<!--mobilePrice--><!-- Мобильные (менее 800) -->
+<div class="divPriceM">
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.1.</span> Грунты, Пропитки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=11; $i<=17; $i++) { if ($i==16) print fmtr4(131,'1.1.6.','%Люкс Грунт% - полиуретановый',' светостойкий'); print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.2.</span> Эмали, Краски</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=18; $i<=23; $i++) { if ($i==21) print fmtr4(135,'4.2.1.','%Люкс Эмаль Светостойкая Глянцевая%',' ').fmtr4(136,'4.2.2.','%Люкс Эмаль Светостойкая Полуматовая%',' ').fmtr4(134,'4.3.1.','%Люкс Эмаль Эластичная Светостойкая%',' '); print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<?php // print fmtr4(137,'4.2.4.','%Люкс Эмаль Матовая%',' '); ?>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.3.</span> Лаки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=25; $i<=29; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+<div class="c2 fwb bg3" style="padding-left:12px">Лаки полиуретановые светостойкие, УФ-стойкие</div>
+<div class="px5"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=87; $i<=93; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+<div class="c2 fwb bg3" style="padding-left:12px">Лаки Эластичные</div>
+<div class="px5"></div>
+<table class="tmtr"><tbody><?php print $thp; print fmtr4(157).fmtr4(158); ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.4.</span> Полиуретановые наливные полы</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px10"></div>
+<p class="fleft mt0 ml10 fwb cf00">Все составы – самонивелирующиеся (самовыравнивающиеся), искробезопасные.</p>
+<div class="px3"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=30; $i<=35; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.5.</span> Полиуретан-цементные покрытия</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=36; $i<=40; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.6.</span> Шпатлевки. &nbsp; <span style="font-weight:bold">1.7.</span> Герметики, Клеи</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=41; $i<=47; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">1.8.</span> Колоранты. &nbsp; <span style="font-weight:bold">1.9.</span> Добавки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=48; $i<=52; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="px5"></div>
+<p class="h14l">&nbsp; <span class="c0">–</span>&nbsp; 2. Эпоксидные материалы <span class="fs11 fwn c0">(Элакор-ЭД)</span></p><div class="px3"></div>
+
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.1.</span> Грунты, Пропитки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=53; $i<=56; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.2.</span> Эмали, Краски. &nbsp; <span style="font-weight:bold">2.3.</span> Лаки</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=57; $i<=59; $i++) { if($seq_mtr[$i]!=50) print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.4.</span> Эпоксидные наливные полы</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px10"></div>
+<p class="fleft mt0 ml10 fwb cf00">Все составы – самонивелирующиеся (самовыравнивающиеся), искробезопасные.</p>
+<div class="px3"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=60; $i<=65; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.5.</span> Шпатлёвки, Рем.составы.</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=66; $i<=68; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.7.</span> Компаунды, Составы для заливки.</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=69; $i<=71; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="div_mc" style="height:25px">
+<h3 class="divh4"><span style="font-weight:bold">2.9.</span> Водные Эпоксидные материалы</h3><div class="px0"></div>
+<p class="divh4span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp;
+print fmtr4($seq_mtr[72],'2.9.1. <span style="font-size:12px; font-weight:bold">Грунт-В</span> - ','%водный эпоксидный грунт%');
+print fmtr4($seq_mtr[73],'2.9.2. <span style="font-size:12px; font-weight:bold">Лак-В</span> - ','%глянцевый эпоксидный лак%');
+print fmtr4($seq_mtr[74],'2.9.3. <span style="font-size:12px; font-weight:bold">Лак-В</span> - ','%матовый эпоксидный лак%');
+print fmtr4($seq_mtr[75],'2.9.4. <span style="font-size:12px; font-weight:bold">Эмаль-В</span> - ','%водоразбавляемая эпоксидная краска%');
+//print fmtr4($seq_mtr[76],'2.9.5. <span style="font-size:12px; font-weight:bold">Наливной пол-В</span> - ','%водный эпоксидный наливной пол%');
+?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+<div class="px10"></div>
+
+<div class="div_mc">
+<h3 class="divh3">3. Антистатические полы и покрытия</h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=76; $i<=82; $i++) { if ($i!=80) print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3 divh3_78">4. Материалы стойкие к ультрафиолету <span class="dh3span">(Элакор-ПУ «Люкс»)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px2"></div>
+<!--span class="cf00" style="font-weight:bold">Внимание! Теперь "Люкс Лаки-Р" можно приобрести в "мелкой" фасовке - 0,8кг и 2кг</span-->
+<table class="tmtr"><tbody><?php print $thp; for ($i=83; $i<=95; $i++) print fmtr4($seq_mtr[$i]); ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">5. Покрытия для Металла</h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=96; $i<=103; $i++) {
+if ($seq_mtr[$i]==161) print fmtr4($seq_mtr[$i],'5.1. Элакор-ПУ ','%Грунт для Металла% полиуретановый');
+if ($seq_mtr[$i]==164) print fmtr4($seq_mtr[$i],'5.2. Элакор-ЭД Грунт-АКЗ - ','%Антикоррозионная Грунт-Эмаль%');
+if ($seq_mtr[$i]==167) print fmtr4($seq_mtr[$i],'5.3. Элакор-ПУ ','%Антикоррозионная Грунт-Эмаль% Полиуретановая','');
+if ($seq_mtr[$i]==163) print fmtr4($seq_mtr[$i],'5.4. Элакор-ЭД ','%Грунт-Цинк - цинковый грунт%',' эпоксидный');
+if ($seq_mtr[$i]==168) print fmtr4($seq_mtr[$i],'5.5. Элакор-ПУ ','%Цинковый грунт%',' (полиуретановый, однокомпонентный)');
+if ($seq_mtr[$i]==165) print fmtr4($seq_mtr[$i],'5.6. Элакор-ПУ ','%Эмаль для Металла% полиуретановая');
+if ($seq_mtr[$i]==166) print fmtr4($seq_mtr[$i],'5.7. Элакор-ПУ ','%Люкс Эмаль-Т% - светостойкая краска для металла');
+if ($seq_mtr[$i]==169) print fmtr4($seq_mtr[$i],'5.9. Элакор-ПУ ','%Лак для Металла');
+} ?></tbody></table>
+<p class="ml10 mt5 fs11">Также для металлических поверхностей могут применяться материалы из группы «для бетона»: наливные полы, шпатлевки, герметики и пр.</p>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">6. Материалы для Дерева, Паркета <span class="dh3span">(Элакор-ПУ)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=104; $i<=108; $i++) { print ($seq_mtr[$i]==189) ? fmtr4($seq_mtr[$i],'','%Лак Акриловый для дерева%') : fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<p class="ml10 mt5">Для деревянных поверхностей могут применяться материалы из <span style="font-weight:bold">раздела 1</span>: наливные полы, шпатлевки, герметики и т.д.</p>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3 divh3_78">7. Для прямого контакта с питьевой водой и продуктами <span class="dh3span">(Элакор-ПУ «Эко»)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=109; $i<=112; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3 divh3_78">8. Флюат, Гидрофобизатор, Акриловые материалы, очистка бетона <span class="dh3span">(Элакор-МБ)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=113; $i<=117; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3 divh3_9">9. Добавки для бетона, грунтовка Бетоноконтакт <span class="dh3span">(Эластобетон)</span></h3><div class="px0"></div>
+<p class="divh3span fright tar">Цена р/кг</p>
+<div class="px0"></div>
+<table class="tmtr"><tbody><?php print $thp; for ($i=118; $i<=121; $i++) { print fmtr4($seq_mtr[$i]); } ?></tbody></table>
+<p class="ml10 mt5 fs11">– Добавки для бетона Эластобетон-А2 поставляются в виде КОНЦЕНТРАТА (разводятся водой 1:1).</p>
+<div class="px10"></div>
+</div>
+<div class="px0b"></div>
+
+</div><!--/mobilePrice-->
+<div class="temp1_price">
+<div class="px10"></div>
+<p class="mt5"><span><l0 id="218" class="fwb">Разбавитель для эпоксидной смолы</l0> XY-748</span> (аналог AGE, SM90, Epodil 748) – продажа опт, розница.</p>
+<p class="mt5"><l0 id="216" class="fwb">Отвердитель для эпоксидной смолы</l0> - ITAMINE CA119, производитель DDchem, Италия - купить оптом от 1куба 1000кг.</p>
+<p class="mt5"><l0 id="215" class="fwb">Эпоксидная смола CYD 128</l0> – купить оптом от 1 бочки (производитель - SINOPEC CHEMICAL COMPANY, Китай).</p>
+<p class="mt5"><l0 id="212" class="fwb">Эпоксидная смола KER 828</l0> – продажа эпоксидной смолы, производства «KUMHO P&amp;B CHEMICALS», Корея. Минимальная цена.</p>
+<p class="mt5"><l0 id="213" class="fwb">Касторовое масло</l0> – продажа касторового масла FSG (первый специальный сорт), производство - Индия.</p>
+<p class="mt5"><l0 id="214" class="fwb">Полимерный МДИ</l0> – продажа полиизоцианата WANNATE PM-200, минимальная цена.</p>
+<div class="px10b"></div>
+<div class="px5"></div>
+<p class="mt5"><span><l1 id="2">Полимерные наливные полы</l1>  – описания, материалы, цены, технология</span></p>
+<p class="mt5"><span><l1 id="152">Добавки для бетона</l1></span></p>
+</div>

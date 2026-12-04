@@ -1,0 +1,635 @@
+<h1>ЦЕНЫ на инструмент и дополнительные материалы</h1>
+<div class="px10"></div>
+<p class="fleft mt0">Цены с учетом НДС.</p>
+{*text5_9*}
+<div class="px10"></div>
+<div class="div_mc">
+<h3 class="divh3">Приборы Контроля<span class="divh3span"></span></h3><div class="px0"></div>
+<div style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="tsrt">
+    <tbody>
+        <tr class="bg3">
+        <th>Наименование</th>
+        <th style="width:70px;">Цена</th>
+        <th style="width:70px;">ед.изм.</th>
+        <th style="width:70px;">шт.в кор</th>
+        <th style="width:70px;">фото</th>
+        </tr>
+        <tr>
+            <td class="tdl">Пирометр Bosch PTD 1</td>
+            <td class="prtd1">11850р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/7_1.jpg',200,20,600,685,'Пирометр Bosch PTD 1',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Влагомер древесины и бетона Hydro-Tec CONDTROL</td>
+            <td class="prtd1">8790р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/7_2.jpg',200,20,500,638,'Влагомер древесины и бетона Hydro-Tec CONDTROL',-10)"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="px0"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">Для полимерных наливных полов <span class="divh3span">(ракли, вкладыши, игольчатый валик, иглоступы…)</span></h3><div class="px0"></div>
+<div style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="tsrt">
+    <tbody>
+        <tr class="bg3">
+        <th>Наименование</th>
+        <th style="width:70px;">Цена</th>
+        <th style="width:70px;">ед.изм.</th>
+        <th style="width:70px;">шт.в кор</th>
+        <th style="width:70px;">фото</th>
+        </tr>
+        <tr>
+            <td class="tdl">Подошва Stayer для наливных полов (иглоступы), 25мм</td>
+            <td class="prtd1">1000р.</td>
+            <td>шт</td>
+            <td>6</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/5_9.jpg',200,20,1200,800,'Подошва Stayer для наливных полов (иглоступы), 25мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Валик Игольчатый Stayer, 75х250мм</td>
+            <td class="prtd1">770р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/stayer75_250.jpeg',200,20,1200,900,'Валик Игольчатый Stayer, 75х250мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Валик Игольчатый Stayer, 75х400мм</td>
+            <td class="prtd1">1325р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/stayer75_400.jpg',200,20,990,727,'Валик Игольчатый Stayer, 75х400мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Валик  Игольчатый Hardy, 250мм игла 11мм (для полиуретан-цементных покрытий)</td>
+            <td class="prtd1">1525р.</td>
+            <td>шт</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Ракля 56 см + держатель</td>
+            <td class="prtd1">4400р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_3.jpg',200,20,1024,507,'Ракля 56 см + держатель',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Ракля 56 см + регулировка зазора</td>
+            <td class="prtd1">5650р.</td>
+            <td>шт</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Вкладыш R1 для ракли 56см (двухсторонний)</td>
+            <td class="prtd1">370р.</td>
+            <td>шт</td>
+            <td>10</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_45.jpg',200,20,800,800,'Вкладыш R1 для ракли 56 см',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Вкладыш R2 для ракли 56см (двухсторонний)</td>
+            <td class="prtd1">370р.</td>
+            <td>шт</td>
+            <td>10</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_45.jpg',200,20,800,800,'Вкладыш R2 для ракли 56 см',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Вкладыш S1 для ракли 28см (двухсторонний)</td>
+            <td class="prtd1">156р.</td>
+            <td>шт</td>
+            <td>10</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_67.jpg',200,20,531,450,'Вкладыш S1 28 см',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Вкладыш S2 для ракли 28см (двухсторонний)</td>
+            <td class="prtd1">156р.</td>
+            <td>шт</td>
+            <td>10</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_67.jpg',200,20,531,450,'Вкладыш S2 28 см',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Медная лента (для антистатических наливных полов), 20м.п./рулон</td>
+            <td class="prtd1">57р.</td>
+            <td>м.п.</td>
+            <td>30</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/2_8.jpg',200,20,800,533,'Медная лента (для антистатических наливных полов), 20м.п./рулон',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Разбавитель-К</td>
+            <td class="prtd1">175р.</td>
+            <td>л</td>
+            <td></td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="px0"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">Маршалит, Кварц-мука, Кварц окатанный, Декор <span class="divh3span">(чипсы, блёстки)</span></h3><div class="px0"></div>
+<div style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="tsrt">
+    <tbody>
+        <tr class="bg3">
+        <th>Наименование</th>
+        <th style="width:70px;">Цена</th>
+        <th style="width:70px;">ед.изм.</th>
+        <th style="width:70px;">шт.в кор</th>
+        <th style="width:70px;">фото</th>
+        </tr>
+        <tr>
+            <td class="tdl">Маршалит (кварц пылевидный, около 50мкм) / 50кг/меш</td>
+            <td class="prtd1">12р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Мука кварцевая Sb 30 / 25кг/меш</td>
+            <td class="prtd1">14р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кварц окатанный 0,1-0,2 / 50кг/меш</td>
+            <td class="prtd1">12р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кварц окатанный 0,1-0,4 / 50кг/меш</td>
+            <td class="prtd1">12р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кварц окатанный 0,3-0,6 / 25кг/меш</td>
+            <td class="prtd1">14р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кварц окатанный 0,3-0,8 / 25кг/меш</td>
+            <td class="prtd1">14р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кварц окатанный 0,6-0,8 / 25кг/меш</td>
+            <td class="prtd1">16р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кварц окатанный 0,8-1,2 / 25кг/меш</td>
+            <td class="prtd1">16р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кварц окатанный 1,0-2,0 / 25кг/меш</td>
+            <td class="prtd1">16р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кварц окатанный 2,0-4,0 / 25кг/меш</td>
+            <td class="prtd1">16р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Чипсы (черно-белый микс)</td>
+            <td class="prtd1">850р.</td>
+            <td>кг</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Глиттер (блестки) Голографические 0.3мм</td>
+            <td class="prtd1">6500р.</td>
+            <td>кг</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/3_2.jpg',200,20,750,750,'Глиттер (блестки) Голографические 0.3мм',-10)"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="px0"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">Кисти, Валики, Щетки, Ручки, Скотч<span class="divh3span"></span></h3><div class="px0"></div>
+<div style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="tsrt">
+    <tbody>
+        <tr class="bg3">
+        <th>Наименование</th>
+        <th style="width:70px;">Цена</th>
+        <th style="width:70px;">ед.изм.</th>
+        <th style="width:70px;">шт.в кор</th>
+        <th style="width:70px;">фото</th>
+        </tr>
+        <tr>
+            <td class="tdl">Кисть, натур. щетина, 20мм</td>
+            <td class="prtd1">20р.</td>
+            <td>шт</td>
+            <td>23</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_1.jpg',200,20,600,600,'Кисть, натур. щетина, 20мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кисть, натур. щетина, 50мм</td>
+            <td class="prtd1">38р.</td>
+            <td>шт</td>
+            <td>12</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_2.jpg',200,20,600,600,'Кисть, натур. щетина, 50мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Кисть, натур. щетина, 100мм</td>
+            <td class="prtd1">74р.</td>
+            <td>шт</td>
+            <td>12</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_3.jpg',200,20,600,600,'Кисть, натур. щетина, 100мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Валик "Нейлон", ворс 12мм, 48х240мм (для грунтов)</td>
+            <td class="prtd1">186р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_4.jpg',200,20,1024,1024,'Валик &quot;Нейлон&quot; Профи, ворс12мм, 48х240мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Валик "Нейлон" Профи ворс 12мм, 48х250мм (для грунтов, эмалей и лаков, увеличенный ресурс)</td>
+            <td class="prtd1">225р.</td>
+            <td>шт</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td class="tdl">Ручка для валика, бюг.8мм</td>
+            <td class="prtd1">91р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_6.jpg',200,20,1200,900,'Ручка для валика, бюг.8мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Валик &quot;Нейлон&quot; МИНИ, ворс10мм, 15х110мм</td>
+            <td class="prtd1">54р.</td>
+            <td>шт</td>
+            <td>20</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_7.jpg',200,20,1000,468,'Валик &quot;Нейлон&quot; МИНИ, ворс10мм, 15х110мм',-10)"></td>
+        </tr>
+<!--        <tr>
+            <td class="tdl">Валик &quot;Нейлон&quot; МИНИ, ворс10мм, 15х70мм</td>
+            <td class="prtd1">40р.</td>
+            <td>шт</td>
+            <td>10</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_8.jpg',200,20,1024,768,'Валик &quot;Нейлон&quot; МИНИ, ворс10мм, 15х70мм',-10)"></td>
+        </tr>-->
+        <tr>
+            <td class="tdl">Валик &quot;Велюр&quot; МИНИ, ворс 4мм, 15х110мм</td>
+            <td class="prtd1">40р.</td>
+            <td>шт</td>
+            <td>20</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_9.jpg',200,20,800,600,'Валик &quot;Велюр&quot; МИНИ, ворс 4мм, 15х110мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Ручка для МИНИ валика, бюг.6мм</td>
+            <td class="prtd1">38р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_10.jpeg',200,20,1200,900,'Ручка для МИНИ валика, бюг.6мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Черенок деревянный 1,3м</td>
+            <td class="prtd1">130р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_11.jpeg',200,20,1200,900,'Черенок деревянный 1,3м',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Скотч малярный 48х50</td>
+            <td class="prtd1">245р.</td>
+            <td>шт</td>
+            <td>20</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_12.jpg',200,20,1000,796,'Скотч малярный 48х50',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Скотч упаковочный, прозрачный 48мм х50м</td>
+            <td class="prtd1">110р.</td>
+            <td>шт</td>
+            <td>6</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_13.jpeg',200,20,1000,796,'Скотч упаковочный, прозрачный 48мм х50м',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Щетка для пола, искуств.щетина</td>
+            <td class="prtd1">102р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/4_14.jpg',200,20,1280,800,'Щетка для пола, искуств.щетина',-10)"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="px0"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">Шпатели, Миксеры, Пистолет д/герметика<span class="divh3span"></span></h3><div class="px0"></div>
+<div style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="tsrt">
+    <tbody>
+        <tr class="bg3">
+        <th>Наименование</th>
+        <th style="width:70px;">Цена</th>
+        <th style="width:70px;">ед.изм.</th>
+        <th style="width:70px;">шт.в кор</th>
+        <th style="width:70px;">фото</th>
+        </tr>
+        <tr>
+            <td class="tdl">Шпатель нерж. с пластм. ручкой, 60мм</td>
+            <td class="prtd1">25р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/shpatel60.jpg',200,20,1000,716,'Шпатель с пластмас.ручкой, 60мм',-10)"></td>
+        </tr>
+<!--        <tr>
+            <td class="tdl">Шпатель нерж. с пластм. ручкой, 120мм</td>
+            <td class="prtd1">85р.</td>
+            <td>шт</td>
+            <td>12</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/shpatel120.jpg',200,20,1500,1428,'Шпатель с пластмас.ручкой, 120мм',-10)"></td>
+        </tr>-->
+        <tr>
+            <td class="tdl">Шпатель нерж. с пластм. ручкой, 150мм</td>
+            <td class="prtd1">40р.</td>
+            <td>шт</td>
+            <td>12</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/shpatel150.jpg',200,20,1500,1074,'Шпатель малярный, 150мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Шпатель нерж. с пластм. ручкой, 200мм</td>
+            <td class="prtd1">76р.</td>
+            <td>шт</td>
+            <td>12</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/shpatel200.jpg',200,20,1500,1428,'Шпатель фасадный нерж. с пластм. ручкой, 200мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Шпатель нерж. с пластм. ручкой, 450мм</td>
+            <td class="prtd1">110р.</td>
+            <td>шт</td>
+            <td>12</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/shpatel450.jpg',200,20,1500,715,'Шпатель фасадный нерж. с пластм. ручкой, 450мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Шпатель нерж. с пластм. ручкой, 600мм</td>
+            <td class="prtd1">135р.</td>
+            <td>шт</td>
+            <td>12</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/shpatel600.jpg',200,20,1500,721,'Шпатель фасадный нерж. с пластм. ручкой, 600мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Миксер Stayer "Профи" оцинк, для ПГС 120X600мм</td>
+            <td class="prtd1">350р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/5_7.jpeg',200,20,1200,900,'Миксер Stayer &quot;Профи&quot; оцинк, для ПГС 120X600мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Миксер Stayer "PROFI" оцинк, для красок, 100х600мм</td>
+            <td class="prtd1">275р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/5_8.jpeg',200,20,1200,900,'Миксер Stayer &quot;PROFI&quot; оцинк, для красок, 100х600мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Пистолет закрытого типа для герметика PU-40</td>
+            <td class="prtd1">1400р.</td>
+            <td>шт</td>
+            <td>25</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="px0"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">Шлифовальный Инструмент<span class="divh3span"></span></h3><div class="px0"></div>
+<div style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="tsrt">
+    <tbody>
+        <tr class="bg3">
+        <th>Наименование</th>
+        <th style="width:70px;">Цена</th>
+        <th style="width:70px;">ед.изм.</th>
+        <th style="width:70px;">шт.в кор</th>
+        <th style="width:70px;">фото</th>
+        </tr>
+        <tr>
+            <td class="tdl">Сегмент Корунд, зерно 40,60,80,100,120 (пр-во г.Луга)</td>
+            <td class="prtd1">230р.</td>
+            <td>шт</td>
+            <td>18</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_1.jpg',200,20,800,800,'Сегмент Корунд, зерно 40,60,80,100,120 (пр-во г.Луга)',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Алмазный сегмент треугольный 1000/800 Профи Ниборит</td>
+            <td class="prtd1">3370р.</td>
+            <td>шт</td>
+            <td>6</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_3.jpeg',200,20,1522,800,'Алмазный сегмент треугольный 1000/800 Профи Ниборит',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Алмазный сегмент треугольный 800/500 Профи Ниборит</td>
+            <td class="prtd1">2802р.</td>
+            <td>шт</td>
+            <td>6</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_4.jpeg',200,20,1513,800,'Алмазный сегмент треугольный 800/500 Профи Ниборит',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Алмазный сегмент Франфурт 1000/800 Ф6 Ниборит</td>
+            <td class="prtd1">3026р.</td>
+            <td>шт</td>
+            <td>6</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_5.jpeg',200,20,800,800,'Алмазный сегмент Франфурт 1000/800 Ф6 Ниборит',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Алмазный сегмент Франфурт 800/500 Ф6 Ниборит</td>
+            <td class="prtd1">2621р.</td>
+            <td>шт</td>
+            <td>6</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_6.jpeg',200,20,800,800,'Алмазный сегмент Франфурт 800/500 Ф6 Ниборит',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Чашка Алмаз "Дельфин", 125мм</td>
+            <td class="prtd1">2080р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_8.jpeg',200,20,800,800,'Чашка Алмаз &quot;Дельфин&quot;, 125мм',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Чашка Алмаз "Дельфин", 180мм</td>
+            <td class="prtd1">3536р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/6_9.jpeg',200,20,800,800,'Чашка Алмаз &quot;Дельфин&quot;, 180мм',-10)"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="px0"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">Защита <span class="divh3span">(респираторы, перчатки)</span></h3><div class="px0"></div>
+<div style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="tsrt">
+    <tbody>
+        <tr class="bg3">
+        <th>Наименование</th>
+        <th style="width:70px;">Цена</th>
+        <th style="width:70px;">ед.изм.</th>
+        <th style="width:70px;">шт.в кор</th>
+        <th style="width:70px;">фото</th>
+        </tr>
+        <tr>
+            <td class="tdl">Респиратор РПГ-67 противогазовый (с патронами &quot;А&quot;)</td>
+            <td class="prtd1">825р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/8_1.jpeg',200,20,1166,1200,'Респиратор РПГ-67 (с патронами &quot;А&quot;)',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Патрон "А" для РПГ-67</td>
+            <td class="prtd1">250р.</td>
+            <td>шт</td>
+            <td>2</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/8_2.jpeg',200,20,1200,795,'Патрон &quot;А&quot; для РПГ-67',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Респиратор ЗМ 8112 противопыльный</td>
+            <td class="prtd1">97р.</td>
+            <td>шт</td>
+            <td>10</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/8_3.jpg',200,20,1000,1000,'Респиратор ЗМ 8122 противопыльный',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Перчатки х/б с обливной ладонью</td>
+            <td class="prtd1">22р.</td>
+            <td>шт</td>
+            <td>10</td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/8_4.jpg',200,20,720,720,'Перчатки х/б с обливной ладонью',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Перчатки одноразовые п/э 100шт</td>
+            <td class="prtd1">70р.</td>
+            <td>уп</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/8_5.jpeg',200,20,1440,1080,'Перчатки одноразовые п/э 100шт',-10)"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<div class="px0"></div>
+</div>
+<div class="px0b"></div>
+
+<div class="div_mc">
+<h3 class="divh3">Образцы полимерных наливных полов.<span class="divh3span"></span></h3><div class="px0"></div>
+<div style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="tsrt">
+    <tbody>
+        <tr class="bg3">
+        <th>Наименование</th>
+        <th style="width:70px;">Цена</th>
+        <th style="width:70px;">ед.изм.</th>
+        <th style="width:70px;">шт.в кор</th>
+        <th style="width:70px;">фото</th>
+        </tr>
+        <tr>
+            <td class="tdl">Образец – 4 вида покрытий Элакор на бетоне</td>
+            <td class="prtd1">400р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/1_3.jpeg',200,20,1238,649,'Образец – 4 вида покрытий Элакор на бетоне',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Образец гладкого покрытия Элакор на ЦСП</td>
+            <td class="prtd1">50р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/1_4.jpeg',200,20,1280,522,'Образец гладкого покрытия Элакор на ЦСП',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Образец – полимерный наливной пол Элакор на ЦСП</td>
+            <td class="prtd1">50р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/1_5.jpeg',200,20,1280,507,'Образец – полимерный наливной пол Элакор на ЦСП',-10)"></td>
+        </tr>
+        <tr>
+            <td class="tdl">Образец кварцнаполненного покрытия Элакор на ЦСП</td>
+            <td class="prtd1">50р.</td>
+            <td>шт</td>
+            <td></td>
+            <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/1_6.jpeg',200,20,1280,655,'Образец кварцнаполненного покрытия Элакор на ЦСП',-10)"></td>
+        </tr>
+    </tbody>
+</table>
+</div>
+</div>
+<div class="px10b"></div>
+<div class="px10"></div>
+<div style="box-shadow:4px 4px 7px 0 #999999;">
+<table class="tsrt">
+    <tbody>
+    <tr class="bg3">
+        <th>Наименование</th>
+        <th style="width:70px;">Цена</th>
+        <th style="width:70px;">ед.изм.</th>
+        <th style="width:70px;">шт.в кор</th>
+        <th style="width:70px;">фото</th>
+    </tr>
+    <tr>
+        <td class="tdl">Таблица Цветов "RAL" К-7</td>
+        <td class="prtd1">2950р.</td>
+        <td>шт</td>
+        <td></td>
+        <td class="phtd1" onclick="$.zoomImg(this,'/img/instr/1_2.jpg',200,20,750,750,'Таблица Цветов &quot;RAL&quot; К-7',-10)"></td>
+    </tr>
+    </tbody>
+</table>
+</div>
+
+<div class="px10"></div>
+
+<div id="dateDoc">09ноя23</div><div class="px0"></div>

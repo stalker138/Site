@@ -1,0 +1,127 @@
+<h1>Наливные полы Г1</h1>
+<div class="px5"></div>
+
+<p class="fwb">Эпоксидный наливной пол Элакор – группа горючести Г1 (слабогорючие).</p>
+<div class="px10"></div>
+
+<div class="dmtrl">
+ <p class="mt0 fwb">Элакор-ЭД - Наливной пол Г1 цена</p>
+ <?php print fmtr2(59); ?>
+<table class="tbl2" style="width:350px"><tbody>
+<tr><td colspan="3" class="fwb">Фасовка:</td></tr>
+<tr>
+ <td>Компонент «А»</td>
+ <td>+ Компонент «Б»</td>
+ <td>= Комплект</td>
+</tr>
+<tr>
+ <td>метал.ведро 21,6кг</td>
+ <td>+ п/п канистра 3,6кг</td>
+ <td>= 25,2кг.</td>
+</tr>
+<tr>
+ <td>п/п ведро 30кг</td>
+ <td>+ п/п канистра 5кг</td>
+ <td>= 35кг.</td>
+</tr>
+</tbody></table>
+</div>
+
+<div class="dmtrr">
+ <div class="label">
+  <img class="pb_ismall" src="/img/labels/epoksidnyj-nalivnoj-pol_s.jpg" onclick="$.zoomImg(this,'/img/labels/epoksidnyj-nalivnoj-pol-g1.jpg',200,25,640,836,'Наливной пол Г1 ',-25);" title="Наливной пол Г1 " alt="Наливной пол Г1 "/>
+  <span class="label_span" onclick="$.qS('img',this.parentNode).onclick()">этикетка</span>
+ </div>
+ <div class="bottle">
+  <img src="/img/bottles/epoksidnyj-nalivnoj-pol-g1.png" alt="Тара"><span class="bottle_span">Фасовка</span>
+ </div>
+</div>
+<div class="px0"></div>
+
+<div class="px10n"></div>
+<div id="idsal" class="mt7" onclick="f_b(59,'<?php print str_replace('%','',$mtr[59][1]); ?>')">Купить наливной пол Г1</div>
+<div class="px0n"></div>
+
+<p>Хранить и транспортировать при температуре от -20° до +25°С.<br>Гарантийный срок в таре производителя – 6 мес.</p>
+<div class="px15"></div>
+
+{*text4_12*}
+<div class="px7"></div>
+
+<div id="mtr_body">
+
+<div id="mtr_body_1" class="active">
+
+<p class="tal"><span>Полимерные наливные полы группы горючести Г1</span> применяются на объектах, где к покрытиям полов предъявляются соответствующие требования пожарной безопасности.</p>
+<p>Технические характеристики (кроме характеристик пожарной безопасности), химическая стойкость, применение в различных покрытиях (окрасочное, кварцнаполненное, наливное) и технологии нанесения точно такие же, как у материала <l2 id="63" class="fwb">Эпоксидный наливной пол</l2></p>
+<p class="fwb">Характеристики пожарной безопасности:</p>
+<table style="margin:5px 0;width:500px;"><tbody>
+<tr>
+ <td>- группа горючести</td>
+ <td>Г1</td>
+ <td>по ГОСТ 30244-94;</td>
+</tr>
+<tr>
+ <td>- группа воспламеняемости</td>
+ <td>В2</td>
+ <td>по ГОСТ 30402-96;</td>
+</tr>
+<tr>
+ <td>- группа по дымообразующей способности</td>
+ <td>Д3</td>
+ <td>по ГОСТ 12.1.044-89 п. 4.18;</td>
+</tr>
+<tr>
+ <td>- группа по токсичности продуктов горения </td>
+ <td>Т2</td>
+ <td>по ГОСТ 12.1.044-89 п. 4.20;</td>
+</tr>
+<tr>
+ <td>- группа по распространению пламени</td>
+ <td>РП1</td>
+ <td>по ГОСТ Р 51032-97.</td>
+</tr>
+</tbody></table>
+<div class="px5b"></div>
+
+<p>Кроме наливных покрытий, на основе наливного пола Г1 могут выполняться:</p>
+<ul>
+ <li>эпоксидные полы окрасочного типа (тонкослойные покрытия);</li>
+ <li>наполненные эпоксидные полы Элакор (с кварцем, доломитом, мрамором и т.п.).</li>
+</ul>
+<p>Для всех этих покрытий обеспечивается группа горючести Г1.</p>
+<div class="px10b"></div>
+
+<p><l1 id="2" class="fwb">Наливной пол Элакор</l1> от производителя ООО «ТэоХим» - все варианты.</p>
+<p><l1 id="102" class="fwb">Эпоксидные полы Элакор</l1> – все варианты покрытий.</p>
+
+</div>
+
+<div id="mtr_body_2">
+<p>Смешивается в таре компонента «А».<br>Дополнительной тары для смешивания не требуется.</p>
+</div>
+
+<div id="mtr_body_3">
+</div>
+
+<div id="mtr_body_4">
+<!--noindex-->
+<ul>
+ <li><l3 id="221" class="fwb" rel="nofollow">Свидетельство о государственной регистрации «Элакор-ЭД». Таможенный союз</l3> (гигиенический сертификат)</li>
+ <li class="mt10"><l3 id="222" class="fwb" rel="nofollow">Сертификат пожарной безопасности «Элакор-ЭД»</l3></li>
+ <li class="mt10"><l3 id="228" class="fwb" rel="nofollow">Письмо РОСТЕСТ «Элакор-ЭД»</l3></li>
+</ul>
+<div class="px5"></div>
+<!--/noindex-->
+</div>
+
+</div>
+
+<div class="px10b"></div>
+<div class="px10"></div>
+
+<div id="dateDoc">15дкб15</div>
+
+<div class="pb_hidden">
+ <img src="/img/labels/epoksidnyj-nalivnoj-pol-g1.jpg" alt="">
+</div>
